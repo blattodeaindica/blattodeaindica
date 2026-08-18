@@ -1,0 +1,232 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum TaxonRank {
+  KINGDOM
+  PHYLUM
+  CLASS
+  ORDER
+  INFRAORDER
+  SUPERFAMILY
+  FAMILY
+  SUBFAMILY
+  GENUS
+  SPECIES
+  SUBSPECIES
+}
+
+enum DataStatus {
+  SEED_PROVISIONAL
+  VERIFIED
+  NEEDS_VERIFICATION
+  UNKNOWN
+}
+
+enum PestStatus {
+  MAJOR_PEST
+  MINOR_OCCASIONAL_PEST
+  NON_PEST
+  UNKNOWN
+}
+
+enum OriginStatus {
+  NATIVE
+  ENDEMIC
+  INTRODUCED
+  WIDESPREAD
+  UNKNOWN
+}
+
+enum VerificationStatus {
+  PENDING
+  REVIEWED
+  VERIFIED
+  NEEDS_REVIEW
+}
+
+model Taxon {
+  id          String    @id @default(cuid())
+  rank        TaxonRank
+  name        String
+  authority   String?
+  parentId    String?
+  parent      Taxon?    @relation("TaxonTree", fields: [parentId], references: [id])
+  children    Taxon[]   @relation("TaxonTree")
+  species     Species?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([rank, name, parentId])
+  @@index([name])
+  @@index([parentId])
+}
+
+model Species {
+  id                   String       @id @default(cuid())
+  slug                 String       @unique
+  taxonId              String       @unique
+  taxon                Taxon        @relation(fields: [taxonId], references: [id])
+  genus                String
+  species              String
+  commonNames          String[]
+  dataStatus           DataStatus   @default(SEED_PROVISIONAL)
+  pestStatus           PestStatus   @default(UNKNOWN)
+  originStatus         OriginStatus @default(UNKNOWN)
+  synanthropicStatus   String       @default("Unknown")
+  bodyLengthMm         String       @default("Unknown")
+  coloration           String       @default("Unknown")
+  diagnosticSummary    String       @default("Needs verification")
+  ecologySummary       String       @default("Unknown")
+  habitatSummary       String       @default("Unknown")
+  distributionSummary  String       @default("Needs verification")
+  humanAssociationNote String       @default("Unknown")
+  needsTaxonomicReview Boolean      @default(false)
+  createdAt            DateTime     @default(now())
+  updatedAt            DateTime     @updatedAt
+  synonyms             Synonym[]
+  records              DistributionRecord[]
+  observations         Observation[]
+  media                ImageAsset[]
+  references           SpeciesReference[]
+  traits               SpeciesTrait[]
+
+  @@index([genus])
+  @@index([pestStatus])
+  @@index([originStatus])
+}
+
+model Synonym {
+  id        String  @id @default(cuid())
+  name      String
+  authority String?
+  speciesId String
+  species   Species @relation(fields: [speciesId], references: [id])
+}
+
+model State {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String   @unique
+  region      String
+  records     DistributionRecord[]
+  observations Observation[]
+}
+
+model Locality {
+  id          String   @id @default(cuid())
+  name        String
+  latitude    Float?
+  longitude   Float?
+  elevationM  Int?
+  stateId     String
+  state       State    @relation(fields: [stateId], references: [id])
+  observations Observation[]
+}
+
+model DistributionRecord {
+  id                 String             @id @default(cuid())
+  speciesId          String
+  species            Species            @relation(fields: [speciesId], references: [id])
+  stateId            String
+  state              State              @relation(fields: [stateId], references: [id])
+  status             VerificationStatus @default(NEEDS_REVIEW)
+  provenanceNote     String
+  sensitiveLocation  Boolean            @default(false)
+  referenceId        String?
+  reference          Reference?         @relation(fields: [referenceId], references: [id])
+
+  @@unique([speciesId, stateId, provenanceNote])
+  @@index([stateId])
+}
+
+model Habitat {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String   @unique
+  description String?
+  observations Observation[]
+}
+
+model Observation {
+  id                 String             @id @default(cuid())
+  speciesId          String?
+  species            Species?           @relation(fields: [speciesId], references: [id])
+  stateId            String
+  state              State              @relation(fields: [stateId], references: [id])
+  localityId         String?
+  locality           Locality?          @relation(fields: [localityId], references: [id])
+  habitatId          String?
+  habitat            Habitat?           @relation(fields: [habitatId], references: [id])
+  observedAt         DateTime?
+  observerName       String?
+  identificationNote String?
+  confidence         String             @default("Unknown")
+  status             VerificationStatus @default(PENDING)
+  sensitiveLocation  Boolean            @default(true)
+  notes              String?
+  images             ImageAsset[]
+  createdAt          DateTime           @default(now())
+}
+
+model ImageAsset {
+  id                 String             @id @default(cuid())
+  speciesId          String?
+  species            Species?           @relation(fields: [speciesId], references: [id])
+  observationId      String?
+  observation        Observation?        @relation(fields: [observationId], references: [id])
+  kind               String
+  url                String
+  altText            String
+  photographer       String             @default("Unknown")
+  license            String             @default("Unknown")
+  source             String             @default("Seed placeholder")
+  verificationStatus VerificationStatus @default(NEEDS_REVIEW)
+}
+
+model Reference {
+  id        String   @id @default(cuid())
+  title     String
+  authors   String?
+  year      Int?
+  sourceUrl String?
+  notes     String?
+  species   SpeciesReference[]
+  records   DistributionRecord[]
+}
+
+model SpeciesReference {
+  id          String    @id @default(cuid())
+  speciesId   String
+  species     Species   @relation(fields: [speciesId], references: [id])
+  referenceId String
+  reference   Reference @relation(fields: [referenceId], references: [id])
+  claimScope  String
+
+  @@unique([speciesId, referenceId, claimScope])
+}
+
+model Trait {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  category    String
+  species     SpeciesTrait[]
+}
+
+model SpeciesTrait {
+  id        String  @id @default(cuid())
+  speciesId String
+  species   Species @relation(fields: [speciesId], references: [id])
+  traitId   String
+  trait     Trait   @relation(fields: [traitId], references: [id])
+  value     String
+  status    DataStatus @default(SEED_PROVISIONAL)
+
+  @@unique([speciesId, traitId])
+}

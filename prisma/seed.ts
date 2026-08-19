@@ -98,7 +98,23 @@ async function main() {
   await prisma.taxon.deleteMany();
 
   console.log("Seeding taxonomy nodes...");
-  for (const taxon of taxa) {
+  const rankOrder: Record<string, number> = {
+    "Kingdom": 1,
+    "Phylum": 2,
+    "Class": 3,
+    "Order": 4,
+    "Superfamily": 5,
+    "Family": 6,
+    "Genus": 7
+  };
+
+  const sortedTaxa = [...taxa].sort((a, b) => {
+    const orderA = rankOrder[a.rank] || 99;
+    const orderB = rankOrder[b.rank] || 99;
+    return orderA - orderB;
+  });
+
+  for (const taxon of sortedTaxa) {
     await prisma.taxon.create({
       data: {
         id: taxon.id,

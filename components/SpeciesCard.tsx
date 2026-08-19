@@ -13,7 +13,10 @@ export function SpeciesCard({ item }: { item: Species }) {
       />
       <div className="p-5">
         <div className="mb-3 flex flex-wrap gap-2">
-          <Badge tone={item.dataStatus === "Seed provisional" ? "warn" : "good"}>{item.dataStatus}</Badge>
+          <Badge tone={item.taxonomy.infraorder === "Isoptera" ? "good" : "warn"}>
+            {item.taxonomy.infraorder === "Isoptera" ? "🪵 Termite" : "🪳 Cockroach"}
+          </Badge>
+          <Badge tone={item.dataStatus === "Seed provisional" ? "neutral" : "good"}>{item.dataStatus}</Badge>
           <Badge tone={item.pestStatus === "Major pest" ? "alert" : item.pestStatus === "Non-pest" ? "good" : "neutral"}>
             {item.pestStatus}
           </Badge>

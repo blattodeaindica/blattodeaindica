@@ -7,6 +7,8 @@ import { getStats, platformNotice, species } from "@/lib/data";
 
 export default function Home() {
   const stats = getStats();
+  const cockroachesPreview = species.filter((item) => item.taxonomy.infraorder !== "Isoptera").slice(0, 6);
+  const termitesPreview = species.filter((item) => item.taxonomy.infraorder === "Isoptera").slice(0, 6);
 
   return (
     <>
@@ -15,11 +17,11 @@ export default function Home() {
           <div>
             <p className="mb-4 text-xs font-bold uppercase tracking-[0.28em] text-clay">Indian Blattodea biodiversity database</p>
             <h1 className="max-w-4xl text-5xl font-semibold tracking-normal text-ink md:text-7xl">
-              Explore India&apos;s Cockroach Diversity
+              Explore India&apos;s Cockroach & Termite Diversity
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-ink/75">
               Blattodea Indica documents taxonomy, distribution, ecology, identification characters and evidence quality for
-              cockroaches found across India.
+              cockroaches and termites found across India.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/species" className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-paper">
@@ -97,11 +99,43 @@ export default function Home() {
         />
       </Section>
 
-      <Section eyebrow="Seed records" title="Species records with provenance flags">
-        <div className="grid gap-5 md:grid-cols-3">
-          {species.map((item) => (
-            <SpeciesCard item={item} key={item.slug} />
-          ))}
+      <Section eyebrow="Database overview" title="Featured species records">
+        <div className="mb-12">
+          <div className="mb-6 flex items-center justify-between border-b border-ink/10 pb-3">
+            <div className="flex items-center gap-3">
+              <h3 className="text-2xl font-bold text-ink">🪳 Cockroaches</h3>
+              <span className="rounded-full bg-clay/10 px-2.5 py-0.5 text-xs font-semibold text-clay">
+                {species.filter((item) => item.taxonomy.infraorder !== "Isoptera").length} species total
+              </span>
+            </div>
+            <Link href="/species" className="text-sm font-semibold text-clay hover:underline">
+              View all cockroaches →
+            </Link>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {cockroachesPreview.map((item) => (
+              <SpeciesCard item={item} key={item.slug} />
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <div className="mb-6 flex items-center justify-between border-b border-ink/10 pb-3">
+            <div className="flex items-center gap-3">
+              <h3 className="text-2xl font-bold text-ink">🪵 Termites</h3>
+              <span className="rounded-full bg-moss/10 px-2.5 py-0.5 text-xs font-semibold text-moss">
+                {species.filter((item) => item.taxonomy.infraorder === "Isoptera").length} species total
+              </span>
+            </div>
+            <Link href="/species" className="text-sm font-semibold text-moss hover:underline">
+              View all termites →
+            </Link>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {termitesPreview.map((item) => (
+              <SpeciesCard item={item} key={item.slug} />
+            ))}
+          </div>
         </div>
       </Section>
 

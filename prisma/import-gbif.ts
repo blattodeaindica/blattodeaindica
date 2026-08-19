@@ -671,8 +671,7 @@ async function main() {
     const genus = sp.genus || scientificName.split(" ")[0] || "Unknown";
     const speciesEpithet = sp.species || scientificName.split(" ")[1] || "unknown";
 
-    // Deduce if it is a termite based on family
-    const termiteFamilies = ["termitidae", "rhinotermitidae", "kalotermitidae", "hodotermitidae", "archotermopsidae", "stolotermitidae"];
+    const termiteFamilies = ["termitidae", "rhinotermitidae", "kalotermitidae", "hodotermitidae", "archotermopsidae", "stolotermitidae", "stylotermitidae"];
     const isTermite = termiteFamilies.includes(family.toLowerCase());
 
     // Build distribution records from occurrence logs

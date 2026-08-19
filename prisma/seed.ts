@@ -190,7 +190,8 @@ async function main() {
         habitatSummary: item.habitat.join(", "),
         distributionSummary: item.globalDistribution,
         humanAssociationNote: item.humanAssociationNote,
-        needsTaxonomicReview: item.needsTaxonomicReview
+        needsTaxonomicReview: item.needsTaxonomicReview,
+        isTermite: item.taxonomy.infraorder === "Isoptera"
       }
     });
 

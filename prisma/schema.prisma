@@ -87,6 +87,7 @@ model Species {
   distributionSummary  String       @default("Needs verification")
   humanAssociationNote String       @default("Unknown")
   needsTaxonomicReview Boolean      @default(false)
+  isTermite            Boolean      @default(false)
   createdAt            DateTime     @default(now())
   updatedAt            DateTime     @updatedAt
   synonyms             Synonym[]

@@ -637,34 +637,6 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "pericapritermes",
-    "rank": "Genus",
-    "name": "Pericapritermes",
-    "slug": "pericapritermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "labiocapritermes",
-    "rank": "Genus",
-    "name": "Labiocapritermes",
-    "slug": "labiocapritermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "microtermes",
-    "rank": "Genus",
-    "name": "Microtermes",
-    "slug": "microtermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "rinacapritermes",
-    "rank": "Genus",
-    "name": "Rinacapritermes",
-    "slug": "rinacapritermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "rhinotermitidae",
     "rank": "Family",
     "name": "Rhinotermitidae",
@@ -679,10 +651,24 @@ export const taxa: TaxonNode[] = [
     "parentId": "rhinotermitidae"
   },
   {
-    "id": "macrotermes",
+    "id": "labiocapritermes",
     "rank": "Genus",
-    "name": "Macrotermes",
-    "slug": "macrotermes",
+    "name": "Labiocapritermes",
+    "slug": "labiocapritermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "pericapritermes",
+    "rank": "Genus",
+    "name": "Pericapritermes",
+    "slug": "pericapritermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "rinacapritermes",
+    "rank": "Genus",
+    "name": "Rinacapritermes",
+    "slug": "rinacapritermes",
     "parentId": "termitidae"
   },
   {
@@ -693,10 +679,17 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "microcerotermes",
+    "id": "microtermes",
     "rank": "Genus",
-    "name": "Microcerotermes",
-    "slug": "microcerotermes",
+    "name": "Microtermes",
+    "slug": "microtermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "macrotermes",
+    "rank": "Genus",
+    "name": "Macrotermes",
+    "slug": "macrotermes",
     "parentId": "termitidae"
   },
   {
@@ -707,18 +700,11 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "hodotermitidae",
-    "rank": "Family",
-    "name": "Hodotermitidae",
-    "slug": "hodotermitidae",
-    "parentId": "termitoidea"
-  },
-  {
-    "id": "anacanthotermes",
+    "id": "microcerotermes",
     "rank": "Genus",
-    "name": "Anacanthotermes",
-    "slug": "anacanthotermes",
-    "parentId": "hodotermitidae"
+    "name": "Microcerotermes",
+    "slug": "microcerotermes",
+    "parentId": "termitidae"
   },
   {
     "id": "homallotermes",
@@ -735,17 +721,24 @@ export const taxa: TaxonNode[] = [
     "parentId": "rhinotermitidae"
   },
   {
+    "id": "hodotermitidae",
+    "rank": "Family",
+    "name": "Hodotermitidae",
+    "slug": "hodotermitidae",
+    "parentId": "termitoidea"
+  },
+  {
+    "id": "anacanthotermes",
+    "rank": "Genus",
+    "name": "Anacanthotermes",
+    "slug": "anacanthotermes",
+    "parentId": "hodotermitidae"
+  },
+  {
     "id": "amitermes",
     "rank": "Genus",
     "name": "Amitermes",
     "slug": "amitermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "procapritermes",
-    "rank": "Genus",
-    "name": "Procapritermes",
-    "slug": "procapritermes",
     "parentId": "termitidae"
   },
   {
@@ -763,6 +756,13 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
+    "id": "procapritermes",
+    "rank": "Genus",
+    "name": "Procapritermes",
+    "slug": "procapritermes",
+    "parentId": "termitidae"
+  },
+  {
     "id": "synhamitermes",
     "rank": "Genus",
     "name": "Synhamitermes",
@@ -770,17 +770,17 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "eremotermes",
-    "rank": "Genus",
-    "name": "Eremotermes",
-    "slug": "eremotermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "trinervitermes",
     "rank": "Genus",
     "name": "Trinervitermes",
     "slug": "trinervitermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "eremotermes",
+    "rank": "Genus",
+    "name": "Eremotermes",
+    "slug": "eremotermes",
     "parentId": "termitidae"
   },
   {
@@ -875,46 +875,18 @@ export const taxa: TaxonNode[] = [
     "parentId": "blaberoidea"
   },
   {
+    "id": "gondwanoblatta",
+    "rank": "Genus",
+    "name": "Gondwanoblatta",
+    "slug": "gondwanoblatta",
+    "parentId": "archimylacridae"
+  },
+  {
     "id": "kashmiroblatta",
     "rank": "Genus",
     "name": "Kashmiroblatta",
     "slug": "kashmiroblatta",
     "parentId": "archimylacridae"
-  },
-  {
-    "id": "rajharablatta",
-    "rank": "Genus",
-    "name": "Rajharablatta",
-    "slug": "rajharablatta",
-    "parentId": "blattodea"
-  },
-  {
-    "id": "nanotermes",
-    "rank": "Genus",
-    "name": "Nanotermes",
-    "slug": "nanotermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "zophotermes",
-    "rank": "Genus",
-    "name": "Zophotermes",
-    "slug": "zophotermes",
-    "parentId": "rhinotermitidae"
-  },
-  {
-    "id": "stylotermitidae",
-    "rank": "Family",
-    "name": "Stylotermitidae",
-    "slug": "stylotermitidae",
-    "parentId": "blaberoidea"
-  },
-  {
-    "id": "parastylotermes",
-    "rank": "Genus",
-    "name": "Parastylotermes",
-    "slug": "parastylotermes",
-    "parentId": "stylotermitidae"
   },
   {
     "id": "schedorhinotermes",
@@ -924,6 +896,13 @@ export const taxa: TaxonNode[] = [
     "parentId": "rhinotermitidae"
   },
   {
+    "id": "stylotermitidae",
+    "rank": "Family",
+    "name": "Stylotermitidae",
+    "slug": "stylotermitidae",
+    "parentId": "termitoidea"
+  },
+  {
     "id": "prostylotermes",
     "rank": "Genus",
     "name": "Prostylotermes",
@@ -931,11 +910,25 @@ export const taxa: TaxonNode[] = [
     "parentId": "stylotermitidae"
   },
   {
-    "id": "gondwanoblatta",
+    "id": "parastylotermes",
     "rank": "Genus",
-    "name": "Gondwanoblatta",
-    "slug": "gondwanoblatta",
-    "parentId": "archimylacridae"
+    "name": "Parastylotermes",
+    "slug": "parastylotermes",
+    "parentId": "stylotermitidae"
+  },
+  {
+    "id": "zophotermes",
+    "rank": "Genus",
+    "name": "Zophotermes",
+    "slug": "zophotermes",
+    "parentId": "rhinotermitidae"
+  },
+  {
+    "id": "nanotermes",
+    "rank": "Genus",
+    "name": "Nanotermes",
+    "slug": "nanotermes",
+    "parentId": "termitidae"
   },
   {
     "id": "reticulitermes",
@@ -945,17 +938,24 @@ export const taxa: TaxonNode[] = [
     "parentId": "rhinotermitidae"
   },
   {
-    "id": "angulitermes",
+    "id": "rajharablatta",
     "rank": "Genus",
-    "name": "Angulitermes",
-    "slug": "angulitermes",
-    "parentId": "termitidae"
+    "name": "Rajharablatta",
+    "slug": "rajharablatta",
+    "parentId": "blattodea"
   },
   {
     "id": "speculitermes",
     "rank": "Genus",
     "name": "Speculitermes",
     "slug": "speculitermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "angulitermes",
+    "rank": "Genus",
+    "name": "Angulitermes",
+    "slug": "angulitermes",
     "parentId": "termitidae"
   },
   {
@@ -16704,12 +16704,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "hypotermes-makhamensis",
-    "slug": "hypotermes-makhamensis",
-    "scientificName": "Hypotermes makhamensis",
-    "authority": "Ahmad, 1965",
+    "id": "coptotermes-heimi",
+    "slug": "coptotermes-heimi",
+    "scientificName": "Coptotermes heimi",
+    "authority": "(Wasmann, 1902) ",
     "commonNames": [
-      "Hypotermes termite"
+      "Coptotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -16718,97 +16718,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Termitidae",
+      "family": "Rhinotermitidae",
       "subfamily": "Unknown",
-      "genus": "Hypotermes",
-      "species": "Hypotermes makhamensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://static.inaturalist.org/photos/182032073/medium.jpg",
-        "alt": "Field image for Hypotermes makhamensis",
-        "photographer": "Andaman Kaosung",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9780754"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "pericapritermes-topslipensis",
-    "slug": "pericapritermes-topslipensis",
-    "scientificName": "Pericapritermes topslipensis",
-    "authority": "Thakur, 1976",
-    "commonNames": [
-      "Pericapritermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Pericapritermes",
-      "species": "Pericapritermes topslipensis"
+      "genus": "Coptotermes",
+      "species": "Coptotermes heimi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -16859,7 +16772,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Pericapritermes topslipensis",
+        "alt": "Field image for Coptotermes heimi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16868,7 +16781,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9649482"
+        "note": "Taxon Key: 8803326"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -16965,12 +16878,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-feae",
-    "slug": "odontotermes-feae",
-    "scientificName": "Odontotermes feae",
-    "authority": "(Wasmann, 1896) ",
+    "id": "pericapritermes-topslipensis",
+    "slug": "pericapritermes-topslipensis",
+    "scientificName": "Pericapritermes topslipensis",
+    "authority": "Thakur, 1976",
     "commonNames": [
-      "Odontotermes termite"
+      "Pericapritermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -16981,8 +16894,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes feae"
+      "genus": "Pericapritermes",
+      "species": "Pericapritermes topslipensis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -17033,7 +16946,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes feae",
+        "alt": "Field image for Pericapritermes topslipensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17042,94 +16955,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9650817"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microtermes-obesi",
-    "slug": "microtermes-obesi",
-    "scientificName": "Microtermes obesi",
-    "authority": "Holmgren, 1912",
-    "commonNames": [
-      "Microtermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microtermes",
-      "species": "Microtermes obesi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microtermes obesi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8980628"
+        "note": "Taxon Key: 9649482"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -17230,6 +17056,354 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "odontotermes-feae",
+    "slug": "odontotermes-feae",
+    "scientificName": "Odontotermes feae",
+    "authority": "(Wasmann, 1896) ",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes feae"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes feae",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9650817"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "pseudocapritermes-fletcheri",
+    "slug": "pseudocapritermes-fletcheri",
+    "scientificName": "Pseudocapritermes fletcheri",
+    "authority": "(Holmgren & Holmgren, 1917) ",
+    "commonNames": [
+      "Pseudocapritermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Pseudocapritermes",
+      "species": "Pseudocapritermes fletcheri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Pseudocapritermes fletcheri",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9692308"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "hypotermes-makhamensis",
+    "slug": "hypotermes-makhamensis",
+    "scientificName": "Hypotermes makhamensis",
+    "authority": "Ahmad, 1965",
+    "commonNames": [
+      "Hypotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Hypotermes",
+      "species": "Hypotermes makhamensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/182032073/medium.jpg",
+        "alt": "Field image for Hypotermes makhamensis",
+        "photographer": "Andaman Kaosung",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9780754"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microtermes-obesi",
+    "slug": "microtermes-obesi",
+    "scientificName": "Microtermes obesi",
+    "authority": "Holmgren, 1912",
+    "commonNames": [
+      "Microtermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microtermes",
+      "species": "Microtermes obesi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microtermes obesi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8980628"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "odontotermes-horni",
     "slug": "odontotermes-horni",
     "scientificName": "Odontotermes horni",
@@ -17308,93 +17482,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9809726"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-heimi",
-    "slug": "coptotermes-heimi",
-    "scientificName": "Coptotermes heimi",
-    "authority": "(Wasmann, 1902) ",
-    "commonNames": [
-      "Coptotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes heimi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Coptotermes heimi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8803326"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -17491,12 +17578,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "pseudocapritermes-fletcheri",
-    "slug": "pseudocapritermes-fletcheri",
-    "scientificName": "Pseudocapritermes fletcheri",
-    "authority": "(Holmgren & Holmgren, 1917) ",
+    "id": "dicuspiditermes-gravelyi",
+    "slug": "dicuspiditermes-gravelyi",
+    "scientificName": "Dicuspiditermes gravelyi",
+    "authority": "(Silvestri, 1922) ",
     "commonNames": [
-      "Pseudocapritermes termite"
+      "Dicuspiditermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -17507,8 +17594,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Pseudocapritermes",
-      "species": "Pseudocapritermes fletcheri"
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes gravelyi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -17557,18 +17644,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Pseudocapritermes fletcheri",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/181432998/medium.jpeg",
+        "alt": "Field image for Dicuspiditermes gravelyi",
+        "photographer": "Mohammad Abdus Shakur",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9692308"
+        "note": "Taxon Key: 9702886"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -17752,358 +17839,6 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "rinacapritermes-silvius",
-    "slug": "rinacapritermes-silvius",
-    "scientificName": "Rinacapritermes silvius",
-    "authority": "Amina & Rajmohana, 2022",
-    "commonNames": [
-      "Rinacapritermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Rinacapritermes",
-      "species": "Rinacapritermes silvius"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Rinacapritermes silvius",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 11527093"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      },
-      {
-        "title": "GBIF taxonomic description query",
-        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-gravelyi",
-    "slug": "dicuspiditermes-gravelyi",
-    "scientificName": "Dicuspiditermes gravelyi",
-    "authority": "(Silvestri, 1922) ",
-    "commonNames": [
-      "Dicuspiditermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes gravelyi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://static.inaturalist.org/photos/181432998/medium.jpeg",
-        "alt": "Field image for Dicuspiditermes gravelyi",
-        "photographer": "Mohammad Abdus Shakur",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9702886"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-formosanus",
-    "slug": "odontotermes-formosanus",
-    "scientificName": "Odontotermes formosanus",
-    "authority": "(Shiraki, 1909) ",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes formosanus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://static.inaturalist.org/photos/129080335/medium.jpeg",
-        "alt": "Field image for Odontotermes formosanus",
-        "photographer": "Fan Gao",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 5888178"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "anacanthotermes-viarum",
-    "slug": "anacanthotermes-viarum",
-    "scientificName": "Anacanthotermes viarum",
-    "authority": "(König, 1779) ",
-    "commonNames": [
-      "Anacanthotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Hodotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Anacanthotermes",
-      "species": "Anacanthotermes viarum"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106975968/medium.jpeg",
-        "alt": "Field image for Anacanthotermes viarum",
-        "photographer": "Rama Narayanan",
-        "license": "cc-by",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9764145"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
     "id": "homallotermes-pilosus",
     "slug": "homallotermes-pilosus",
     "scientificName": "Homallotermes pilosus",
@@ -18182,184 +17917,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9731374"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-gestroi",
-    "slug": "coptotermes-gestroi",
-    "scientificName": "Coptotermes gestroi",
-    "authority": "(Wasmann, 1896) ",
-    "commonNames": [
-      "Coptotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes gestroi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43011375/medium.jpeg",
-        "alt": "Field image for Coptotermes gestroi",
-        "photographer": "Bill Lucas",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 2007381"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      },
-      {
-        "title": "GBIF taxonomic description query",
-        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-achankovili",
-    "slug": "dicuspiditermes-achankovili",
-    "scientificName": "Dicuspiditermes achankovili",
-    "authority": "Verma, 1985",
-    "commonNames": [
-      "Dicuspiditermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes achankovili"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Dicuspiditermes achankovili",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9765965"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -18456,6 +18013,93 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "anacanthotermes-viarum",
+    "slug": "anacanthotermes-viarum",
+    "scientificName": "Anacanthotermes viarum",
+    "authority": "(König, 1779) ",
+    "commonNames": [
+      "Anacanthotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Hodotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Anacanthotermes",
+      "species": "Anacanthotermes viarum"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106975968/medium.jpeg",
+        "alt": "Field image for Anacanthotermes viarum",
+        "photographer": "Rama Narayanan",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9764145"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "amitermes-belli",
     "slug": "amitermes-belli",
     "scientificName": "Amitermes belli",
@@ -18543,12 +18187,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "coptotermes-ceylonicus",
-    "slug": "coptotermes-ceylonicus",
-    "scientificName": "Coptotermes ceylonicus",
-    "authority": "Holmgren, 1911",
+    "id": "odontotermes-formosanus",
+    "slug": "odontotermes-formosanus",
+    "scientificName": "Odontotermes formosanus",
+    "authority": "(Shiraki, 1909) ",
     "commonNames": [
-      "Coptotermes termite"
+      "Odontotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -18557,10 +18201,97 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
+      "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes ceylonicus"
+      "genus": "Odontotermes",
+      "species": "Odontotermes formosanus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/129080335/medium.jpeg",
+        "alt": "Field image for Odontotermes formosanus",
+        "photographer": "Fan Gao",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 5888178"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-achankovili",
+    "slug": "dicuspiditermes-achankovili",
+    "scientificName": "Dicuspiditermes achankovili",
+    "authority": "Verma, 1985",
+    "commonNames": [
+      "Dicuspiditermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes achankovili"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -18611,7 +18342,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Coptotermes ceylonicus",
+        "alt": "Field image for Dicuspiditermes achankovili",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -18620,7 +18351,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8977720"
+        "note": "Taxon Key: 9765965"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -18630,10 +18361,101 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "coptotermes-testaceus",
-    "slug": "coptotermes-testaceus",
-    "scientificName": "Coptotermes testaceus",
-    "authority": "(Linnaeus, 1758) ",
+    "id": "rinacapritermes-silvius",
+    "slug": "rinacapritermes-silvius",
+    "scientificName": "Rinacapritermes silvius",
+    "authority": "Amina & Rajmohana, 2022",
+    "commonNames": [
+      "Rinacapritermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Rinacapritermes",
+      "species": "Rinacapritermes silvius"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Rinacapritermes silvius",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 11527093"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      },
+      {
+        "title": "GBIF taxonomic description query",
+        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "coptotermes-gestroi",
+    "slug": "coptotermes-gestroi",
+    "scientificName": "Coptotermes gestroi",
+    "authority": "(Wasmann, 1896) ",
     "commonNames": [
       "Coptotermes termite"
     ],
@@ -18647,7 +18469,7 @@ export const species: Species[] = [
       "family": "Rhinotermitidae",
       "subfamily": "Unknown",
       "genus": "Coptotermes",
-      "species": "Coptotermes testaceus"
+      "species": "Coptotermes gestroi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -18697,9 +18519,9 @@ export const species: Species[] = [
     "media": [
       {
         "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376017796/medium.jpeg",
-        "alt": "Field image for Coptotermes testaceus",
-        "photographer": "Mabelin",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43011375/medium.jpeg",
+        "alt": "Field image for Coptotermes gestroi",
+        "photographer": "Bill Lucas",
         "license": "cc-by-nc",
         "verificationStatus": "Verified"
       }
@@ -18707,7 +18529,185 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 2007380"
+        "note": "Taxon Key: 2007381"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      },
+      {
+        "title": "GBIF taxonomic description query",
+        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-indicola",
+    "slug": "nasutitermes-indicola",
+    "scientificName": "Nasutitermes indicola",
+    "authority": "(Holmgren & Holmgren, 1917) ",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes indicola"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes indicola",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9033881"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "ampoulitermes-wynaadensis",
+    "slug": "ampoulitermes-wynaadensis",
+    "scientificName": "Ampoulitermes wynaadensis",
+    "authority": "Mathur & Thapa, 1962",
+    "commonNames": [
+      "Ampoulitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Ampoulitermes",
+      "species": "Ampoulitermes wynaadensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Ampoulitermes wynaadensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9706237"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -18804,6 +18804,93 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "coptotermes-testaceus",
+    "slug": "coptotermes-testaceus",
+    "scientificName": "Coptotermes testaceus",
+    "authority": "(Linnaeus, 1758) ",
+    "commonNames": [
+      "Coptotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Coptotermes",
+      "species": "Coptotermes testaceus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376017796/medium.jpeg",
+        "alt": "Field image for Coptotermes testaceus",
+        "photographer": "Mabelin",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 2007380"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "microtermes-mycophagus",
     "slug": "microtermes-mycophagus",
     "scientificName": "Microtermes mycophagus",
@@ -18882,93 +18969,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9805658"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "procapritermes-keralai",
-    "slug": "procapritermes-keralai",
-    "scientificName": "Procapritermes keralai",
-    "authority": "(Chhotani & Ferry, 1995) ",
-    "commonNames": [
-      "Procapritermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Procapritermes",
-      "species": "Procapritermes keralai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Procapritermes keralai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9782622"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -19065,12 +19065,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "nasutitermes-indicola",
-    "slug": "nasutitermes-indicola",
-    "scientificName": "Nasutitermes indicola",
-    "authority": "(Holmgren & Holmgren, 1917) ",
+    "id": "coptotermes-ceylonicus",
+    "slug": "coptotermes-ceylonicus",
+    "scientificName": "Coptotermes ceylonicus",
+    "authority": "Holmgren, 1911",
     "commonNames": [
-      "Nasutitermes termite"
+      "Coptotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -19079,10 +19079,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Termitidae",
+      "family": "Rhinotermitidae",
       "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes indicola"
+      "genus": "Coptotermes",
+      "species": "Coptotermes ceylonicus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -19133,7 +19133,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes indicola",
+        "alt": "Field image for Coptotermes ceylonicus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19142,7 +19142,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9033881"
+        "note": "Taxon Key: 8977720"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -19235,12 +19235,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "ampoulitermes-wynaadensis",
-    "slug": "ampoulitermes-wynaadensis",
-    "scientificName": "Ampoulitermes wynaadensis",
-    "authority": "Mathur & Thapa, 1962",
+    "id": "procapritermes-keralai",
+    "slug": "procapritermes-keralai",
+    "scientificName": "Procapritermes keralai",
+    "authority": "(Chhotani & Ferry, 1995) ",
     "commonNames": [
-      "Ampoulitermes termite"
+      "Procapritermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -19251,8 +19251,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Ampoulitermes",
-      "species": "Ampoulitermes wynaadensis"
+      "genus": "Procapritermes",
+      "species": "Procapritermes keralai"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -19303,7 +19303,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Ampoulitermes wynaadensis",
+        "alt": "Field image for Procapritermes keralai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19312,7 +19312,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9706237"
+        "note": "Taxon Key: 9782622"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -19496,12 +19496,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "nasutitermes-anamalaiensis",
-    "slug": "nasutitermes-anamalaiensis",
-    "scientificName": "Nasutitermes anamalaiensis",
-    "authority": "Snyder, 1933",
+    "id": "trinervitermes-biformis",
+    "slug": "trinervitermes-biformis",
+    "scientificName": "Trinervitermes biformis",
+    "authority": "(Wasmann, 1902) ",
     "commonNames": [
-      "Nasutitermes termite"
+      "Trinervitermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -19512,8 +19512,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes anamalaiensis"
+      "genus": "Trinervitermes",
+      "species": "Trinervitermes biformis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -19562,105 +19562,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes anamalaiensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110472958/medium.jpg",
+        "alt": "Field image for Trinervitermes biformis",
+        "photographer": "Prajwal J Ullal",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8911224"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-brunneus",
-    "slug": "nasutitermes-brunneus",
-    "scientificName": "Nasutitermes brunneus",
-    "authority": "Snyder, 1934",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes brunneus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes brunneus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9218694"
+        "note": "Taxon Key: 9656042"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -19757,12 +19670,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "trinervitermes-biformis",
-    "slug": "trinervitermes-biformis",
-    "scientificName": "Trinervitermes biformis",
-    "authority": "(Wasmann, 1902) ",
+    "id": "nasutitermes-brunneus",
+    "slug": "nasutitermes-brunneus",
+    "scientificName": "Nasutitermes brunneus",
+    "authority": "Snyder, 1934",
     "commonNames": [
-      "Trinervitermes termite"
+      "Nasutitermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -19773,8 +19686,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Trinervitermes",
-      "species": "Trinervitermes biformis"
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes brunneus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -19823,18 +19736,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110472958/medium.jpg",
-        "alt": "Field image for Trinervitermes biformis",
-        "photographer": "Prajwal J Ullal",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes brunneus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9656042"
+        "note": "Taxon Key: 9218694"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -19931,6 +19844,93 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "nasutitermes-anamalaiensis",
+    "slug": "nasutitermes-anamalaiensis",
+    "scientificName": "Nasutitermes anamalaiensis",
+    "authority": "Snyder, 1933",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes anamalaiensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes anamalaiensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8911224"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "cryptotermes-dudleyi",
     "slug": "cryptotermes-dudleyi",
     "scientificName": "Cryptotermes dudleyi",
@@ -20009,6 +20009,180 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 4802895"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-yadevi",
+    "slug": "odontotermes-yadevi",
+    "scientificName": "Odontotermes yadevi",
+    "authority": "Thakur, 1981",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes yadevi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes yadevi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9663783"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-brunneus",
+    "slug": "odontotermes-brunneus",
+    "scientificName": "Odontotermes brunneus",
+    "authority": "(Hagen, 1858) ",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes brunneus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes brunneus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9688895"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -20192,10 +20366,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-assmuthi",
-    "slug": "odontotermes-assmuthi",
-    "scientificName": "Odontotermes assmuthi",
-    "authority": "Holmgren, 1913",
+    "id": "odontotermes-latigula",
+    "slug": "odontotermes-latigula",
+    "scientificName": "Odontotermes latigula",
+    "authority": "(Snyder, 1934) ",
     "commonNames": [
       "Odontotermes termite"
     ],
@@ -20209,7 +20383,7 @@ export const species: Species[] = [
       "family": "Termitidae",
       "subfamily": "Unknown",
       "genus": "Odontotermes",
-      "species": "Odontotermes assmuthi"
+      "species": "Odontotermes latigula"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -20260,7 +20434,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes assmuthi",
+        "alt": "Field image for Odontotermes latigula",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -20269,438 +20443,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9775704"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-yadevi",
-    "slug": "odontotermes-yadevi",
-    "scientificName": "Odontotermes yadevi",
-    "authority": "Thakur, 1981",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes yadevi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes yadevi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9663783"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "panesthia-angustipennis",
-    "slug": "panesthia-angustipennis",
-    "scientificName": "Panesthia angustipennis",
-    "authority": "(Illiger, 1801) ",
-    "commonNames": [
-      "Panesthia cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Panesthia",
-      "species": "Panesthia angustipennis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "30 - 65 mm",
-    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
-    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
-    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
-    "diagnosticCharacteristics": [
-      "Robust, heavy body structure",
-      "Short, stout legs with thick spines",
-      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
-      "Burrowing adaptations"
-    ],
-    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
-    "antennae": "Slender, filiform, shorter than the body length",
-    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
-    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
-    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
-    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
-    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
-    "reproduction": "Ovoviviparous, giving birth to live nymphs",
-    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
-    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
-    "habitat": [
-      "Deep leaf litter",
-      "Soil and compost",
-      "Under large boulders",
-      "Cave floors"
-    ],
-    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://static.inaturalist.org/photos/241971725/medium.jpeg",
-        "alt": "Field image for Panesthia angustipennis",
-        "photographer": "Tiong Chin Tan",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 1994044"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-brunneus",
-    "slug": "odontotermes-brunneus",
-    "scientificName": "Odontotermes brunneus",
-    "authority": "(Hagen, 1858) ",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes brunneus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes brunneus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9688895"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-guptai",
-    "slug": "odontotermes-guptai",
-    "scientificName": "Odontotermes guptai",
-    "authority": "Roonwal & Bose, 1961",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes guptai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes guptai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9742676"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "trinervitermes-togoensis",
-    "slug": "trinervitermes-togoensis",
-    "scientificName": "Trinervitermes togoensis",
-    "authority": "(Sjöstedt, 1899) ",
-    "commonNames": [
-      "Trinervitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Trinervitermes",
-      "species": "Trinervitermes togoensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Trinervitermes togoensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9776505"
+        "note": "Taxon Key: 9757745"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -20797,10 +20540,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-latigula",
-    "slug": "odontotermes-latigula",
-    "scientificName": "Odontotermes latigula",
-    "authority": "(Snyder, 1934) ",
+    "id": "odontotermes-guptai",
+    "slug": "odontotermes-guptai",
+    "scientificName": "Odontotermes guptai",
+    "authority": "Roonwal & Bose, 1961",
     "commonNames": [
       "Odontotermes termite"
     ],
@@ -20814,7 +20557,7 @@ export const species: Species[] = [
       "family": "Termitidae",
       "subfamily": "Unknown",
       "genus": "Odontotermes",
-      "species": "Odontotermes latigula"
+      "species": "Odontotermes guptai"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -20865,7 +20608,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes latigula",
+        "alt": "Field image for Odontotermes guptai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -20874,7 +20617,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9757745"
+        "note": "Taxon Key: 9742676"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -20971,6 +20714,263 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "trinervitermes-togoensis",
+    "slug": "trinervitermes-togoensis",
+    "scientificName": "Trinervitermes togoensis",
+    "authority": "(Sjöstedt, 1899) ",
+    "commonNames": [
+      "Trinervitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Trinervitermes",
+      "species": "Trinervitermes togoensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Trinervitermes togoensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9776505"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-assmuthi",
+    "slug": "odontotermes-assmuthi",
+    "scientificName": "Odontotermes assmuthi",
+    "authority": "Holmgren, 1913",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes assmuthi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes assmuthi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9775704"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "panesthia-angustipennis",
+    "slug": "panesthia-angustipennis",
+    "scientificName": "Panesthia angustipennis",
+    "authority": "(Illiger, 1801) ",
+    "commonNames": [
+      "Panesthia cockroach"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Panesthia",
+      "species": "Panesthia angustipennis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "30 - 65 mm",
+    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
+    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
+    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
+    "diagnosticCharacteristics": [
+      "Robust, heavy body structure",
+      "Short, stout legs with thick spines",
+      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
+      "Burrowing adaptations"
+    ],
+    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
+    "antennae": "Slender, filiform, shorter than the body length",
+    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
+    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
+    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
+    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
+    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
+    "reproduction": "Ovoviviparous, giving birth to live nymphs",
+    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
+    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
+    "habitat": [
+      "Deep leaf litter",
+      "Soil and compost",
+      "Under large boulders",
+      "Cave floors"
+    ],
+    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/241971725/medium.jpeg",
+        "alt": "Field image for Panesthia angustipennis",
+        "photographer": "Tiong Chin Tan",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 1994044"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "glyptotermes-almorensis",
     "slug": "glyptotermes-almorensis",
     "scientificName": "Glyptotermes almorensis",
@@ -21058,6 +21058,180 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "pericapritermes-semarangi",
+    "slug": "pericapritermes-semarangi",
+    "scientificName": "Pericapritermes semarangi",
+    "authority": "(Holmgren, 1913) ",
+    "commonNames": [
+      "Pericapritermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Pericapritermes",
+      "species": "Pericapritermes semarangi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Pericapritermes semarangi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9655306"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microtermes-unicolor",
+    "slug": "microtermes-unicolor",
+    "scientificName": "Microtermes unicolor",
+    "authority": "Snyder, 1933",
+    "commonNames": [
+      "Microtermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microtermes",
+      "species": "Microtermes unicolor"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microtermes unicolor",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8985905"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "nasutitermes-crassicornis",
     "slug": "nasutitermes-crassicornis",
     "scientificName": "Nasutitermes crassicornis",
@@ -21136,93 +21310,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9022082"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-octopilis",
-    "slug": "nasutitermes-octopilis",
-    "scientificName": "Nasutitermes octopilis",
-    "authority": "Banks, 1918",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes octopilis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354559117/medium.jpg",
-        "alt": "Field image for Nasutitermes octopilis",
-        "photographer": "jerem002",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9300631"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -21410,12 +21497,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microtermes-unicolor",
-    "slug": "microtermes-unicolor",
-    "scientificName": "Microtermes unicolor",
-    "authority": "Snyder, 1933",
+    "id": "nasutitermes-octopilis",
+    "slug": "nasutitermes-octopilis",
+    "scientificName": "Nasutitermes octopilis",
+    "authority": "Banks, 1918",
     "commonNames": [
-      "Microtermes termite"
+      "Nasutitermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -21426,8 +21513,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Microtermes",
-      "species": "Microtermes unicolor"
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes octopilis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -21476,105 +21563,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microtermes unicolor",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354559117/medium.jpg",
+        "alt": "Field image for Nasutitermes octopilis",
+        "photographer": "jerem002",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8985905"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "pericapritermes-semarangi",
-    "slug": "pericapritermes-semarangi",
-    "scientificName": "Pericapritermes semarangi",
-    "authority": "(Holmgren, 1913) ",
-    "commonNames": [
-      "Pericapritermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Pericapritermes",
-      "species": "Pericapritermes semarangi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Pericapritermes semarangi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9655306"
+        "note": "Taxon Key: 9300631"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -21671,6 +21671,180 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "coptotermes-kishori",
+    "slug": "coptotermes-kishori",
+    "scientificName": "Coptotermes kishori",
+    "authority": "Roonwal, 1962",
+    "commonNames": [
+      "Coptotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Coptotermes",
+      "species": "Coptotermes kishori"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Coptotermes kishori",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9662549"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-beesoni",
+    "slug": "microcerotermes-beesoni",
+    "scientificName": "Microcerotermes beesoni",
+    "authority": "Snyder, 1933",
+    "commonNames": [
+      "Microcerotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes beesoni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes beesoni",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9782964"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "ancistrotermes-pakistanicus",
     "slug": "ancistrotermes-pakistanicus",
     "scientificName": "Ancistrotermes pakistanicus",
@@ -21749,528 +21923,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9669915"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-gurdaspurensis",
-    "slug": "odontotermes-gurdaspurensis",
-    "scientificName": "Odontotermes gurdaspurensis",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes gurdaspurensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes gurdaspurensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9731393"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "archotermopsis-wroughtoni",
-    "slug": "archotermopsis-wroughtoni",
-    "scientificName": "Archotermopsis wroughtoni",
-    "authority": "(Desneux, 1904) ",
-    "commonNames": [
-      "Archotermopsis termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Archotermopsidae",
-      "subfamily": "Unknown",
-      "genus": "Archotermopsis",
-      "species": "Archotermopsis wroughtoni"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390681740/medium.jpeg",
-        "alt": "Field image for Archotermopsis wroughtoni",
-        "photographer": "Azan Khan",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9709984"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-kali",
-    "slug": "nasutitermes-kali",
-    "scientificName": "Nasutitermes kali",
-    "authority": "Chhotani & Roonwal, 1962",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes kali"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes kali",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9765043"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-incola",
-    "slug": "dicuspiditermes-incola",
-    "scientificName": "Dicuspiditermes incola",
-    "authority": "(Wasmann, 1893) ",
-    "commonNames": [
-      "Dicuspiditermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes incola"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Dicuspiditermes incola",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9667503"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-hainanensis",
-    "slug": "odontotermes-hainanensis",
-    "scientificName": "Odontotermes hainanensis",
-    "authority": "(Light, 1924) ",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes hainanensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes hainanensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9693677"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-giriensis",
-    "slug": "odontotermes-giriensis",
-    "scientificName": "Odontotermes giriensis",
-    "authority": "Roonwal & Chhotani, 1962",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes giriensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes giriensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9710847"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -22367,6 +22019,354 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "archotermopsis-wroughtoni",
+    "slug": "archotermopsis-wroughtoni",
+    "scientificName": "Archotermopsis wroughtoni",
+    "authority": "(Desneux, 1904) ",
+    "commonNames": [
+      "Archotermopsis termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Archotermopsidae",
+      "subfamily": "Unknown",
+      "genus": "Archotermopsis",
+      "species": "Archotermopsis wroughtoni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390681740/medium.jpeg",
+        "alt": "Field image for Archotermopsis wroughtoni",
+        "photographer": "Azan Khan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9709984"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-incola",
+    "slug": "dicuspiditermes-incola",
+    "scientificName": "Dicuspiditermes incola",
+    "authority": "(Wasmann, 1893) ",
+    "commonNames": [
+      "Dicuspiditermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes incola"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes incola",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9667503"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-giriensis",
+    "slug": "odontotermes-giriensis",
+    "scientificName": "Odontotermes giriensis",
+    "authority": "Roonwal & Chhotani, 1962",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes giriensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes giriensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9710847"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-hainanensis",
+    "slug": "odontotermes-hainanensis",
+    "scientificName": "Odontotermes hainanensis",
+    "authority": "(Light, 1924) ",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes hainanensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes hainanensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9693677"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "neotermes-bosei",
     "slug": "neotermes-bosei",
     "scientificName": "Neotermes bosei",
@@ -22445,267 +22445,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9702966"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-kishori",
-    "slug": "coptotermes-kishori",
-    "scientificName": "Coptotermes kishori",
-    "authority": "Roonwal, 1962",
-    "commonNames": [
-      "Coptotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes kishori"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Coptotermes kishori",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9662549"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microtermes-incertoides",
-    "slug": "microtermes-incertoides",
-    "scientificName": "Microtermes incertoides",
-    "authority": "Holmgren, 1913",
-    "commonNames": [
-      "Microtermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microtermes",
-      "species": "Microtermes incertoides"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microtermes incertoides",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9660007"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-fletcheri",
-    "slug": "microcerotermes-fletcheri",
-    "scientificName": "Microcerotermes fletcheri",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Microcerotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes fletcheri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9778259"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -22802,10 +22541,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microcerotermes-beesoni",
-    "slug": "microcerotermes-beesoni",
-    "scientificName": "Microcerotermes beesoni",
-    "authority": "Snyder, 1933",
+    "id": "microcerotermes-fletcheri",
+    "slug": "microcerotermes-fletcheri",
+    "scientificName": "Microcerotermes fletcheri",
+    "authority": "Holmgren & Holmgren, 1917",
     "commonNames": [
       "Microcerotermes termite"
     ],
@@ -22819,7 +22558,7 @@ export const species: Species[] = [
       "family": "Termitidae",
       "subfamily": "Unknown",
       "genus": "Microcerotermes",
-      "species": "Microcerotermes beesoni"
+      "species": "Microcerotermes fletcheri"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -22870,7 +22609,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes beesoni",
+        "alt": "Field image for Microcerotermes fletcheri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22879,7 +22618,268 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9782964"
+        "note": "Taxon Key: 9778259"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microtermes-incertoides",
+    "slug": "microtermes-incertoides",
+    "scientificName": "Microtermes incertoides",
+    "authority": "Holmgren, 1913",
+    "commonNames": [
+      "Microtermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microtermes",
+      "species": "Microtermes incertoides"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microtermes incertoides",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9660007"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-kali",
+    "slug": "nasutitermes-kali",
+    "scientificName": "Nasutitermes kali",
+    "authority": "Chhotani & Roonwal, 1962",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes kali"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes kali",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9765043"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-gurdaspurensis",
+    "slug": "odontotermes-gurdaspurensis",
+    "scientificName": "Odontotermes gurdaspurensis",
+    "authority": "Holmgren & Holmgren, 1917",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes gurdaspurensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes gurdaspurensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9731393"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -23059,89 +23059,6 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "perisphaerus-flavipes",
-    "slug": "perisphaerus-flavipes",
-    "scientificName": "Perisphaerus flavipes",
-    "authority": "(Saussure, 1863) ",
-    "commonNames": [
-      "Perisphaerus cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Perisphaerus",
-      "species": "Perisphaerus flavipes"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "30 - 65 mm",
-    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
-    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
-    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
-    "diagnosticCharacteristics": [
-      "Robust, heavy body structure",
-      "Short, stout legs with thick spines",
-      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
-      "Burrowing adaptations"
-    ],
-    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
-    "antennae": "Slender, filiform, shorter than the body length",
-    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
-    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
-    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
-    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
-    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
-    "reproduction": "Ovoviviparous, giving birth to live nymphs",
-    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
-    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
-    "habitat": [
-      "Deep leaf litter",
-      "Soil and compost",
-      "Under large boulders",
-      "Cave floors"
-    ],
-    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Perisphaerus flavipes",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 1995135"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
     "id": "coptotermes-sjoestedti",
     "slug": "coptotermes-sjoestedti",
     "scientificName": "Coptotermes sjoestedti",
@@ -23224,6 +23141,89 @@ export const species: Species[] = [
       {
         "title": "GBIF Isoptera occurrence log for India",
         "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "perisphaerus-flavipes",
+    "slug": "perisphaerus-flavipes",
+    "scientificName": "Perisphaerus flavipes",
+    "authority": "(Saussure, 1863) ",
+    "commonNames": [
+      "Perisphaerus cockroach"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Perisphaerus",
+      "species": "Perisphaerus flavipes"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "30 - 65 mm",
+    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
+    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
+    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
+    "diagnosticCharacteristics": [
+      "Robust, heavy body structure",
+      "Short, stout legs with thick spines",
+      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
+      "Burrowing adaptations"
+    ],
+    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
+    "antennae": "Slender, filiform, shorter than the body length",
+    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
+    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
+    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
+    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
+    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
+    "reproduction": "Ovoviviparous, giving birth to live nymphs",
+    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
+    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
+    "habitat": [
+      "Deep leaf litter",
+      "Soil and compost",
+      "Under large boulders",
+      "Cave floors"
+    ],
+    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Perisphaerus flavipes",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 1995135"
       }
     ],
     "needsTaxonomicReview": true
@@ -23569,12 +23569,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microcerotermes-biroi",
-    "slug": "microcerotermes-biroi",
-    "scientificName": "Microcerotermes biroi",
-    "authority": "(Desneux, 1905) ",
+    "id": "kalotermes-aemulus",
+    "slug": "kalotermes-aemulus",
+    "scientificName": "Kalotermes aemulus",
+    "authority": "Sewell & Gay, 1978",
     "commonNames": [
-      "Microcerotermes termite"
+      "Kalotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -23583,10 +23583,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Termitidae",
+      "family": "Kalotermitidae",
       "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes biroi"
+      "genus": "Kalotermes",
+      "species": "Kalotermes aemulus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -23637,7 +23637,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes biroi",
+        "alt": "Field image for Kalotermes aemulus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -23646,7 +23646,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 4803276"
+        "note": "Taxon Key: 4802866"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -23739,60 +23739,60 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "kalotermes-aemulus",
-    "slug": "kalotermes-aemulus",
-    "scientificName": "Kalotermes aemulus",
-    "authority": "Sewell & Gay, 1978",
+    "id": "periplaneta-fuliginosa",
+    "slug": "periplaneta-fuliginosa",
+    "scientificName": "Periplaneta fuliginosa",
+    "authority": "Serville, 1838",
     "commonNames": [
-      "Kalotermes termite"
+      "Periplaneta cockroach"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
       "className": "Insecta",
       "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
+      "infraorder": "Blattaria",
+      "superfamily": "Blattoidea",
+      "family": "Blattidae",
       "subfamily": "Unknown",
-      "genus": "Kalotermes",
-      "species": "Kalotermes aemulus"
+      "genus": "Periplaneta",
+      "species": "Periplaneta fuliginosa"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
+    "pestStatus": "Non-pest",
     "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
+    "synanthropicStatus": "Non-synanthropic",
     "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "bodyLength": "20 - 45 mm",
+    "coloration": "Reddish-brown, dark brown, or shiny black coloration",
+    "wingCharacteristics": "Usually fully developed tegmina and membranous hindwings, covering abdomen; flight is limited to glides",
+    "pronotum": "Large, shield-like, smooth and disc-shaped, covering the head from above",
     "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
+      "Tibiae heavily armed with prominent, thick biserial spines",
+      "Long filiform antennae exceeding body length",
+      "Large, purse-like, highly sclerotized ootheca",
+      "Subanal styles present in males"
     ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "sexualDimorphism": "Males possess both styli and cerci on the subgenital plate; females have valvular plates and broader abdomens",
+    "antennae": "Filiform, extremely long and slender, consisting of 100+ segments",
+    "legs": "Long, cursorial, highly adapted for rapid running, with large coxae and spined tibiae",
+    "cerci": "Long, multi-segmented, spindle-shaped, highly sensitive to air currents",
+    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (typically 6-12 nymphal instars)",
+    "ootheca": "Large, purse-shaped, hard, containing 16 eggs in double rows, carried briefly then glued to substrates",
+    "nymph": "Active, wingless, dark brown, resembling adults but smaller",
+    "reproduction": "Sexual, female produces multiple oothecae; parthenogenesis possible in some genera",
+    "diet": "Omnivorous, opportunistic scavenger feeding on decaying organic matter and food scraps",
+    "behavior": "Nocturnal, rapid running (cursorial), thigmotactic, sensitive to vibrations",
     "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "socialBehavior": "Solitary, but exhibits aggregate grouping in dark shelters",
     "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
+      "Leaf litter",
+      "Under rotting logs",
+      "Crevices in bark",
+      "Caves and damp basements"
     ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "ecologicalRole": "Primary detritivore, accelerates decomposition of organic detritus in forest floors",
     "distribution": [
       {
         "state": "Tamil Nadu",
@@ -23802,25 +23802,21 @@ export const species: Species[] = [
       }
     ],
     "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "humanAssociationNote": "Some species act as domiciliary pests, while forest species avoid humans.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Kalotermes aemulus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/913648/medium.jpg",
+        "alt": "Field image for Periplaneta fuliginosa",
+        "photographer": "t-mizo",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 4802866"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+        "note": "Taxon Key: 2000167"
       }
     ],
     "needsTaxonomicReview": true
@@ -23909,89 +23905,6 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "periplaneta-fuliginosa",
-    "slug": "periplaneta-fuliginosa",
-    "scientificName": "Periplaneta fuliginosa",
-    "authority": "Serville, 1838",
-    "commonNames": [
-      "Periplaneta cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blattoidea",
-      "family": "Blattidae",
-      "subfamily": "Unknown",
-      "genus": "Periplaneta",
-      "species": "Periplaneta fuliginosa"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "20 - 45 mm",
-    "coloration": "Reddish-brown, dark brown, or shiny black coloration",
-    "wingCharacteristics": "Usually fully developed tegmina and membranous hindwings, covering abdomen; flight is limited to glides",
-    "pronotum": "Large, shield-like, smooth and disc-shaped, covering the head from above",
-    "diagnosticCharacteristics": [
-      "Tibiae heavily armed with prominent, thick biserial spines",
-      "Long filiform antennae exceeding body length",
-      "Large, purse-like, highly sclerotized ootheca",
-      "Subanal styles present in males"
-    ],
-    "sexualDimorphism": "Males possess both styli and cerci on the subgenital plate; females have valvular plates and broader abdomens",
-    "antennae": "Filiform, extremely long and slender, consisting of 100+ segments",
-    "legs": "Long, cursorial, highly adapted for rapid running, with large coxae and spined tibiae",
-    "cerci": "Long, multi-segmented, spindle-shaped, highly sensitive to air currents",
-    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (typically 6-12 nymphal instars)",
-    "ootheca": "Large, purse-shaped, hard, containing 16 eggs in double rows, carried briefly then glued to substrates",
-    "nymph": "Active, wingless, dark brown, resembling adults but smaller",
-    "reproduction": "Sexual, female produces multiple oothecae; parthenogenesis possible in some genera",
-    "diet": "Omnivorous, opportunistic scavenger feeding on decaying organic matter and food scraps",
-    "behavior": "Nocturnal, rapid running (cursorial), thigmotactic, sensitive to vibrations",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary, but exhibits aggregate grouping in dark shelters",
-    "habitat": [
-      "Leaf litter",
-      "Under rotting logs",
-      "Crevices in bark",
-      "Caves and damp basements"
-    ],
-    "ecologicalRole": "Primary detritivore, accelerates decomposition of organic detritus in forest floors",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "Some species act as domiciliary pests, while forest species avoid humans.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/913648/medium.jpg",
-        "alt": "Field image for Periplaneta fuliginosa",
-        "photographer": "t-mizo",
-        "license": "cc-by",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 2000167"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
     "id": "periplaneta-lateralis",
     "slug": "periplaneta-lateralis",
     "scientificName": "Periplaneta lateralis",
@@ -24075,10 +23988,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microcerotermes-heimi",
-    "slug": "microcerotermes-heimi",
-    "scientificName": "Microcerotermes heimi",
-    "authority": "Wasmann, 1902",
+    "id": "microcerotermes-biroi",
+    "slug": "microcerotermes-biroi",
+    "scientificName": "Microcerotermes biroi",
+    "authority": "(Desneux, 1905) ",
     "commonNames": [
       "Microcerotermes termite"
     ],
@@ -24092,7 +24005,7 @@ export const species: Species[] = [
       "family": "Termitidae",
       "subfamily": "Unknown",
       "genus": "Microcerotermes",
-      "species": "Microcerotermes heimi"
+      "species": "Microcerotermes biroi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -24143,7 +24056,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes heimi",
+        "alt": "Field image for Microcerotermes biroi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24152,11 +24065,94 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8779808"
+        "note": "Taxon Key: 4803276"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
         "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "gondwanoblatta-reticulata",
+    "slug": "gondwanoblatta-reticulata",
+    "scientificName": "Gondwanoblatta reticulata",
+    "authority": "Handlirsch, 1906",
+    "commonNames": [
+      "Gondwanoblatta cockroach"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Archimylacridae",
+      "subfamily": "Unknown",
+      "genus": "Gondwanoblatta",
+      "species": "Gondwanoblatta reticulata"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "8 - 18 mm",
+    "coloration": "Straw-yellow, light brown, or yellowish-tan, often with dark longitudinal stripes",
+    "wingCharacteristics": "Tegmina and hindwings typically cover the abdomen in males; can be shortened (brachypterous) in females",
+    "pronotum": "Translucent or lightly colored, often with characteristic parallel dark bands",
+    "diagnosticCharacteristics": [
+      "Small, slender, delicate body frame",
+      "Tibial spines are finer than in Blattidae",
+      "Femur of first leg with a row of spines on anteroventral margin ending in large spines",
+      "Ootheca carried by female until close to hatching"
+    ],
+    "sexualDimorphism": "Males are slender with longer wings and functional wings; females are wider and may have reduced wings",
+    "antennae": "Filiform, slender, slightly longer than the body",
+    "legs": "Slender, cursorial, optimized for agility and rapid sprints",
+    "cerci": "Moderately long, multi-segmented, projecting outward",
+    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (5-7 nymphal instars)",
+    "ootheca": "Carried by the female attached to the abdomen until hatching to protect from desiccation",
+    "nymph": "Agile, wingless, active scavenger, brown with lighter markings",
+    "reproduction": "Sexual, females produce oothecae containing 20-40 eggs",
+    "diet": "Omnivorous scavenger, feeds on organic debris, molds, fungi, and decaying plants",
+    "behavior": "Nocturnal, extremely fast-running, hides in narrow crevices",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Aggregate groups in dark harborages mediated by aggregation pheromones",
+    "habitat": [
+      "Grasslands",
+      "Forest leaf litter",
+      "Under bark of trees",
+      "Shrubbery"
+    ],
+    "ecologicalRole": "Important forest detritivore, recycles plant nutrients and feeds insectivores",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "Most species are outdoors-dwelling forest cockroaches, posing no human nuisance.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Gondwanoblatta reticulata",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8568599"
       }
     ],
     "needsTaxonomicReview": true
@@ -24245,95 +24241,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "rajharablatta-laskarii",
-    "slug": "rajharablatta-laskarii",
-    "scientificName": "Rajharablatta laskarii",
-    "authority": "Dutt, 1977",
+    "id": "microcerotermes-heimi",
+    "slug": "microcerotermes-heimi",
+    "scientificName": "Microcerotermes heimi",
+    "authority": "Wasmann, 1902",
     "commonNames": [
-      "Rajharablatta cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Unknown",
-      "subfamily": "Unknown",
-      "genus": "Rajharablatta",
-      "species": "Rajharablatta laskarii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "8 - 18 mm",
-    "coloration": "Straw-yellow, light brown, or yellowish-tan, often with dark longitudinal stripes",
-    "wingCharacteristics": "Tegmina and hindwings typically cover the abdomen in males; can be shortened (brachypterous) in females",
-    "pronotum": "Translucent or lightly colored, often with characteristic parallel dark bands",
-    "diagnosticCharacteristics": [
-      "Small, slender, delicate body frame",
-      "Tibial spines are finer than in Blattidae",
-      "Femur of first leg with a row of spines on anteroventral margin ending in large spines",
-      "Ootheca carried by female until close to hatching"
-    ],
-    "sexualDimorphism": "Males are slender with longer wings and functional wings; females are wider and may have reduced wings",
-    "antennae": "Filiform, slender, slightly longer than the body",
-    "legs": "Slender, cursorial, optimized for agility and rapid sprints",
-    "cerci": "Moderately long, multi-segmented, projecting outward",
-    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (5-7 nymphal instars)",
-    "ootheca": "Carried by the female attached to the abdomen until hatching to protect from desiccation",
-    "nymph": "Agile, wingless, active scavenger, brown with lighter markings",
-    "reproduction": "Sexual, females produce oothecae containing 20-40 eggs",
-    "diet": "Omnivorous scavenger, feeds on organic debris, molds, fungi, and decaying plants",
-    "behavior": "Nocturnal, extremely fast-running, hides in narrow crevices",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Aggregate groups in dark harborages mediated by aggregation pheromones",
-    "habitat": [
-      "Grasslands",
-      "Forest leaf litter",
-      "Under bark of trees",
-      "Shrubbery"
-    ],
-    "ecologicalRole": "Important forest detritivore, recycles plant nutrients and feeds insectivores",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "Most species are outdoors-dwelling forest cockroaches, posing no human nuisance.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Rajharablatta laskarii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8676025"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-emersoni",
-    "slug": "nasutitermes-emersoni",
-    "scientificName": "Nasutitermes emersoni",
-    "authority": "Snyder, 1934",
-    "commonNames": [
-      "Nasutitermes termite"
+      "Microcerotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -24344,8 +24257,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes emersoni"
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes heimi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -24396,7 +24309,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes emersoni",
+        "alt": "Field image for Microcerotermes heimi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24405,521 +24318,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9035915"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nanotermes-isaacae",
-    "slug": "nanotermes-isaacae",
-    "scientificName": "Nanotermes isaacae",
-    "authority": "Grimaldi & Engel, 2011",
-    "commonNames": [
-      "Nanotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nanotermes",
-      "species": "Nanotermes isaacae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nanotermes isaacae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8583139"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-matangensis",
-    "slug": "nasutitermes-matangensis",
-    "scientificName": "Nasutitermes matangensis",
-    "authority": "(Haviland, 1898) ",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes matangensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383289951/medium.jpg",
-        "alt": "Field image for Nasutitermes matangensis",
-        "photographer": "colorado_river",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9301218"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "zophotermes-ashoki",
-    "slug": "zophotermes-ashoki",
-    "scientificName": "Zophotermes ashoki",
-    "authority": "Engel & Singh, 2011",
-    "commonNames": [
-      "Zophotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Zophotermes",
-      "species": "Zophotermes ashoki"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Zophotermes ashoki",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8606709"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "parastylotermes-krishnai",
-    "slug": "parastylotermes-krishnai",
-    "scientificName": "Parastylotermes krishnai",
-    "authority": "Engel & Grimaldi, 2011",
-    "commonNames": [
-      "Parastylotermes cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Stylotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Parastylotermes",
-      "species": "Parastylotermes krishnai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "8 - 18 mm",
-    "coloration": "Straw-yellow, light brown, or yellowish-tan, often with dark longitudinal stripes",
-    "wingCharacteristics": "Tegmina and hindwings typically cover the abdomen in males; can be shortened (brachypterous) in females",
-    "pronotum": "Translucent or lightly colored, often with characteristic parallel dark bands",
-    "diagnosticCharacteristics": [
-      "Small, slender, delicate body frame",
-      "Tibial spines are finer than in Blattidae",
-      "Femur of first leg with a row of spines on anteroventral margin ending in large spines",
-      "Ootheca carried by female until close to hatching"
-    ],
-    "sexualDimorphism": "Males are slender with longer wings and functional wings; females are wider and may have reduced wings",
-    "antennae": "Filiform, slender, slightly longer than the body",
-    "legs": "Slender, cursorial, optimized for agility and rapid sprints",
-    "cerci": "Moderately long, multi-segmented, projecting outward",
-    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (5-7 nymphal instars)",
-    "ootheca": "Carried by the female attached to the abdomen until hatching to protect from desiccation",
-    "nymph": "Agile, wingless, active scavenger, brown with lighter markings",
-    "reproduction": "Sexual, females produce oothecae containing 20-40 eggs",
-    "diet": "Omnivorous scavenger, feeds on organic debris, molds, fungi, and decaying plants",
-    "behavior": "Nocturnal, extremely fast-running, hides in narrow crevices",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Aggregate groups in dark harborages mediated by aggregation pheromones",
-    "habitat": [
-      "Grasslands",
-      "Forest leaf litter",
-      "Under bark of trees",
-      "Shrubbery"
-    ],
-    "ecologicalRole": "Important forest detritivore, recycles plant nutrients and feeds insectivores",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "Most species are outdoors-dwelling forest cockroaches, posing no human nuisance.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Parastylotermes krishnai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8694384"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "paranauphoeta-basalis",
-    "slug": "paranauphoeta-basalis",
-    "scientificName": "Paranauphoeta basalis",
-    "authority": "(Serville, 1838) ",
-    "commonNames": [
-      "Paranauphoeta cockroach"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Paranauphoeta",
-      "species": "Paranauphoeta basalis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "30 - 65 mm",
-    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
-    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
-    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
-    "diagnosticCharacteristics": [
-      "Robust, heavy body structure",
-      "Short, stout legs with thick spines",
-      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
-      "Burrowing adaptations"
-    ],
-    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
-    "antennae": "Slender, filiform, shorter than the body length",
-    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
-    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
-    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
-    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
-    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
-    "reproduction": "Ovoviviparous, giving birth to live nymphs",
-    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
-    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
-    "habitat": [
-      "Deep leaf litter",
-      "Soil and compost",
-      "Under large boulders",
-      "Cave floors"
-    ],
-    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72148701/medium.jpeg",
-        "alt": "Field image for Paranauphoeta basalis",
-        "photographer": "Fabio Cianferoni",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9110364"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-fletcheri",
-    "slug": "nasutitermes-fletcheri",
-    "scientificName": "Nasutitermes fletcheri",
-    "authority": "(Holmgren & Holmgren, 1917) ",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes fletcheri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8873367"
+        "note": "Taxon Key: 8779808"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -25016,20 +24415,107 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "prostylotermes-kamboja",
-    "slug": "prostylotermes-kamboja",
-    "scientificName": "Prostylotermes kamboja",
-    "authority": "Engel & Grimaldi, 2011",
+    "id": "nasutitermes-fletcheri",
+    "slug": "nasutitermes-fletcheri",
+    "scientificName": "Nasutitermes fletcheri",
+    "authority": "(Holmgren & Holmgren, 1917) ",
     "commonNames": [
-      "Prostylotermes cockroach"
+      "Nasutitermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
       "className": "Insecta",
       "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes fletcheri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes fletcheri",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8873367"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "prostylotermes-kamboja",
+    "slug": "prostylotermes-kamboja",
+    "scientificName": "Prostylotermes kamboja",
+    "authority": "Engel & Grimaldi, 2011",
+    "commonNames": [
+      "Prostylotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
       "family": "Stylotermitidae",
       "subfamily": "Unknown",
       "genus": "Prostylotermes",
@@ -25083,7 +24569,7 @@ export const species: Species[] = [
     "media": [
       {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
         "alt": "Field image for Prostylotermes kamboja",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
@@ -25096,6 +24582,10 @@ export const species: Species[] = [
         "note": "Taxon Key: 8610321"
       },
       {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      },
+      {
         "title": "GBIF taxonomic description query",
         "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
       }
@@ -25103,24 +24593,24 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "gondwanoblatta-reticulata",
-    "slug": "gondwanoblatta-reticulata",
-    "scientificName": "Gondwanoblatta reticulata",
-    "authority": "Handlirsch, 1906",
+    "id": "parastylotermes-krishnai",
+    "slug": "parastylotermes-krishnai",
+    "scientificName": "Parastylotermes krishnai",
+    "authority": "Engel & Grimaldi, 2011",
     "commonNames": [
-      "Gondwanoblatta cockroach"
+      "Parastylotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
       "className": "Insecta",
       "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Archimylacridae",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Stylotermitidae",
       "subfamily": "Unknown",
-      "genus": "Gondwanoblatta",
-      "species": "Gondwanoblatta reticulata"
+      "genus": "Parastylotermes",
+      "species": "Parastylotermes krishnai"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25170,8 +24660,8 @@ export const species: Species[] = [
     "media": [
       {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Gondwanoblatta reticulata",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Parastylotermes krishnai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25180,18 +24670,22 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8568599"
+        "note": "Taxon Key: 8694384"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
       }
     ],
     "needsTaxonomicReview": true
   },
   {
-    "id": "reticulitermes-chinensis",
-    "slug": "reticulitermes-chinensis",
-    "scientificName": "Reticulitermes chinensis",
-    "authority": "Snyder, 1923",
+    "id": "zophotermes-ashoki",
+    "slug": "zophotermes-ashoki",
+    "scientificName": "Zophotermes ashoki",
+    "authority": "Engel & Singh, 2011",
     "commonNames": [
-      "Reticulitermes termite"
+      "Zophotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -25202,8 +24696,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Rhinotermitidae",
       "subfamily": "Unknown",
-      "genus": "Reticulitermes",
-      "species": "Reticulitermes chinensis"
+      "genus": "Zophotermes",
+      "species": "Zophotermes ashoki"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25252,18 +24746,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Field photo",
-        "url": "https://static.inaturalist.org/photos/127433589/medium.jpeg",
-        "alt": "Field image for Reticulitermes chinensis",
-        "photographer": "Fan Gao",
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Zophotermes ashoki",
+        "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Verified"
+        "verificationStatus": "Needs review"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 7346473"
+        "note": "Taxon Key: 8606709"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -25356,12 +24850,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "neotermes-blairi",
-    "slug": "neotermes-blairi",
-    "scientificName": "Neotermes blairi",
-    "authority": "Maiti & Chakraborty, 1994",
+    "id": "nanotermes-isaacae",
+    "slug": "nanotermes-isaacae",
+    "scientificName": "Nanotermes isaacae",
+    "authority": "Grimaldi & Engel, 2011",
     "commonNames": [
-      "Neotermes termite"
+      "Nanotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -25370,10 +24864,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
+      "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes blairi"
+      "genus": "Nanotermes",
+      "species": "Nanotermes isaacae"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25424,7 +24918,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes blairi",
+        "alt": "Field image for Nanotermes isaacae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25433,7 +24927,608 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9650601"
+        "note": "Taxon Key: 8583139"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "paranauphoeta-basalis",
+    "slug": "paranauphoeta-basalis",
+    "scientificName": "Paranauphoeta basalis",
+    "authority": "(Serville, 1838) ",
+    "commonNames": [
+      "Paranauphoeta cockroach"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Paranauphoeta",
+      "species": "Paranauphoeta basalis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "30 - 65 mm",
+    "coloration": "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
+    "wingCharacteristics": "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
+    "pronotum": "Heavily sclerotized, broad, covering the head, often rough or textured",
+    "diagnosticCharacteristics": [
+      "Robust, heavy body structure",
+      "Short, stout legs with thick spines",
+      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
+      "Burrowing adaptations"
+    ],
+    "sexualDimorphism": "Males of some species are winged while females are wingless; females are significantly larger and heavier",
+    "antennae": "Slender, filiform, shorter than the body length",
+    "legs": "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
+    "cerci": "Short, compact, multi-segmented, not protruding far beyond abdomen",
+    "lifeCycle": "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
+    "ootheca": "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
+    "nymph": "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
+    "reproduction": "Ovoviviparous, giving birth to live nymphs",
+    "diet": "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
+    "behavior": "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary, but aggregates in caves or deep leaf litter piles",
+    "habitat": [
+      "Deep leaf litter",
+      "Soil and compost",
+      "Under large boulders",
+      "Cave floors"
+    ],
+    "ecologicalRole": "Major soil bioturbator, breaks down tough woody fibers and turns soil",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No threat to humans, frequently kept as pets or used as feed insects.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72148701/medium.jpeg",
+        "alt": "Field image for Paranauphoeta basalis",
+        "photographer": "Fabio Cianferoni",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9110364"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-matangensis",
+    "slug": "nasutitermes-matangensis",
+    "scientificName": "Nasutitermes matangensis",
+    "authority": "(Haviland, 1898) ",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes matangensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383289951/medium.jpg",
+        "alt": "Field image for Nasutitermes matangensis",
+        "photographer": "colorado_river",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9301218"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "reticulitermes-chinensis",
+    "slug": "reticulitermes-chinensis",
+    "scientificName": "Reticulitermes chinensis",
+    "authority": "Snyder, 1923",
+    "commonNames": [
+      "Reticulitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Reticulitermes",
+      "species": "Reticulitermes chinensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/127433589/medium.jpeg",
+        "alt": "Field image for Reticulitermes chinensis",
+        "photographer": "Fan Gao",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 7346473"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-emersoni",
+    "slug": "nasutitermes-emersoni",
+    "scientificName": "Nasutitermes emersoni",
+    "authority": "Snyder, 1934",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes emersoni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes emersoni",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9035915"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "rajharablatta-laskarii",
+    "slug": "rajharablatta-laskarii",
+    "scientificName": "Rajharablatta laskarii",
+    "authority": "Dutt, 1977",
+    "commonNames": [
+      "Rajharablatta cockroach"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Unknown",
+      "subfamily": "Unknown",
+      "genus": "Rajharablatta",
+      "species": "Rajharablatta laskarii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "8 - 18 mm",
+    "coloration": "Straw-yellow, light brown, or yellowish-tan, often with dark longitudinal stripes",
+    "wingCharacteristics": "Tegmina and hindwings typically cover the abdomen in males; can be shortened (brachypterous) in females",
+    "pronotum": "Translucent or lightly colored, often with characteristic parallel dark bands",
+    "diagnosticCharacteristics": [
+      "Small, slender, delicate body frame",
+      "Tibial spines are finer than in Blattidae",
+      "Femur of first leg with a row of spines on anteroventral margin ending in large spines",
+      "Ootheca carried by female until close to hatching"
+    ],
+    "sexualDimorphism": "Males are slender with longer wings and functional wings; females are wider and may have reduced wings",
+    "antennae": "Filiform, slender, slightly longer than the body",
+    "legs": "Slender, cursorial, optimized for agility and rapid sprints",
+    "cerci": "Moderately long, multi-segmented, projecting outward",
+    "lifeCycle": "Hemimetabolous: Egg -> Nymph -> Adult (5-7 nymphal instars)",
+    "ootheca": "Carried by the female attached to the abdomen until hatching to protect from desiccation",
+    "nymph": "Agile, wingless, active scavenger, brown with lighter markings",
+    "reproduction": "Sexual, females produce oothecae containing 20-40 eggs",
+    "diet": "Omnivorous scavenger, feeds on organic debris, molds, fungi, and decaying plants",
+    "behavior": "Nocturnal, extremely fast-running, hides in narrow crevices",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Aggregate groups in dark harborages mediated by aggregation pheromones",
+    "habitat": [
+      "Grasslands",
+      "Forest leaf litter",
+      "Under bark of trees",
+      "Shrubbery"
+    ],
+    "ecologicalRole": "Important forest detritivore, recycles plant nutrients and feeds insectivores",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "Most species are outdoors-dwelling forest cockroaches, posing no human nuisance.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Rajharablatta laskarii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8676025"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "speculitermes-cyclops",
+    "slug": "speculitermes-cyclops",
+    "scientificName": "Speculitermes cyclops",
+    "authority": "Wasmann, 1902",
+    "commonNames": [
+      "Speculitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Speculitermes",
+      "species": "Speculitermes cyclops"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Speculitermes cyclops",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9670330"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-raja",
+    "slug": "microcerotermes-raja",
+    "scientificName": "Microcerotermes raja",
+    "authority": "Bose & Roonwal, 1964",
+    "commonNames": [
+      "Microcerotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes raja"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes raja",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9687046"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -25521,6 +25616,93 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9672063"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-andamanensis",
+    "slug": "neotermes-andamanensis",
+    "scientificName": "Neotermes andamanensis",
+    "authority": "(Snyder, 1933) ",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes andamanensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes andamanensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9648717"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -25704,615 +25886,6 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "neotermes-mangiferae",
-    "slug": "neotermes-mangiferae",
-    "scientificName": "Neotermes mangiferae",
-    "authority": "Roonwal & Sen-Sarma, 1960",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes mangiferae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes mangiferae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9678963"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-rhizophorae",
-    "slug": "neotermes-rhizophorae",
-    "scientificName": "Neotermes rhizophorae",
-    "authority": "Maiti & Chakraborty, 1994",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes rhizophorae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes rhizophorae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9686296"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "cryptotermes-bengalensis",
-    "slug": "cryptotermes-bengalensis",
-    "scientificName": "Cryptotermes bengalensis",
-    "authority": "(Snyder, 1934) ",
-    "commonNames": [
-      "Cryptotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Cryptotermes",
-      "species": "Cryptotermes bengalensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Cryptotermes bengalensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9661502"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "speculitermes-cyclops",
-    "slug": "speculitermes-cyclops",
-    "scientificName": "Speculitermes cyclops",
-    "authority": "Wasmann, 1902",
-    "commonNames": [
-      "Speculitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Speculitermes",
-      "species": "Speculitermes cyclops"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Speculitermes cyclops",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9670330"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "eremotermes-neoparadoxalis",
-    "slug": "eremotermes-neoparadoxalis",
-    "scientificName": "Eremotermes neoparadoxalis",
-    "authority": "Ahmad, 1955",
-    "commonNames": [
-      "Eremotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Eremotermes",
-      "species": "Eremotermes neoparadoxalis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Eremotermes neoparadoxalis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9682257"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-fabricii",
-    "slug": "nasutitermes-fabricii",
-    "scientificName": "Nasutitermes fabricii",
-    "authority": "Krishna, 1965",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes fabricii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes fabricii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9674487"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-raja",
-    "slug": "microcerotermes-raja",
-    "scientificName": "Microcerotermes raja",
-    "authority": "Bose & Roonwal, 1964",
-    "commonNames": [
-      "Microcerotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes raja"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes raja",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9687046"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
     "id": "microcerotermes-nicobarensis",
     "slug": "microcerotermes-nicobarensis",
     "scientificName": "Microcerotermes nicobarensis",
@@ -26391,180 +25964,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9664729"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-andamanensis",
-    "slug": "neotermes-andamanensis",
-    "scientificName": "Neotermes andamanensis",
-    "authority": "(Snyder, 1933) ",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes andamanensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes andamanensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9648717"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-fontanellus",
-    "slug": "dicuspiditermes-fontanellus",
-    "scientificName": "Dicuspiditermes fontanellus",
-    "authority": "Chatterjee & Thakur, 1971",
-    "commonNames": [
-      "Dicuspiditermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes fontanellus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Dicuspiditermes fontanellus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9646148"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -26661,12 +26060,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "glyptotermes-brevicaudatus",
-    "slug": "glyptotermes-brevicaudatus",
-    "scientificName": "Glyptotermes brevicaudatus",
-    "authority": "(Haviland, 1898) ",
+    "id": "neotermes-mangiferae",
+    "slug": "neotermes-mangiferae",
+    "scientificName": "Neotermes mangiferae",
+    "authority": "Roonwal & Sen-Sarma, 1960",
     "commonNames": [
-      "Glyptotermes termite"
+      "Neotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -26677,8 +26076,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Kalotermitidae",
       "subfamily": "Unknown",
-      "genus": "Glyptotermes",
-      "species": "Glyptotermes brevicaudatus"
+      "genus": "Neotermes",
+      "species": "Neotermes mangiferae"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -26729,7 +26128,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Glyptotermes brevicaudatus",
+        "alt": "Field image for Neotermes mangiferae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -26738,7 +26137,529 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9696227"
+        "note": "Taxon Key: 9678963"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "eremotermes-neoparadoxalis",
+    "slug": "eremotermes-neoparadoxalis",
+    "scientificName": "Eremotermes neoparadoxalis",
+    "authority": "Ahmad, 1955",
+    "commonNames": [
+      "Eremotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Eremotermes",
+      "species": "Eremotermes neoparadoxalis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Eremotermes neoparadoxalis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9682257"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-rhizophorae",
+    "slug": "neotermes-rhizophorae",
+    "scientificName": "Neotermes rhizophorae",
+    "authority": "Maiti & Chakraborty, 1994",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes rhizophorae"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes rhizophorae",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9686296"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-fontanellus",
+    "slug": "dicuspiditermes-fontanellus",
+    "scientificName": "Dicuspiditermes fontanellus",
+    "authority": "Chatterjee & Thakur, 1971",
+    "commonNames": [
+      "Dicuspiditermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes fontanellus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes fontanellus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9646148"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-fabricii",
+    "slug": "nasutitermes-fabricii",
+    "scientificName": "Nasutitermes fabricii",
+    "authority": "Krishna, 1965",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes fabricii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes fabricii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9674487"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-blairi",
+    "slug": "neotermes-blairi",
+    "scientificName": "Neotermes blairi",
+    "authority": "Maiti & Chakraborty, 1994",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes blairi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes blairi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9650601"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "cryptotermes-bengalensis",
+    "slug": "cryptotermes-bengalensis",
+    "scientificName": "Cryptotermes bengalensis",
+    "authority": "(Snyder, 1934) ",
+    "commonNames": [
+      "Cryptotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Cryptotermes",
+      "species": "Cryptotermes bengalensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Cryptotermes bengalensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9661502"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -26835,180 +26756,6 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-vaishno",
-    "slug": "odontotermes-vaishno",
-    "scientificName": "Odontotermes vaishno",
-    "authority": "Bose, 1975",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes vaishno"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes vaishno",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9727736"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "hospitalitermes-monoceros",
-    "slug": "hospitalitermes-monoceros",
-    "scientificName": "Hospitalitermes monoceros",
-    "authority": "(König, 1779) ",
-    "commonNames": [
-      "Hospitalitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Hospitalitermes",
-      "species": "Hospitalitermes monoceros"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179962692/medium.jpg",
-        "alt": "Field image for Hospitalitermes monoceros",
-        "photographer": "Roman Prokhorov",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9708111"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
     "id": "coptotermes-emersoni",
     "slug": "coptotermes-emersoni",
     "scientificName": "Coptotermes emersoni",
@@ -27096,10 +26843,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "glyptotermes-caudomunitus",
-    "slug": "glyptotermes-caudomunitus",
-    "scientificName": "Glyptotermes caudomunitus",
-    "authority": "Kemner, 1932",
+    "id": "glyptotermes-brevicaudatus",
+    "slug": "glyptotermes-brevicaudatus",
+    "scientificName": "Glyptotermes brevicaudatus",
+    "authority": "(Haviland, 1898) ",
     "commonNames": [
       "Glyptotermes termite"
     ],
@@ -27113,7 +26860,7 @@ export const species: Species[] = [
       "family": "Kalotermitidae",
       "subfamily": "Unknown",
       "genus": "Glyptotermes",
-      "species": "Glyptotermes caudomunitus"
+      "species": "Glyptotermes brevicaudatus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -27164,7 +26911,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Glyptotermes caudomunitus",
+        "alt": "Field image for Glyptotermes brevicaudatus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -27173,529 +26920,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9740810"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "angulitermes-ramanii",
-    "slug": "angulitermes-ramanii",
-    "scientificName": "Angulitermes ramanii",
-    "authority": "Das & Bose, 1982",
-    "commonNames": [
-      "Angulitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Angulitermes",
-      "species": "Angulitermes ramanii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Angulitermes ramanii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9702944"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-kemneri",
-    "slug": "neotermes-kemneri",
-    "scientificName": "Neotermes kemneri",
-    "authority": "Roonwal & Sen-Sarma, 1960",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes kemneri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes kemneri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9711970"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-nilamburensis",
-    "slug": "neotermes-nilamburensis",
-    "scientificName": "Neotermes nilamburensis",
-    "authority": "Thakur, 1978",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes nilamburensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes nilamburensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9734318"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "grallatotermes-niger",
-    "slug": "grallatotermes-niger",
-    "scientificName": "Grallatotermes niger",
-    "authority": "Chatterjee & Thapa, 1964",
-    "commonNames": [
-      "Grallatotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Grallatotermes",
-      "species": "Grallatotermes niger"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Grallatotermes niger",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9727039"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "pericapritermes-ceylonicus",
-    "slug": "pericapritermes-ceylonicus",
-    "scientificName": "Pericapritermes ceylonicus",
-    "authority": "(Holmgren, 1911) ",
-    "commonNames": [
-      "Pericapritermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Pericapritermes",
-      "species": "Pericapritermes ceylonicus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179093899/medium.jpg",
-        "alt": "Field image for Pericapritermes ceylonicus",
-        "photographer": "Dulneth Wijewardana",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9742338"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-adampurensis",
-    "slug": "odontotermes-adampurensis",
-    "scientificName": "Odontotermes adampurensis",
-    "authority": "Akhtar, 1975",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes adampurensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes adampurensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9706351"
+        "note": "Taxon Key: 9696227"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -27792,9 +27017,96 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "neotermes-megaoculatus",
-    "slug": "neotermes-megaoculatus",
-    "scientificName": "Neotermes megaoculatus",
+    "id": "pericapritermes-ceylonicus",
+    "slug": "pericapritermes-ceylonicus",
+    "scientificName": "Pericapritermes ceylonicus",
+    "authority": "(Holmgren, 1911) ",
+    "commonNames": [
+      "Pericapritermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Pericapritermes",
+      "species": "Pericapritermes ceylonicus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179093899/medium.jpg",
+        "alt": "Field image for Pericapritermes ceylonicus",
+        "photographer": "Dulneth Wijewardana",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9742338"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-kemneri",
+    "slug": "neotermes-kemneri",
+    "scientificName": "Neotermes kemneri",
     "authority": "Roonwal & Sen-Sarma, 1960",
     "commonNames": [
       "Neotermes termite"
@@ -27809,7 +27121,7 @@ export const species: Species[] = [
       "family": "Kalotermitidae",
       "subfamily": "Unknown",
       "genus": "Neotermes",
-      "species": "Neotermes megaoculatus"
+      "species": "Neotermes kemneri"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -27860,7 +27172,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes megaoculatus",
+        "alt": "Field image for Neotermes kemneri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -27869,7 +27181,181 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9691908"
+        "note": "Taxon Key: 9711970"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-adampurensis",
+    "slug": "odontotermes-adampurensis",
+    "scientificName": "Odontotermes adampurensis",
+    "authority": "Akhtar, 1975",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes adampurensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes adampurensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9706351"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-nilamburensis",
+    "slug": "neotermes-nilamburensis",
+    "scientificName": "Neotermes nilamburensis",
+    "authority": "Thakur, 1978",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes nilamburensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes nilamburensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9734318"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -27966,6 +27452,528 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "glyptotermes-caudomunitus",
+    "slug": "glyptotermes-caudomunitus",
+    "scientificName": "Glyptotermes caudomunitus",
+    "authority": "Kemner, 1932",
+    "commonNames": [
+      "Glyptotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Glyptotermes",
+      "species": "Glyptotermes caudomunitus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Glyptotermes caudomunitus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9740810"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-megaoculatus",
+    "slug": "neotermes-megaoculatus",
+    "scientificName": "Neotermes megaoculatus",
+    "authority": "Roonwal & Sen-Sarma, 1960",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes megaoculatus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes megaoculatus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9691908"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "hospitalitermes-monoceros",
+    "slug": "hospitalitermes-monoceros",
+    "scientificName": "Hospitalitermes monoceros",
+    "authority": "(König, 1779) ",
+    "commonNames": [
+      "Hospitalitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Hospitalitermes",
+      "species": "Hospitalitermes monoceros"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179962692/medium.jpg",
+        "alt": "Field image for Hospitalitermes monoceros",
+        "photographer": "Roman Prokhorov",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9708111"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-vaishno",
+    "slug": "odontotermes-vaishno",
+    "scientificName": "Odontotermes vaishno",
+    "authority": "Bose, 1975",
+    "commonNames": [
+      "Odontotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes vaishno"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes vaishno",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9727736"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "grallatotermes-niger",
+    "slug": "grallatotermes-niger",
+    "scientificName": "Grallatotermes niger",
+    "authority": "Chatterjee & Thapa, 1964",
+    "commonNames": [
+      "Grallatotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Grallatotermes",
+      "species": "Grallatotermes niger"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Grallatotermes niger",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9727039"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "angulitermes-ramanii",
+    "slug": "angulitermes-ramanii",
+    "scientificName": "Angulitermes ramanii",
+    "authority": "Das & Bose, 1982",
+    "commonNames": [
+      "Angulitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Angulitermes",
+      "species": "Angulitermes ramanii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Angulitermes ramanii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9702944"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "odontotermes-kapuri",
     "slug": "odontotermes-kapuri",
     "scientificName": "Odontotermes kapuri",
@@ -28044,532 +28052,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9765186"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-wallonensis",
-    "slug": "odontotermes-wallonensis",
-    "scientificName": "Odontotermes wallonensis",
-    "authority": "(Wasmann, 1902) ",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes wallonensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes wallonensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9791712"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-fletcheri",
-    "slug": "neotermes-fletcheri",
-    "scientificName": "Neotermes fletcheri",
-    "authority": "(Holmgren & Holmgren, 1917) ",
-    "commonNames": [
-      "Neotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes fletcheri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Neotermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9779278"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-triloki",
-    "slug": "nasutitermes-triloki",
-    "scientificName": "Nasutitermes triloki",
-    "authority": "Bose, 1980",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes triloki"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes triloki",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9759357"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "prorhinotermes-flavus",
-    "slug": "prorhinotermes-flavus",
-    "scientificName": "Prorhinotermes flavus",
-    "authority": "(Bugnion & Popoff, 1910) ",
-    "commonNames": [
-      "Prorhinotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Prorhinotermes",
-      "species": "Prorhinotermes flavus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Field photo",
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456329640/medium.jpeg",
-        "alt": "Field image for Prorhinotermes flavus",
-        "photographer": "Dulneth Wijewardana",
-        "license": "cc-by-nc",
-        "verificationStatus": "Verified"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9798256"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      },
-      {
-        "title": "GBIF taxonomic description query",
-        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-krishna",
-    "slug": "nasutitermes-krishna",
-    "scientificName": "Nasutitermes krishna",
-    "authority": "Bose & Roonwal, 1970",
-    "commonNames": [
-      "Nasutitermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes krishna"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Nasutitermes krishna",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9808077"
-      },
-      {
-        "title": "GBIF Isoptera occurrence log for India",
-        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-horai",
-    "slug": "odontotermes-horai",
-    "scientificName": "Odontotermes horai",
-    "authority": "Roonwal & Chhotani, 1962",
-    "commonNames": [
-      "Odontotermes termite"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes horai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
-    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
-    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
-    "pronotum": "Flat, small, weakly developed compared to cockroaches",
-    "diagnosticCharacteristics": [
-      "Broad union between thorax and abdomen (no 'wasp waist')",
-      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
-      "Moniliform antennae composed of bead-like segments",
-      "Presence of specialized caste system (workers, soldiers, reproductives)"
-    ],
-    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
-    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
-    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
-    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
-    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
-    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
-    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
-    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
-    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
-    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
-    "habitat": [
-      "Subterranean tunnels",
-      "Soil mounds",
-      "Decaying logs",
-      "Inside dry wood structures"
-    ],
-    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Odontotermes horai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9767757"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -28666,6 +28148,267 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
+    "id": "macrotermes-aleemi",
+    "slug": "macrotermes-aleemi",
+    "scientificName": "Macrotermes aleemi",
+    "authority": "Akhtar, 1975",
+    "commonNames": [
+      "Macrotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Macrotermes",
+      "species": "Macrotermes aleemi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Macrotermes aleemi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9753029"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-obtusus",
+    "slug": "dicuspiditermes-obtusus",
+    "scientificName": "Dicuspiditermes obtusus",
+    "authority": "(Silvestri, 1923) ",
+    "commonNames": [
+      "Dicuspiditermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes obtusus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes obtusus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9778344"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-triloki",
+    "slug": "nasutitermes-triloki",
+    "scientificName": "Nasutitermes triloki",
+    "authority": "Bose, 1980",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes triloki"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes triloki",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9759357"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
     "id": "angulitermes-fletcheri",
     "slug": "angulitermes-fletcheri",
     "scientificName": "Angulitermes fletcheri",
@@ -28744,6 +28487,267 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9798525"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-krishna",
+    "slug": "nasutitermes-krishna",
+    "scientificName": "Nasutitermes krishna",
+    "authority": "Bose & Roonwal, 1970",
+    "commonNames": [
+      "Nasutitermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes krishna"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes krishna",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9808077"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-baluchistanicus",
+    "slug": "microcerotermes-baluchistanicus",
+    "scientificName": "Microcerotermes baluchistanicus",
+    "authority": "Ahmad, 1955",
+    "commonNames": [
+      "Microcerotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes baluchistanicus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes baluchistanicus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9750904"
+      },
+      {
+        "title": "GBIF Isoptera occurrence log for India",
+        "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-fletcheri",
+    "slug": "neotermes-fletcheri",
+    "scientificName": "Neotermes fletcheri",
+    "authority": "(Holmgren & Holmgren, 1917) ",
+    "commonNames": [
+      "Neotermes termite"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes fletcheri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    "coloration": "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    "wingCharacteristics": "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    "pronotum": "Flat, small, weakly developed compared to cockroaches",
+    "diagnosticCharacteristics": [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    "sexualDimorphism": "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    "antennae": "Moniliform, short, consisting of 9-30 bead-like segments",
+    "legs": "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    "cerci": "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    "lifeCycle": "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    "ootheca": "None; queen lays eggs individually which are tended by worker castes",
+    "nymph": "Soft, white, resembling workers, completely dependent on colony care",
+    "reproduction": "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    "diet": "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    "behavior": "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    "habitat": [
+      "Subterranean tunnels",
+      "Soil mounds",
+      "Decaying logs",
+      "Inside dry wood structures"
+    ],
+    "ecologicalRole": "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes fletcheri",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9779278"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -28844,12 +28848,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "dicuspiditermes-obtusus",
-    "slug": "dicuspiditermes-obtusus",
-    "scientificName": "Dicuspiditermes obtusus",
-    "authority": "(Silvestri, 1923) ",
+    "id": "odontotermes-wallonensis",
+    "slug": "odontotermes-wallonensis",
+    "scientificName": "Odontotermes wallonensis",
+    "authority": "(Wasmann, 1902) ",
     "commonNames": [
-      "Dicuspiditermes termite"
+      "Odontotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -28860,8 +28864,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes obtusus"
+      "genus": "Odontotermes",
+      "species": "Odontotermes wallonensis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -28912,7 +28916,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Dicuspiditermes obtusus",
+        "alt": "Field image for Odontotermes wallonensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -28921,7 +28925,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9778344"
+        "note": "Taxon Key: 9791712"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -28931,12 +28935,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "macrotermes-aleemi",
-    "slug": "macrotermes-aleemi",
-    "scientificName": "Macrotermes aleemi",
-    "authority": "Akhtar, 1975",
+    "id": "odontotermes-horai",
+    "slug": "odontotermes-horai",
+    "scientificName": "Odontotermes horai",
+    "authority": "Roonwal & Chhotani, 1962",
     "commonNames": [
-      "Macrotermes termite"
+      "Odontotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -28947,8 +28951,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Macrotermes",
-      "species": "Macrotermes aleemi"
+      "genus": "Odontotermes",
+      "species": "Odontotermes horai"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -28999,7 +29003,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Macrotermes aleemi",
+        "alt": "Field image for Odontotermes horai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -29008,7 +29012,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9753029"
+        "note": "Taxon Key: 9767757"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
@@ -29018,12 +29022,12 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microcerotermes-baluchistanicus",
-    "slug": "microcerotermes-baluchistanicus",
-    "scientificName": "Microcerotermes baluchistanicus",
-    "authority": "Ahmad, 1955",
+    "id": "prorhinotermes-flavus",
+    "slug": "prorhinotermes-flavus",
+    "scientificName": "Prorhinotermes flavus",
+    "authority": "(Bugnion & Popoff, 1910) ",
     "commonNames": [
-      "Microcerotermes termite"
+      "Prorhinotermes termite"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
@@ -29032,10 +29036,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Termitidae",
+      "family": "Rhinotermitidae",
       "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes baluchistanicus"
+      "genus": "Prorhinotermes",
+      "species": "Prorhinotermes flavus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -29084,22 +29088,26 @@ export const species: Species[] = [
     "humanAssociationNote": "May cause structural damage to wooden edifices and agricultural crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Field image for Microcerotermes baluchistanicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456329640/medium.jpeg",
+        "alt": "Field image for Prorhinotermes flavus",
+        "photographer": "Dulneth Wijewardana",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9750904"
+        "note": "Taxon Key: 9798256"
       },
       {
         "title": "GBIF Isoptera occurrence log for India",
         "note": "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      },
+      {
+        "title": "GBIF taxonomic description query",
+        "note": "Harvested from species description / distribution listing matching geographical keyword 'India'."
       }
     ],
     "needsTaxonomicReview": true

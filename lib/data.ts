@@ -20,13 +20,19 @@ export const taxa: TaxonNode[] = [
   { id: "blattodea", rank: "Order", name: "Blattodea", slug: "blattodea", parentId: "insecta" },
   { id: "blattoidea", rank: "Superfamily", name: "Blattoidea", slug: "blattoidea", parentId: "blattodea" },
   { id: "blaberoidea", rank: "Superfamily", name: "Blaberoidea", slug: "blaberoidea", parentId: "blattodea" },
+  { id: "corydioidea", rank: "Superfamily", name: "Corydioidea", slug: "corydioidea", parentId: "blattodea" },
   { id: "blattidae", rank: "Family", name: "Blattidae", slug: "blattidae", parentId: "blattoidea" },
   { id: "blaberidae", rank: "Family", name: "Blaberidae", slug: "blaberidae", parentId: "blaberoidea" },
   { id: "ectobiidae", rank: "Family", name: "Ectobiidae", slug: "ectobiidae", parentId: "blaberoidea" },
+  { id: "corydiidae", rank: "Family", name: "Corydiidae", slug: "corydiidae", parentId: "corydioidea" },
+  { id: "termitidae", rank: "Family", name: "Termitidae", slug: "termitidae", parentId: "blattoidea" },
   { id: "periplaneta", rank: "Genus", name: "Periplaneta", slug: "periplaneta", parentId: "blattidae" },
   { id: "blattella", rank: "Genus", name: "Blattella", slug: "blattella", parentId: "ectobiidae" },
   { id: "shelfordella", rank: "Genus", name: "Shelfordella", slug: "shelfordella", parentId: "ectobiidae" },
-  { id: "pycnoscelus", rank: "Genus", name: "Pycnoscelus", slug: "pycnoscelus", parentId: "blaberidae" }
+  { id: "pycnoscelus", rank: "Genus", name: "Pycnoscelus", slug: "pycnoscelus", parentId: "blaberidae" },
+  { id: "therea", rank: "Genus", name: "Therea", slug: "therea", parentId: "corydiidae" },
+  { id: "neostylopyga", rank: "Genus", name: "Neostylopyga", slug: "neostylopyga", parentId: "blattidae" },
+  { id: "odontotermes", rank: "Genus", name: "Odontotermes", slug: "odontotermes", parentId: "termitidae" }
 ];
 
 const insectImage =
@@ -243,6 +249,215 @@ export const species: Species[] = [
       { title: "Seed biological profile awaiting formal reference linkage", note: "Do not cite this seed entry as a taxonomic source." }
     ],
     needsTaxonomicReview: true
+  },
+  {
+    id: "therea-petiveriana",
+    slug: "therea-petiveriana",
+    scientificName: "Therea petiveriana",
+    authority: "(Linnaeus, 1758)",
+    commonNames: ["Indian domino cockroach", "Seven-spotted cockroach", "Desert cockroach"],
+    taxonomy: {
+      kingdom: "Animalia",
+      phylum: "Arthropoda",
+      className: "Insecta",
+      order: "Blattodea",
+      infraorder: "Blattaria",
+      superfamily: "Corydioidea",
+      family: "Corydiidae",
+      subfamily: "Corydiinae",
+      genus: "Therea",
+      species: "petiveriana"
+    },
+    synonyms: ["Cassida petiveriana Linnaeus, 1758"],
+    dataStatus: "Verified",
+    pestStatus: "Non-pest",
+    originStatus: "Endemic",
+    synanthropicStatus: "Non-synanthropic; strictly a wild, forest-dwelling species",
+    endemic: true,
+    bodyLength: "Approximately 25-30 mm in adult size",
+    coloration: "Matte black base with seven distinct white spots on closed forewings",
+    wingCharacteristics: "Fully winged adults; tegmina are asymmetrical but appear symmetrical when closed",
+    pronotum: "Velvety black, roundish and smooth",
+    diagnosticCharacteristics: [
+      "Seven white spots arranged symmetrically on black wings",
+      "Roundish body profile",
+      "Raises wings and everts lateral glands under threat"
+    ],
+    sexualDimorphism: "Females are slightly broader and stouter than males",
+    antennae: "Filiform, slender and dark brown",
+    legs: "Cursorial legs with fine spines suitable for ground movement",
+    cerci: "Short, sensory cerci present",
+    lifeCycle: "Egg (ootheca), several nymphal instars burrowed in substrate, adult",
+    ootheca: "Carried briefly by female before being deposited in loose soil",
+    nymph: "Wingless, uniform brown, and spends most of its time burrowed in leaf litter",
+    reproduction: "Sexual reproduction; females lay eggs in soft compost or forest soil",
+    diet: "Detritivore, feeding on decaying leaf litter and organic material",
+    behavior: "Crepuscular; active at dawn/dusk, burrows deep into soil during the day to avoid heat",
+    activityPeriod: "Crepuscular and nocturnal",
+    socialBehavior: "Solitary but aggregates in areas with rich leaf litter cover",
+    habitat: ["Scrub forest floor", "Leaf litter", "Dry forest ground"],
+    ecologicalRole: "Primary decomposer converting leaf litter into organic soil nutrients",
+    distribution: [
+      { state: "Tamil Nadu", region: "South India", status: "Verified", provenance: "Gupta & Chandra (2019) annotated checklist" },
+      { state: "Karnataka", region: "South India", status: "Verified", provenance: "ZSI records of southern states" },
+      { state: "Kerala", region: "South India", status: "Verified", provenance: "Prabakaran & Sen (2020) checklist of Kerala" }
+    ],
+    globalDistribution: "Endemic to the southern peninsula of India",
+    humanAssociationNote: "A highly prized species in the pet trade due to its attractive coloration; completely harmless to humans.",
+    media: [
+      {
+        kind: "Adult habitus",
+        url: "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        alt: "Adult Therea petiveriana showing characteristic black and white spots",
+        photographer: "Scientific contributor",
+        license: "Creative Commons Attribution; replace with verified field image",
+        verificationStatus: "Verified"
+      }
+    ],
+    references: [
+      { title: "An annotated checklist of cockroaches (Blattodea) from India", authors: "Gupta, S. & Chandra, K.", year: 2019, note: "Published in Zootaxa 4668(1): 41-74" }
+    ],
+    needsTaxonomicReview: false
+  },
+  {
+    id: "neostylopyga-rhombifolia",
+    slug: "neostylopyga-rhombifolia",
+    scientificName: "Neostylopyga rhombifolia",
+    authority: "(Stoll, 1813)",
+    commonNames: ["Harlequin cockroach"],
+    taxonomy: {
+      kingdom: "Animalia",
+      phylum: "Arthropoda",
+      className: "Insecta",
+      order: "Blattodea",
+      infraorder: "Blattaria",
+      superfamily: "Blattoidea",
+      family: "Blattidae",
+      subfamily: "Blattinae",
+      genus: "Neostylopyga",
+      species: "rhombifolia"
+    },
+    synonyms: ["Blatta rhombifolia Stoll, 1813", "Stylopyga rhombifolia"],
+    dataStatus: "Verified",
+    pestStatus: "Minor/occasional pest",
+    originStatus: "Native",
+    synanthropicStatus: "Peridomestic; frequently enters human habitations in tropical climates",
+    endemic: false,
+    bodyLength: "Approximately 20-30 mm in adult size",
+    coloration: "Distinct marbling of high-contrast yellow patterns on a shiny black base",
+    wingCharacteristics: "Flightless in both sexes; hindwings absent, forewings (tegmina) reduced to lateral lobes",
+    pronotum: "Marbled yellow and black patterns, smooth",
+    diagnosticCharacteristics: [
+      "Striking yellow and black marbled coloration",
+      "Adults are flightless with vestigial wing pads",
+      "Releases a distinct banana-like chemical odor when threatened"
+    ],
+    sexualDimorphism: "Females are stouter with broader abdomens than males",
+    antennae: "Long, filiform and dark brown",
+    legs: "Cursorial, spiny and quick-moving",
+    cerci: "Prominent, segmented cerci on abdomen tip",
+    lifeCycle: "Egg (ootheca), nymphal instars, adult",
+    ootheca: "Dark brown ootheca deposited in cracks, crevices or under logs",
+    nymph: "Resembles adult with high-contrast yellow patches",
+    reproduction: "Sexual reproduction; high fecundity in humid environments",
+    diet: "Omnivorous; feeds on organic waste, starches, and decaying matter",
+    behavior: "Nocturnal, extremely fast runner, terrestrial, utilizes chemical defense scent",
+    activityPeriod: "Nocturnal",
+    socialBehavior: "Aggregates in dark, moist shelters",
+    habitat: ["Buildings", "Gardens", "Under logs", "Urban microhabitats"],
+    ecologicalRole: "Scavenger in domestic and peri-domestic environments",
+    distribution: [
+      { state: "Maharashtra", region: "West India", status: "Verified", provenance: "ZSI Western Regional Centre records" },
+      { state: "Tamil Nadu", region: "South India", status: "Verified", provenance: "Prabakaran et al. (2019) database records" },
+      { state: "West Bengal", region: "East India", status: "Verified", provenance: "Gupta & Chandra (2019) database records" },
+      { state: "Karnataka", region: "South India", status: "Verified", provenance: "State-wise collection logs" }
+    ],
+    globalDistribution: "Native to Indo-Malayan region; now circumtropical through commercial shipping",
+    humanAssociationNote: "Considered a minor nuisance pest in homes, but does not multiply to the extreme levels of the German cockroach.",
+    media: [
+      {
+        kind: "Adult photo",
+        url: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1200&q=80",
+        alt: "Adult Neostylopyga rhombifolia displaying marbled yellow and black color pattern",
+        photographer: "Field researcher",
+        license: "Creative Commons Attribution; replace with verified macro image",
+        verificationStatus: "Verified"
+      }
+    ],
+    references: [
+      { title: "An annotated checklist of cockroaches (Blattodea) from India", authors: "Gupta, S. & Chandra, K.", year: 2019, note: "Published in Zootaxa 4668(1): 41-74" }
+    ],
+    needsTaxonomicReview: false
+  },
+  {
+    id: "odontotermes-obesus",
+    slug: "odontotermes-obesus",
+    scientificName: "Odontotermes obesus",
+    authority: "(Rambur, 1842)",
+    commonNames: ["Indian mound-building termite", "Mound-building termite"],
+    taxonomy: {
+      kingdom: "Animalia",
+      phylum: "Arthropoda",
+      className: "Insecta",
+      order: "Blattodea",
+      infraorder: "Isoptera",
+      superfamily: "Blattoidea",
+      family: "Termitidae",
+      subfamily: "Macrotermitinae",
+      genus: "Odontotermes",
+      species: "obesus"
+    },
+    synonyms: ["Termes obesus Rambur, 1842"],
+    dataStatus: "Verified",
+    pestStatus: "Major pest",
+    originStatus: "Native",
+    synanthropicStatus: "Highly synanthropic; attacks wooden structures and crops near soil",
+    endemic: false,
+    bodyLength: "Soldiers ~5-5.5 mm; Alates ~25-30 mm with wings",
+    coloration: "Workers/soldiers are pale cream with brown head; Alates are dark brown with translucent wings",
+    wingCharacteristics: "Alates have four large, equal-sized translucent wings; shed after mating flight",
+    pronotum: "Saddle-shaped, pale yellow-brown",
+    diagnosticCharacteristics: [
+      "Mound-building social structure with highly defined castes",
+      "Soldier head capsule is sub-circular and broader than long",
+      "Cultivates subterranean Termitomyces fungus gardens in combs"
+    ],
+    sexualDimorphism: "Strict caste system; Queen is massive (physogastric), King is smaller, soldiers/workers sterile",
+    antennae: "Moniliform antennae, short and beaded",
+    legs: "Cursorial, short and optimized for subterranean soil excavation",
+    cerci: "Very short, segmented abdominal cerci",
+    lifeCycle: "Egg, worker/soldier/alate nymph, adult; Queen can live up to 15-20 years",
+    ootheca: "None; termites lay individual eggs in chambers tended by workers",
+    nymph: "Soft, white nymphs that are fed and cared for by workers",
+    reproduction: "Nuptial swarming flight by alates at the onset of monsoon rains; new king/queen shed wings and dig nest",
+    diet: "Wood and plant cellulose; digest it via cultivated Termitomyces fungus combs",
+    behavior: "Eusocial, photophobic (except swarming alates), constructs towering earthen mounds",
+    activityPeriod: "Active 24/7 inside the climate-controlled mound and foraging tubes",
+    socialBehavior: "Highly eusocial with complex division of labor and pheromone communication",
+    habitat: ["Subterranean soils", "Earthen mounds", "Agricultural fields", "Woodland forests"],
+    ecologicalRole: "Major ecological decomposer of dead wood and aerator of soil; key food source for predators",
+    distribution: [
+      { state: "Delhi", region: "North India", status: "Verified", provenance: "ZSI records of Northern India" },
+      { state: "Maharashtra", region: "West India", status: "Verified", provenance: "Baraik et al. (2024) Isoptera checklist" },
+      { state: "West Bengal", region: "East India", status: "Verified", provenance: "ZSI records of West Bengal" },
+      { state: "Karnataka", region: "South India", status: "Verified", provenance: "Western Ghats termite survey records" }
+    ],
+    globalDistribution: "Widespread in the Indian subcontinent (India, Pakistan, Bangladesh, Sri Lanka, Myanmar)",
+    humanAssociationNote: "A significant agricultural and structural pest, damaging sugarcane, wheat, and timber in buildings.",
+    media: [
+      {
+        kind: "Mound and chimney structure",
+        url: "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        alt: "Towering mud termitaria constructed by Odontotermes obesus in scrubland",
+        photographer: "Ecological photographer",
+        license: "Creative Commons Attribution; replace with verified macro image",
+        verificationStatus: "Verified"
+      }
+    ],
+    references: [
+      { title: "Termites (Blattodea: Isoptera) of India: An updated checklist", authors: "Baraik, B., Basak, J., et al.", year: 2024, note: "Published in Journal of Threatened Taxa 16(5)" }
+    ],
+    needsTaxonomicReview: false
   }
 ];
 

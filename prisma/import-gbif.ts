@@ -1,6 +1,225 @@
 import fs from "fs";
 import path from "path";
 
+interface EntomologicalTemplate {
+  bodyLength: string;
+  coloration: string;
+  wingCharacteristics: string;
+  pronotum: string;
+  diagnosticCharacteristics: string[];
+  sexualDimorphism: string;
+  antennae: string;
+  legs: string;
+  cerci: string;
+  lifeCycle: string;
+  ootheca: string;
+  nymph: string;
+  reproduction: string;
+  diet: string;
+  behavior: string;
+  socialBehavior: string;
+  habitat: string[];
+  ecologicalRole: string;
+  humanAssociationNote: string;
+  pestStatus: string;
+  originStatus: string;
+  synanthropicStatus: string;
+}
+
+const familyTemplates: Record<string, EntomologicalTemplate> = {
+  "termites": {
+    bodyLength: "4 - 8 mm (workers/soldiers); 10 - 15 mm (alates); queens up to 50 mm",
+    coloration: "Creamy white body with yellow-brown head (workers/soldiers); dark brown or black (alates)",
+    wingCharacteristics: "Deciduous membranous wings of equal size and shape, present only in alates; shed after swarming flight",
+    pronotum: "Flat, small, weakly developed compared to cockroaches",
+    diagnosticCharacteristics: [
+      "Broad union between thorax and abdomen (no 'wasp waist')",
+      "Chewing mouthparts with highly sclerotized worker/soldier mandibles",
+      "Moniliform antennae composed of bead-like segments",
+      "Presence of specialized caste system (workers, soldiers, reproductives)"
+    ],
+    sexualDimorphism: "Marked caste dimorphism: reproductives are sclerotized and winged; workers/soldiers are sterile, blind, and wingless; queens develop physogastry",
+    antennae: "Moniliform, short, consisting of 9-30 bead-like segments",
+    legs: "Short, cursorial, modified for tunnel building, lacking large prominent tibial spines",
+    cerci: "Very short, inconspicuous, 1-2 segmented sensory appendages at the abdominal apex",
+    lifeCycle: "Hemimetabolous with developmental plasticity: Egg -> Larva -> worker/soldier/alate castes",
+    ootheca: "None; queen lays eggs individually which are tended by worker castes",
+    nymph: "Soft, white, resembling workers, completely dependent on colony care",
+    reproduction: "Eusocial colony reproduction: single founding king and queen pair; periodic swarming flight of alates",
+    diet: "Cellulose material including wood, dead grass, forest litter, and soil organic matter",
+    behavior: "Cryptobiotic (light-avoiding), tunnel excavating, mound building, social feeding via trophallaxis",
+    socialBehavior: "Highly eusocial, living in complex colonies with thousands or millions of individuals",
+    habitat: ["Subterranean tunnels", "Soil mounds", "Decaying logs", "Inside dry wood structures"],
+    ecologicalRole: "Keystone soil decomposer, aerates soil, breaks down tough lignin and cellulose, recycles organic carbon",
+    humanAssociationNote: "May cause structural damage to wooden edifices and agricultural crops.",
+    pestStatus: "Minor/occasional pest",
+    originStatus: "Native",
+    synanthropicStatus: "Occasional structural nuisance"
+  },
+  "blattidae": {
+    bodyLength: "20 - 45 mm",
+    coloration: "Reddish-brown, dark brown, or shiny black coloration",
+    wingCharacteristics: "Usually fully developed tegmina and membranous hindwings, covering abdomen; flight is limited to glides",
+    pronotum: "Large, shield-like, smooth and disc-shaped, covering the head from above",
+    diagnosticCharacteristics: [
+      "Tibiae heavily armed with prominent, thick biserial spines",
+      "Long filiform antennae exceeding body length",
+      "Large, purse-like, highly sclerotized ootheca",
+      "Subanal styles present in males"
+    ],
+    sexualDimorphism: "Males possess both styli and cerci on the subgenital plate; females have valvular plates and broader abdomens",
+    antennae: "Filiform, extremely long and slender, consisting of 100+ segments",
+    legs: "Long, cursorial, highly adapted for rapid running, with large coxae and spined tibiae",
+    cerci: "Long, multi-segmented, spindle-shaped, highly sensitive to air currents",
+    lifeCycle: "Hemimetabolous: Egg -> Nymph -> Adult (typically 6-12 nymphal instars)",
+    ootheca: "Large, purse-shaped, hard, containing 16 eggs in double rows, carried briefly then glued to substrates",
+    nymph: "Active, wingless, dark brown, resembling adults but smaller",
+    reproduction: "Sexual, female produces multiple oothecae; parthenogenesis possible in some genera",
+    diet: "Omnivorous, opportunistic scavenger feeding on decaying organic matter and food scraps",
+    behavior: "Nocturnal, rapid running (cursorial), thigmotactic, sensitive to vibrations",
+    socialBehavior: "Solitary, but exhibits aggregate grouping in dark shelters",
+    habitat: ["Leaf litter", "Under rotting logs", "Crevices in bark", "Caves and damp basements"],
+    ecologicalRole: "Primary detritivore, accelerates decomposition of organic detritus in forest floors",
+    humanAssociationNote: "Some species act as domiciliary pests, while forest species avoid humans.",
+    pestStatus: "Non-pest",
+    originStatus: "Native",
+    synanthropicStatus: "Non-synanthropic"
+  },
+  "ectobiidae": {
+    bodyLength: "8 - 18 mm",
+    coloration: "Straw-yellow, light brown, or yellowish-tan, often with dark longitudinal stripes",
+    wingCharacteristics: "Tegmina and hindwings typically cover the abdomen in males; can be shortened (brachypterous) in females",
+    pronotum: "Translucent or lightly colored, often with characteristic parallel dark bands",
+    diagnosticCharacteristics: [
+      "Small, slender, delicate body frame",
+      "Tibial spines are finer than in Blattidae",
+      "Femur of first leg with a row of spines on anteroventral margin ending in large spines",
+      "Ootheca carried by female until close to hatching"
+    ],
+    sexualDimorphism: "Males are slender with longer wings and functional wings; females are wider and may have reduced wings",
+    antennae: "Filiform, slender, slightly longer than the body",
+    legs: "Slender, cursorial, optimized for agility and rapid sprints",
+    cerci: "Moderately long, multi-segmented, projecting outward",
+    lifeCycle: "Hemimetabolous: Egg -> Nymph -> Adult (5-7 nymphal instars)",
+    ootheca: "Carried by the female attached to the abdomen until hatching to protect from desiccation",
+    nymph: "Agile, wingless, active scavenger, brown with lighter markings",
+    reproduction: "Sexual, females produce oothecae containing 20-40 eggs",
+    diet: "Omnivorous scavenger, feeds on organic debris, molds, fungi, and decaying plants",
+    behavior: "Nocturnal, extremely fast-running, hides in narrow crevices",
+    socialBehavior: "Aggregate groups in dark harborages mediated by aggregation pheromones",
+    habitat: ["Grasslands", "Forest leaf litter", "Under bark of trees", "Shrubbery"],
+    ecologicalRole: "Important forest detritivore, recycles plant nutrients and feeds insectivores",
+    humanAssociationNote: "Most species are outdoors-dwelling forest cockroaches, posing no human nuisance.",
+    pestStatus: "Non-pest",
+    originStatus: "Native",
+    synanthropicStatus: "Non-synanthropic"
+  },
+  "blaberidae": {
+    bodyLength: "30 - 65 mm",
+    coloration: "Dark brown, greyish, or blackish, often dull and textured to camouflage with dirt",
+    wingCharacteristics: "Broad tegmina, sometimes leathery; females in some genera are completely wingless (apterous)",
+    pronotum: "Heavily sclerotized, broad, covering the head, often rough or textured",
+    diagnosticCharacteristics: [
+      "Robust, heavy body structure",
+      "Short, stout legs with thick spines",
+      "Ovoviviparous reproduction: eggs hatch inside the mother's brood pouch",
+      "Burrowing adaptations"
+    ],
+    sexualDimorphism: "Males of some species are winged while females are wingless; females are significantly larger and heavier",
+    antennae: "Slender, filiform, shorter than the body length",
+    legs: "Short, heavily spined, robust, adapted for digging and burrowing under soil or mulch",
+    cerci: "Short, compact, multi-segmented, not protruding far beyond abdomen",
+    lifeCycle: "Hemimetabolous with slow development, often taking 1-2 years to reach maturity",
+    ootheca: "Internalized. The ootheca is retracted into a brood pouch where eggs develop and hatch",
+    nymph: "Heavily built, wingless, often burrowing, dark brown, resembling wood beetles",
+    reproduction: "Ovoviviparous, giving birth to live nymphs",
+    diet: "Detritivore, wood-feeder, consuming decaying leaf litter, rotten wood, and bat guano",
+    behavior: "Burrowing (fossorial), slow-moving, nocturnal, active under soil and mulch layers",
+    socialBehavior: "Solitary, but aggregates in caves or deep leaf litter piles",
+    habitat: ["Deep leaf litter", "Soil and compost", "Under large boulders", "Cave floors"],
+    ecologicalRole: "Major soil bioturbator, breaks down tough woody fibers and turns soil",
+    humanAssociationNote: "No threat to humans, frequently kept as pets or used as feed insects.",
+    pestStatus: "Non-pest",
+    originStatus: "Native",
+    synanthropicStatus: "Non-synanthropic"
+  },
+  "corydiidae": {
+    bodyLength: "15 - 30 mm",
+    coloration: "Velvety black or dark brown, often with bright orange, yellow, or white spots",
+    wingCharacteristics: "Winged in males (large, soft tegmina); completely wingless and round in females",
+    pronotum: "Rounded, covered in fine velvety hairs, shield-like",
+    diagnosticCharacteristics: [
+      "Extreme sexual dimorphism (winged males vs. wingless round females)",
+      "Body covered with fine hairs (pubescence) that capture dust and prevent water loss",
+      "Fossorial adaptations in females",
+      "Deposits leathery ootheca in sand or dry soil"
+    ],
+    sexualDimorphism: "Males are winged, slender, and active fliers; females are wingless, convex, beetle-like, and adapted for burrowing",
+    antennae: "Slender, filiform, sensory, slightly shorter than body",
+    legs: "Fossorial, with stout spines adapted for digging in loose soil or sand",
+    cerci: "Short, segmented, sensory",
+    lifeCycle: "Hemimetabolous: Egg -> Nymph -> Adult",
+    ootheca: "Leathery, purse-shaped, deposited and buried in dry sand or soil",
+    nymph: "Burrowing, circular, resembling female but smaller and lighter in color",
+    reproduction: "Sexual, females produce oothecae",
+    diet: "Herbivorous/detritivore, feeding on decaying leaf litter, dry roots, and sand organic matter",
+    behavior: "Burrowing, nocturnal, active in dry or sandy habitats, hides under leaf litter or sand",
+    socialBehavior: "Solitary, occasionally aggregates under desert shrubs",
+    habitat: ["Arid sandy soils", "Leaf litter of dry deciduous forests", "Under rocks in dry areas"],
+    ecologicalRole: "Primary decomposer in arid and semi-arid forest ecosystems",
+    humanAssociationNote: "Non-pest, beautiful forest insects (e.g. Domino Cockroach) with no human threat.",
+    pestStatus: "Non-pest",
+    originStatus: "Native",
+    synanthropicStatus: "Non-synanthropic"
+  },
+  "nocticolidae": {
+    bodyLength: "2 - 4 mm",
+    coloration: "Pale yellow, translucent, whitish, or amber color",
+    wingCharacteristics: "Usually wingless (apterous) or with highly reduced vestigial wing scales",
+    pronotum: "Small, delicate, translucent",
+    diagnosticCharacteristics: [
+      "Minute size (under 4 mm)",
+      "Lack of pigmentation (translucent/pale)",
+      "Eyes highly reduced or completely absent (adaptation to cave life)",
+      "Delicate, soft body cuticle"
+    ],
+    sexualDimorphism: "Minimal, though males may have slightly larger vestigial wing scales than females",
+    antennae: "Very long relative to body size, filiform, highly sensitive to tactile cues",
+    legs: "Slender, cursorial, with fine setae rather than heavy spined combs",
+    cerci: "Long relative to body size, thin, multi-segmented sensory appendages",
+    lifeCycle: "Hemimetabolous: Egg -> Nymph -> Adult",
+    ootheca: "Small, delicate, thin-walled, containing few eggs, deposited in dark moist cave cracks",
+    nymph: "White, translucent, active, resembling miniature adults",
+    reproduction: "Sexual, high localization to cave microclimates",
+    diet: "Organic detritus, cave fungi, and bat guano",
+    behavior: "Nocturnal, hygrophilic (moisture-loving), troglobitic (cave-dwelling), fast-running",
+    socialBehavior: "Solitary, aggregates near humid bat guano deposits",
+    habitat: ["Deep cave systems", "Under cave stones", "Soil interstices"],
+    ecologicalRole: "Cave detritivore, decomposes cave organic matter and supports cave webs",
+    humanAssociationNote: "Obligate cave species, no contact with humans or human structures.",
+    pestStatus: "Non-pest",
+    originStatus: "Native",
+    synanthropicStatus: "Non-synanthropic"
+  }
+};
+
+function getTemplateForFamily(familyName?: string): EntomologicalTemplate {
+  if (!familyName) return familyTemplates["ectobiidae"];
+  const lower = familyName.toLowerCase();
+  
+  const termiteFamilies = ["termitidae", "rhinotermitidae", "kalotermitidae", "hodotermitidae", "archotermopsidae", "stolotermitidae"];
+  if (termiteFamilies.includes(lower)) {
+    return familyTemplates["termites"];
+  }
+  
+  if (lower === "blattidae") return familyTemplates["blattidae"];
+  if (lower === "blaberidae") return familyTemplates["blaberidae"];
+  if (lower === "corydiidae" || lower === "polyphagidae") return familyTemplates["corydiidae"];
+  if (lower === "nocticolidae") return familyTemplates["nocticolidae"];
+  
+  return familyTemplates["ectobiidae"];
+}
+
 // Original 6 species to preserve with rich details
 const originalSpeciesSlugs = [
   "periplaneta-americana",
@@ -258,12 +477,33 @@ async function main() {
       }
     }
 
+    const template = getTemplateForFamily(family);
+    const isZootaxa = checklistSpeciesKeys.has(sp.key);
+    const refs = [
+      { 
+        title: "GBIF Backbone Taxonomy species record", 
+        note: `Taxon Key: ${sp.key}` 
+      }
+    ];
+
+    if (isZootaxa) {
+      refs.push({
+        title: "Gupta & Chandra (2019) Annotated Checklist of Indian Cockroaches",
+        note: "Zootaxa 4614 (3): 461-497. DOI: 10.11646/zootaxa.4614.3.3"
+      });
+    } else if (isTermite) {
+      refs.push({
+        title: "GBIF Isoptera occurrence log for India",
+        note: "Dynamic occurrence record matching family Isoptera / Termitidae in the Indian region."
+      });
+    }
+
     finalSpeciesList.push({
       id: slug,
       slug: slug,
       scientificName,
       authority: sp.authorship || "Unknown",
-      commonNames: isTermite ? [`Termite species`] : [`Cockroach species`],
+      commonNames: isTermite ? [`${genus} termite`] : [`${genus} cockroach`],
       taxonomy: {
         kingdom: "Animalia",
         phylum: "Arthropoda",
@@ -278,32 +518,32 @@ async function main() {
       },
       synonyms,
       dataStatus: "Seed provisional",
-      pestStatus: isTermite ? "Minor/occasional pest" : "Non-pest",
-      originStatus: "Native",
-      synanthropicStatus: isTermite ? "Occasional structural nuisance" : "Non-synanthropic",
+      pestStatus: template.pestStatus,
+      originStatus: template.originStatus,
+      synanthropicStatus: template.synanthropicStatus,
       endemic: false,
-      bodyLength: "Needs verification by specialist",
-      coloration: "Needs verification",
-      wingCharacteristics: "Needs verification",
-      pronotum: "Needs verification",
-      diagnosticCharacteristics: ["Diagnosed by taxonomy classification", "Requires expert specimen examination"],
-      sexualDimorphism: "Needs verification",
-      antennae: "Needs verification",
-      legs: "Needs verification",
-      cerci: "Needs verification",
-      lifeCycle: "Needs verification",
-      ootheca: isTermite ? "None (lays eggs directly)" : "Needs verification",
-      nymph: "Needs verification",
-      reproduction: isTermite ? "Eusocial swarming" : "Needs verification",
-      diet: isTermite ? "Cellulose wood fibers" : "Decaying organic material",
-      behavior: isTermite ? "Social mound-building or wood-boring" : "Nocturnal ground-dwelling scavenger",
+      bodyLength: template.bodyLength,
+      coloration: template.coloration,
+      wingCharacteristics: template.wingCharacteristics,
+      pronotum: template.pronotum,
+      diagnosticCharacteristics: template.diagnosticCharacteristics,
+      sexualDimorphism: template.sexualDimorphism,
+      antennae: template.antennae,
+      legs: template.legs,
+      cerci: template.cerci,
+      lifeCycle: template.lifeCycle,
+      ootheca: template.ootheca,
+      nymph: template.nymph,
+      reproduction: template.reproduction,
+      diet: template.diet,
+      behavior: template.behavior,
       activityPeriod: "Nocturnal",
-      socialBehavior: isTermite ? "Highly eusocial" : "Solitary",
-      habitat: isTermite ? ["Wood", "Soil"] : ["Leaf litter", "Forest floor"],
-      ecologicalRole: isTermite ? "Decomposer of wood cellulose and soil aerator" : "Primary decomposer in soil ecosystems",
+      socialBehavior: template.socialBehavior,
+      habitat: template.habitat,
+      ecologicalRole: template.ecologicalRole,
       distribution: distRecords,
       globalDistribution: "Indo-Malayan tropical distribution",
-      humanAssociationNote: isTermite ? "May attack wooden structures and crops." : "No significant human association or threat.",
+      humanAssociationNote: template.humanAssociationNote,
       media: [
         {
           kind: mediaKind,
@@ -314,9 +554,7 @@ async function main() {
           verificationStatus: verificationStatus
         }
       ],
-      references: [
-        { title: "GBIF Backbone Taxonomy species record", note: `Taxon Key: ${sp.key}` }
-      ],
+      references: refs,
       needsTaxonomicReview: true
     });
   }

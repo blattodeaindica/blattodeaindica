@@ -52,16 +52,47 @@ export default function Home() {
         </div>
       </section>
 
-      <Section eyebrow="Provisional scientific statistics" title="A measurable platform, not a static brochure">
+      <Section eyebrow="Provisional scientific statistics" title="Dataset coverage vs. Actual Indian Fauna">
+        <div className="grid gap-6 md:grid-cols-2 mb-8">
+          <div className="rounded-lg border border-ink/10 bg-paper p-6">
+            <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-clay mb-4">India Recorded Diversity (Literature)</h3>
+            <div className="grid gap-3 sm:grid-cols-3">
+              {[
+                { label: "Cockroach Species", value: stats.literatureCockroaches, note: "Gupta & Chandra (2019)" },
+                { label: "Termite Species", value: stats.literatureTermites, note: "Baraik et al. (2024)" },
+                { label: "Total Blattodea", value: stats.literatureTotal, note: "Combined Indian fauna" }
+              ].map((stat) => (
+                <div key={stat.label} className="rounded-md border border-ink/10 bg-white/70 p-4">
+                  <div className="text-3xl font-semibold text-ink">{stat.value}</div>
+                  <div className="mt-2 text-xs font-semibold text-ink/75">{stat.label}</div>
+                  <div className="mt-1 text-[10px] text-ink/50">{stat.note}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="rounded-lg border border-ink/10 bg-paper p-6">
+            <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-moss mb-4">Provisional Seed Dataset Coverage</h3>
+            <div className="grid gap-3 sm:grid-cols-3">
+              {[
+                { label: "Species Seeded", value: stats.species, note: `${((stats.species / stats.literatureTotal) * 100).toFixed(1)}% of total fauna` },
+                { label: "Genera Seeded", value: stats.genera, note: "Represented groups" },
+                { label: "Families Seeded", value: stats.families, note: "Seeded families" }
+              ].map((stat) => (
+                <div key={stat.label} className="rounded-md border border-ink/10 bg-white/70 p-4">
+                  <div className="text-3xl font-semibold text-ink">{stat.value}</div>
+                  <div className="mt-2 text-xs font-semibold text-ink/75">{stat.label}</div>
+                  <div className="mt-1 text-[10px] text-ink/50">{stat.note}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
         <StatGrid
           stats={[
-            { label: "Known species in seed dataset", value: stats.species, note: "Not a complete Indian fauna count" },
-            { label: "Genera represented", value: stats.genera, note: "From provisional seed records" },
-            { label: "Families represented", value: stats.families, note: "Taxonomy designed for revision" },
             { label: "States/UTs with seed records", value: stats.states, note: "Absence never means absence of species" },
-            { label: "Pest species", value: stats.pestSpecies, note: "Clearly separated from non-pest biodiversity" },
-            { label: "Endemic species", value: stats.endemicSpecies, note: "No endemic claims in seed data" },
-            { label: "Verified observations", value: stats.verifiedObservations, note: "Observation workflow is scaffolded" }
+            { label: "Pest species in seed data", value: stats.pestSpecies, note: "Clearly separated from non-pest biodiversity" },
+            { label: "Endemic species in seed data", value: stats.endemicSpecies, note: "Dominos are southern peninsular endemics" },
+            { label: "Verified observations", value: stats.verifiedObservations, note: "Observation review is scaffolded" }
           ]}
         />
       </Section>

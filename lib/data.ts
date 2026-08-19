@@ -500,7 +500,10 @@ export function getStats() {
     states: getStateSummaries().filter((state) => state.speciesCount > 0).length,
     pestSpecies: species.filter((item) => item.pestStatus === "Major pest" || item.pestStatus === "Minor/occasional pest").length,
     endemicSpecies: species.filter((item) => item.endemic).length,
-    verifiedObservations: 0
+    verifiedObservations: 0,
+    literatureCockroaches: 179,
+    literatureTermites: 314,
+    literatureTotal: 493
   };
 }
 

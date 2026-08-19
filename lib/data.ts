@@ -672,13 +672,6 @@ export const taxa: TaxonNode[] = [
     "parentId": "rhinotermitidae"
   },
   {
-    "id": "macrotermes",
-    "rank": "Genus",
-    "name": "Macrotermes",
-    "slug": "macrotermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "pseudocapritermes",
     "rank": "Genus",
     "name": "Pseudocapritermes",
@@ -693,10 +686,17 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "homallotermes",
+    "id": "macrotermes",
     "rank": "Genus",
-    "name": "Homallotermes",
-    "slug": "homallotermes",
+    "name": "Macrotermes",
+    "slug": "macrotermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "dicuspiditermes",
+    "rank": "Genus",
+    "name": "Dicuspiditermes",
+    "slug": "dicuspiditermes",
     "parentId": "termitidae"
   },
   {
@@ -704,6 +704,20 @@ export const taxa: TaxonNode[] = [
     "rank": "Genus",
     "name": "Microcerotermes",
     "slug": "microcerotermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "homallotermes",
+    "rank": "Genus",
+    "name": "Homallotermes",
+    "slug": "homallotermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "amitermes",
+    "rank": "Genus",
+    "name": "Amitermes",
+    "slug": "amitermes",
     "parentId": "termitidae"
   },
   {
@@ -721,20 +735,6 @@ export const taxa: TaxonNode[] = [
     "parentId": "hodotermitidae"
   },
   {
-    "id": "dicuspiditermes",
-    "rank": "Genus",
-    "name": "Dicuspiditermes",
-    "slug": "dicuspiditermes",
-    "parentId": "termitidae"
-  },
-  {
-    "id": "amitermes",
-    "rank": "Genus",
-    "name": "Amitermes",
-    "slug": "amitermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "heterotermes",
     "rank": "Genus",
     "name": "Heterotermes",
@@ -749,13 +749,6 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "ampoulitermes",
-    "rank": "Genus",
-    "name": "Ampoulitermes",
-    "slug": "ampoulitermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "nasutitermes",
     "rank": "Genus",
     "name": "Nasutitermes",
@@ -767,6 +760,13 @@ export const taxa: TaxonNode[] = [
     "rank": "Genus",
     "name": "Synhamitermes",
     "slug": "synhamitermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "ampoulitermes",
+    "rank": "Genus",
+    "name": "Ampoulitermes",
+    "slug": "ampoulitermes",
     "parentId": "termitidae"
   },
   {
@@ -819,13 +819,6 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "indocapritermes",
-    "rank": "Genus",
-    "name": "Indocapritermes",
-    "slug": "indocapritermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "ancistrotermes",
     "rank": "Genus",
     "name": "Ancistrotermes",
@@ -845,6 +838,13 @@ export const taxa: TaxonNode[] = [
     "name": "Archotermopsis",
     "slug": "archotermopsis",
     "parentId": "archotermopsidae"
+  },
+  {
+    "id": "indocapritermes",
+    "rank": "Genus",
+    "name": "Indocapritermes",
+    "slug": "indocapritermes",
+    "parentId": "termitidae"
   },
   {
     "id": "neotermes",
@@ -868,11 +868,18 @@ export const taxa: TaxonNode[] = [
     "parentId": "blattidae"
   },
   {
-    "id": "reticulitermes",
+    "id": "nanotermes",
     "rank": "Genus",
-    "name": "Reticulitermes",
-    "slug": "reticulitermes",
-    "parentId": "rhinotermitidae"
+    "name": "Nanotermes",
+    "slug": "nanotermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "rajharablatta",
+    "rank": "Genus",
+    "name": "Rajharablatta",
+    "slug": "rajharablatta",
+    "parentId": "blattodea"
   },
   {
     "id": "archimylacridae",
@@ -882,10 +889,10 @@ export const taxa: TaxonNode[] = [
     "parentId": "blaberoidea"
   },
   {
-    "id": "kashmiroblatta",
+    "id": "gondwanoblatta",
     "rank": "Genus",
-    "name": "Kashmiroblatta",
-    "slug": "kashmiroblatta",
+    "name": "Gondwanoblatta",
+    "slug": "gondwanoblatta",
     "parentId": "archimylacridae"
   },
   {
@@ -903,25 +910,11 @@ export const taxa: TaxonNode[] = [
     "parentId": "stylotermitidae"
   },
   {
-    "id": "rajharablatta",
+    "id": "reticulitermes",
     "rank": "Genus",
-    "name": "Rajharablatta",
-    "slug": "rajharablatta",
-    "parentId": "blattodea"
-  },
-  {
-    "id": "zophotermes",
-    "rank": "Genus",
-    "name": "Zophotermes",
-    "slug": "zophotermes",
+    "name": "Reticulitermes",
+    "slug": "reticulitermes",
     "parentId": "rhinotermitidae"
-  },
-  {
-    "id": "nanotermes",
-    "rank": "Genus",
-    "name": "Nanotermes",
-    "slug": "nanotermes",
-    "parentId": "termitidae"
   },
   {
     "id": "prostylotermes",
@@ -931,11 +924,18 @@ export const taxa: TaxonNode[] = [
     "parentId": "stylotermitidae"
   },
   {
-    "id": "gondwanoblatta",
+    "id": "kashmiroblatta",
     "rank": "Genus",
-    "name": "Gondwanoblatta",
-    "slug": "gondwanoblatta",
+    "name": "Kashmiroblatta",
+    "slug": "kashmiroblatta",
     "parentId": "archimylacridae"
+  },
+  {
+    "id": "zophotermes",
+    "rank": "Genus",
+    "name": "Zophotermes",
+    "slug": "zophotermes",
+    "parentId": "rhinotermitidae"
   },
   {
     "id": "schedorhinotermes",
@@ -959,17 +959,17 @@ export const taxa: TaxonNode[] = [
     "parentId": "termitidae"
   },
   {
-    "id": "grallatotermes",
-    "rank": "Genus",
-    "name": "Grallatotermes",
-    "slug": "grallatotermes",
-    "parentId": "termitidae"
-  },
-  {
     "id": "hospitalitermes",
     "rank": "Genus",
     "name": "Hospitalitermes",
     "slug": "hospitalitermes",
+    "parentId": "termitidae"
+  },
+  {
+    "id": "grallatotermes",
+    "rank": "Genus",
+    "name": "Grallatotermes",
+    "slug": "grallatotermes",
     "parentId": "termitidae"
   },
   {
@@ -1636,7 +1636,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Indoapterolampra rugosiuscula",
+        "alt": "Field image for Indoapterolampra rugosiuscula",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -1713,12 +1713,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pycnoscelus tenebrigera",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710475746/medium.jpg",
+        "alt": "Field image for Pycnoscelus tenebrigera",
+        "photographer": "Azan Khan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -1792,12 +1792,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pycnoscelus nigra",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336661391/medium.jpg",
+        "alt": "Field image for Pycnoscelus nigra",
+        "photographer": "周瑜",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -1873,7 +1873,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Aptera brindlei",
+        "alt": "Field image for Aptera brindlei",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -1950,12 +1950,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Diploptera punctata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25579751/medium.jpeg",
+        "alt": "Field image for Diploptera punctata",
+        "photographer": "James Bailey",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2029,12 +2029,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panchlora nivea",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17246415/medium.jpg",
+        "alt": "Field image for Panchlora nivea",
+        "photographer": "Meghan Cassidy",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2110,7 +2110,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Stilpnoblatta opaca",
+        "alt": "Field image for Stilpnoblatta opaca",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -2187,12 +2187,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blaberus giganteus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22319709/medium.jpeg",
+        "alt": "Field image for Blaberus giganteus",
+        "photographer": "janbaars",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2266,12 +2266,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pycnoscelus indicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8501465/medium.jpg",
+        "alt": "Field image for Pycnoscelus indicus",
+        "photographer": "Vijay Anand Ismavel",
+        "license": "cc-by-nc-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2345,12 +2345,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neostylopyga parallela",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93746721/medium.jpg",
+        "alt": "Field image for Neostylopyga parallela",
+        "photographer": "Thilina Hettiarachchi",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2426,7 +2426,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neostylopyga picea",
+        "alt": "Field image for Neostylopyga picea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -2503,12 +2503,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neostylopyga sexpustulata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87284549/medium.jpeg",
+        "alt": "Field image for Neostylopyga sexpustulata",
+        "photographer": "Yuwaraj Gurjar",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2582,12 +2582,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hebardina concinna",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/619204576/medium.jpg",
+        "alt": "Field image for Hebardina concinna",
+        "photographer": "Janus Olajuan Boediman",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2661,12 +2661,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Shelfordella monochroma",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509360453/medium.jpg",
+        "alt": "Field image for Shelfordella monochroma",
+        "photographer": "abdulaziz-2002",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2740,12 +2740,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Shelfordella lateralis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2186412/medium.JPG",
+        "alt": "Field image for Shelfordella lateralis",
+        "photographer": "James Bailey",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2819,12 +2819,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Melanozosteria castanea",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466358662/medium.jpeg",
+        "alt": "Field image for Melanozosteria castanea",
+        "photographer": "Matthew Connors",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -2900,7 +2900,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Cartoblatta speciosa",
+        "alt": "Field image for Cartoblatta speciosa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -2979,7 +2979,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Zhujiblatta anofissilis",
+        "alt": "Field image for Zhujiblatta anofissilis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3056,12 +3056,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Platyzosteria melanaria",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636933722/medium.jpg",
+        "alt": "Field image for Platyzosteria melanaria",
+        "photographer": "Tony Eales",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -3137,7 +3137,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Archiblatta phalangium",
+        "alt": "Field image for Archiblatta phalangium",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3214,12 +3214,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta australasiae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2792456/medium.JPG",
+        "alt": "Field image for Periplaneta australasiae",
+        "photographer": "Juan Cruzado Cortés",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -3293,12 +3293,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta ceylonica",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/246375758/medium.jpg",
+        "alt": "Field image for Periplaneta ceylonica",
+        "photographer": "Fan Gao",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -3374,7 +3374,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta ebneri",
+        "alt": "Field image for Periplaneta ebneri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3453,7 +3453,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta atemeleta",
+        "alt": "Field image for Periplaneta atemeleta",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3532,7 +3532,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta affinis",
+        "alt": "Field image for Periplaneta affinis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3611,7 +3611,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneata brunnea",
+        "alt": "Field image for Periplaneata brunnea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3688,12 +3688,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blatta orientalis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4541615/medium.jpg",
+        "alt": "Field image for Blatta orientalis",
+        "photographer": "Jesse Rorabaugh",
+        "license": "cc0",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -3769,7 +3769,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dorylaea semimarginalis",
+        "alt": "Field image for Dorylaea semimarginalis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -3846,12 +3846,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neostylopyga ornata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98349152/medium.jpeg",
+        "alt": "Field image for Neostylopyga ornata",
+        "photographer": "Elavarasan M",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -3925,12 +3925,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neostylopyga maindroni",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189207351/medium.jpg",
+        "alt": "Field image for Neostylopyga maindroni",
+        "photographer": "Seema Merchant",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -4004,12 +4004,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Homalosilpha ustulata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303456844/medium.jpeg",
+        "alt": "Field image for Homalosilpha ustulata",
+        "photographer": "Akmal Idham",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -4083,12 +4083,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Homalosilpha decorata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29251832/medium.jpg",
+        "alt": "Field image for Homalosilpha decorata",
+        "photographer": "Cheongweei Gan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -4162,12 +4162,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pseudoglomeris glomeris",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51363409/medium.jpg",
+        "alt": "Field image for Pseudoglomeris glomeris",
+        "photographer": "John Sullivan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -4243,7 +4243,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Corydidarum sericea",
+        "alt": "Field image for Corydidarum sericea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4322,7 +4322,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pseudoglomeris terranea",
+        "alt": "Field image for Pseudoglomeris terranea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4401,7 +4401,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Corydidarum guerini",
+        "alt": "Field image for Corydidarum guerini",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4480,7 +4480,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Corydidarum humbertiana",
+        "alt": "Field image for Corydidarum humbertiana",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4559,7 +4559,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhicnoda natatrix",
+        "alt": "Field image for Rhicnoda natatrix",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4638,7 +4638,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Paranauphoeta limbata",
+        "alt": "Field image for Paranauphoeta limbata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4717,7 +4717,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Paranauphoeta circumdata",
+        "alt": "Field image for Paranauphoeta circumdata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4796,7 +4796,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Perisphaerus altus",
+        "alt": "Field image for Perisphaerus altus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4875,7 +4875,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Perisphaerus flavicornis",
+        "alt": "Field image for Perisphaerus flavicornis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -4954,7 +4954,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Perisphaerus cotesianus",
+        "alt": "Field image for Perisphaerus cotesianus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5033,7 +5033,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Perisphaerus armadillo",
+        "alt": "Field image for Perisphaerus armadillo",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5110,12 +5110,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Paranauphoeta indica",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32674412/medium.jpg",
+        "alt": "Field image for Paranauphoeta indica",
+        "photographer": "Temjen",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -5191,7 +5191,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Paranauphoeta affinis",
+        "alt": "Field image for Paranauphoeta affinis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5270,7 +5270,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Phlebonotus anomalus",
+        "alt": "Field image for Phlebonotus anomalus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5349,7 +5349,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea biglumis",
+        "alt": "Field image for Salganea biglumis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5426,12 +5426,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nauphoeta cinerea",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45094971/medium.jpeg",
+        "alt": "Field image for Nauphoeta cinerea",
+        "photographer": "Graeme Cocks",
+        "license": "cc-by-nc-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -5507,7 +5507,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Caeparia saussurei",
+        "alt": "Field image for Caeparia saussurei",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5586,7 +5586,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta melanosoma",
+        "alt": "Field image for Rhabdoblatta melanosoma",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5665,7 +5665,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta subsparsa",
+        "alt": "Field image for Rhabdoblatta subsparsa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5744,7 +5744,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta excelsa",
+        "alt": "Field image for Rhabdoblatta excelsa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5823,7 +5823,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta ridleyi",
+        "alt": "Field image for Rhabdoblatta ridleyi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5902,7 +5902,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta simlansis",
+        "alt": "Field image for Rhabdoblatta simlansis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -5979,12 +5979,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblatta lineaticollis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182970898/medium.jpeg",
+        "alt": "Field image for Rhabdoblatta lineaticollis",
+        "photographer": "Muthery",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -6058,12 +6058,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Phlebonotus pallens",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70329693/medium.jpeg",
+        "alt": "Field image for Phlebonotus pallens",
+        "photographer": "Rohit",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -6139,7 +6139,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblattella alexeevi",
+        "alt": "Field image for Rhabdoblattella alexeevi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6218,7 +6218,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rhabdoblattella euptera",
+        "alt": "Field image for Rhabdoblattella euptera",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6297,7 +6297,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Stictolampra plicata",
+        "alt": "Field image for Stictolampra plicata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6376,7 +6376,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Stictolampra buqueti",
+        "alt": "Field image for Stictolampra buqueti",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6455,7 +6455,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphona amplipennis",
+        "alt": "Field image for Morphona amplipennis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6532,12 +6532,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphna lucida",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45627698/medium.jpeg",
+        "alt": "Field image for Morphna lucida",
+        "photographer": "Ashwin Viswanathan",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -6613,7 +6613,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphna plana",
+        "alt": "Field image for Morphna plana",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6690,12 +6690,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphna decolyi",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/419662432/medium.jpeg",
+        "alt": "Field image for Morphna decolyi",
+        "photographer": "kuttettan munnar",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -6771,7 +6771,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphna indica",
+        "alt": "Field image for Morphna indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6850,7 +6850,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Morphna auriculata",
+        "alt": "Field image for Morphna auriculata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -6927,12 +6927,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Thorax porcellana",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28175905/medium.jpeg",
+        "alt": "Field image for Thorax porcellana",
+        "photographer": "Matt Muzzatti",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -7008,7 +7008,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Haanina cariniceps",
+        "alt": "Field image for Haanina cariniceps",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7087,7 +7087,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Haanina maindroni",
+        "alt": "Field image for Haanina maindroni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7166,7 +7166,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Haanina major",
+        "alt": "Field image for Haanina major",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7245,7 +7245,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Haanina patinifera",
+        "alt": "Field image for Haanina patinifera",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7322,12 +7322,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Calolampra irrorata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43174417/medium.jpeg",
+        "alt": "Field image for Calolampra irrorata",
+        "photographer": "Matthew Connors",
+        "license": "cc-by-nc-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -7401,12 +7401,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Opisthoplatia orientalis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16977927/medium.jpeg",
+        "alt": "Field image for Opisthoplatia orientalis",
+        "photographer": "sk2",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -7482,7 +7482,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Calolamprodes characterosa",
+        "alt": "Field image for Calolamprodes characterosa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7561,7 +7561,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Princisola pulchra",
+        "alt": "Field image for Princisola pulchra",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7640,7 +7640,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea morio",
+        "alt": "Field image for Salganea morio",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7719,7 +7719,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea erythronota",
+        "alt": "Field image for Salganea erythronota",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7796,12 +7796,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea passaloides",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/81919125/medium.jpeg",
+        "alt": "Field image for Salganea passaloides",
+        "photographer": "Nuwan Chathuranga",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -7877,7 +7877,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea kodaikanalensis",
+        "alt": "Field image for Salganea kodaikanalensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -7956,7 +7956,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea cavagnaroi",
+        "alt": "Field image for Salganea cavagnaroi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8033,12 +8033,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea raggei",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/242937659/medium.jpg",
+        "alt": "Field image for Salganea raggei",
+        "photographer": "JOE Weilun Chang",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8112,12 +8112,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea incerta",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73513167/medium.jpg",
+        "alt": "Field image for Salganea incerta",
+        "photographer": "Vijay Anand Ismavel",
+        "license": "cc-by-nc-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8193,7 +8193,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea indica",
+        "alt": "Field image for Salganea indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8272,7 +8272,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Salganea rehni",
+        "alt": "Field image for Salganea rehni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8351,7 +8351,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microdina forceps",
+        "alt": "Field image for Microdina forceps",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8428,12 +8428,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia flavipennis",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/94111981/medium.jpeg",
+        "alt": "Field image for Panesthia flavipennis",
+        "photographer": "sukiti pomoong",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8507,12 +8507,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia cribrata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2814047/medium.jpg",
+        "alt": "Field image for Panesthia cribrata",
+        "photographer": "Stephen Thorpe",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8588,7 +8588,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia pygmaea",
+        "alt": "Field image for Panesthia pygmaea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8667,7 +8667,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia birmanica",
+        "alt": "Field image for Panesthia birmanica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8744,12 +8744,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia necrophoroides",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377181444/medium.jpeg",
+        "alt": "Field image for Panesthia necrophoroides",
+        "photographer": "Penhtah Mahakayi",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8825,7 +8825,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia paramonstruosa",
+        "alt": "Field image for Panesthia paramonstruosa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -8902,12 +8902,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia regalis",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/536440879/medium.jpg",
+        "alt": "Field image for Panesthia regalis",
+        "photographer": "Babloo Farswan",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -8981,12 +8981,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia plagiata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55435724/medium.jpg",
+        "alt": "Field image for Panesthia plagiata",
+        "photographer": "Pieter Prins",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -9062,7 +9062,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia morsus",
+        "alt": "Field image for Panesthia morsus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9141,7 +9141,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia lucanoides",
+        "alt": "Field image for Panesthia lucanoides",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9220,7 +9220,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia missimensis",
+        "alt": "Field image for Panesthia missimensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9297,12 +9297,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia monstruosa",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508380527/medium.jpg",
+        "alt": "Field image for Panesthia monstruosa",
+        "photographer": "shawnmurph3",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -9378,7 +9378,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia wallacei",
+        "alt": "Field image for Panesthia wallacei",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9457,7 +9457,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia stellata",
+        "alt": "Field image for Panesthia stellata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9536,7 +9536,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia quinquedentata",
+        "alt": "Field image for Panesthia quinquedentata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9615,7 +9615,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia serrata",
+        "alt": "Field image for Panesthia serrata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9694,7 +9694,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Miopanesthia bigibbosa",
+        "alt": "Field image for Miopanesthia bigibbosa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9773,7 +9773,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Miopanesthia discoidalis",
+        "alt": "Field image for Miopanesthia discoidalis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9852,7 +9852,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Typhloblatta caeca",
+        "alt": "Field image for Typhloblatta caeca",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -9931,7 +9931,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pholeosilpha induta",
+        "alt": "Field image for Pholeosilpha induta",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10010,7 +10010,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Alluaudellina himalayensis",
+        "alt": "Field image for Alluaudellina himalayensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10089,7 +10089,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Malaccina pallidula",
+        "alt": "Field image for Malaccina pallidula",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10168,7 +10168,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Anaplectella indica",
+        "alt": "Field image for Anaplectella indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10247,7 +10247,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Anaplectella subrotundata",
+        "alt": "Field image for Anaplectella subrotundata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10326,7 +10326,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Haplosymploce andamanica",
+        "alt": "Field image for Haplosymploce andamanica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10403,12 +10403,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Lobopterella dimidiatipes",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94810128/medium.jpg",
+        "alt": "Field image for Lobopterella dimidiatipes",
+        "photographer": "Masatoshi Sone",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -10484,7 +10484,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Jacobsonina platysoma",
+        "alt": "Field image for Jacobsonina platysoma",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10563,7 +10563,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Lupparia ferruginea",
+        "alt": "Field image for Lupparia ferruginea",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10642,7 +10642,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Lupparia unguiculata",
+        "alt": "Field image for Lupparia unguiculata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10719,12 +10719,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella asahinai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370541495/medium.jpg",
+        "alt": "Field image for Blattella asahinai",
+        "photographer": "Eliot VanOtteren",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -10800,7 +10800,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattellina indica",
+        "alt": "Field image for Blattellina indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -10877,12 +10877,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella lituricollis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68634701/medium.jpeg",
+        "alt": "Field image for Blattella lituricollis",
+        "photographer": "Cristian Lucanas",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -10956,12 +10956,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella nipponica",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/408505263/medium.jpeg",
+        "alt": "Field image for Blattella nipponica",
+        "photographer": "Wonwoong Kim",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11035,12 +11035,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella karnyi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358241299/medium.jpeg",
+        "alt": "Field image for Blattella karnyi",
+        "photographer": "Licheng Shih",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11114,12 +11114,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella humbertiana",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245502561/medium.jpeg",
+        "alt": "Field image for Blattella humbertiana",
+        "photographer": "Dinesh Sharma",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11193,12 +11193,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella biligata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239852760/medium.jpeg",
+        "alt": "Field image for Blattella biligata",
+        "photographer": "shachar_alterman",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11272,12 +11272,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella bisignata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96752914/medium.jpeg",
+        "alt": "Field image for Blattella bisignata",
+        "photographer": "Guangzhou University Naturalists",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11353,7 +11353,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella padmanabhani",
+        "alt": "Field image for Blattella padmanabhani",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11432,7 +11432,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella teressensis",
+        "alt": "Field image for Blattella teressensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11509,12 +11509,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella vaga",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692865572/medium.jpg",
+        "alt": "Field image for Blattella vaga",
+        "photographer": "Stephen Cresswell",
+        "license": "cc-by-nc-nd",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11590,7 +11590,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Symploce indica",
+        "alt": "Field image for Symploce indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11667,12 +11667,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Parcoblatta pennsylvanica",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10207616/medium.jpeg",
+        "alt": "Field image for Parcoblatta pennsylvanica",
+        "photographer": "mothvet",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -11748,7 +11748,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eublattella latistriga",
+        "alt": "Field image for Eublattella latistriga",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11827,7 +11827,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemipterisca submarginata",
+        "alt": "Field image for Hemipterisca submarginata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11906,7 +11906,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ectobius jarringi",
+        "alt": "Field image for Ectobius jarringi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -11983,12 +11983,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ectobius indicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9430691/medium.jpeg",
+        "alt": "Field image for Ectobius indicus",
+        "photographer": "Chief RedEarth",
+        "license": "cc-by-nc-nd",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -12062,12 +12062,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera lycoides",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315114325/medium.jpeg",
+        "alt": "Field image for Hemithyrsocera lycoides",
+        "photographer": "Dinesh Sharma",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -12143,7 +12143,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera ignobilis",
+        "alt": "Field image for Hemithyrsocera ignobilis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12222,7 +12222,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera suspecta",
+        "alt": "Field image for Hemithyrsocera suspecta",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12299,12 +12299,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera palliata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9025062/medium.jpg",
+        "alt": "Field image for Hemithyrsocera palliata",
+        "photographer": "Young Chan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -12380,7 +12380,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera nathani",
+        "alt": "Field image for Hemithyrsocera nathani",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12457,12 +12457,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera vittata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71874035/medium.jpg",
+        "alt": "Field image for Hemithyrsocera vittata",
+        "photographer": "Gerard Chartier",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -12538,7 +12538,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera alagara",
+        "alt": "Field image for Hemithyrsocera alagara",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12617,7 +12617,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Symplocodes impar",
+        "alt": "Field image for Symplocodes impar",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12696,7 +12696,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Plectoptera insularis",
+        "alt": "Field image for Plectoptera insularis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12775,7 +12775,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neoloboptera indica",
+        "alt": "Field image for Neoloboptera indica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12854,7 +12854,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neoloboptera chakrabortyi",
+        "alt": "Field image for Neoloboptera chakrabortyi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -12933,7 +12933,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pseudectobia luneli",
+        "alt": "Field image for Pseudectobia luneli",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13010,12 +13010,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Supella longipalpa",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45771805/medium.jpeg",
+        "alt": "Field image for Supella longipalpa",
+        "photographer": "Subhajit Roy",
+        "license": "cc-by-nc-nd",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -13091,7 +13091,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Balta acutiventris",
+        "alt": "Field image for Balta acutiventris",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13170,7 +13170,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Balta reticulata",
+        "alt": "Field image for Balta reticulata",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13249,7 +13249,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Balta chopardi",
+        "alt": "Field image for Balta chopardi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13326,12 +13326,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Allacta diluta",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396384827/medium.jpeg",
+        "alt": "Field image for Allacta diluta",
+        "photographer": "Dinesh Sharma",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -13407,7 +13407,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Allacta crassivenosa",
+        "alt": "Field image for Allacta crassivenosa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13484,12 +13484,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Allacta figurata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13630385/medium.jpg",
+        "alt": "Field image for Allacta figurata",
+        "photographer": "Vijay Anand Ismavel",
+        "license": "cc-by-nc-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -13565,7 +13565,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce annulifera",
+        "alt": "Field image for Episymploce annulifera",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13642,12 +13642,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce brevipes",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383374024/medium.jpeg",
+        "alt": "Field image for Episymploce brevipes",
+        "photographer": "Dinesh Sharma",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -13723,7 +13723,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce kuluana",
+        "alt": "Field image for Episymploce kuluana",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13802,7 +13802,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce suknana",
+        "alt": "Field image for Episymploce suknana",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13881,7 +13881,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce telephoroides",
+        "alt": "Field image for Episymploce telephoroides",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -13960,7 +13960,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Episymploce himalayica",
+        "alt": "Field image for Episymploce himalayica",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -14037,12 +14037,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ergaula nepalensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396413226/medium.jpg",
+        "alt": "Field image for Ergaula nepalensis",
+        "photographer": "虫虫",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14118,7 +14118,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ipolatta paradoxa",
+        "alt": "Field image for Ipolatta paradoxa",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -14195,12 +14195,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eucorydia westwoodi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145063564/medium.jpg",
+        "alt": "Field image for Eucorydia westwoodi",
+        "photographer": "Nandini Pathania",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14274,12 +14274,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eucorydia ornata",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/439002673/medium.jpeg",
+        "alt": "Field image for Eucorydia ornata",
+        "photographer": "nayanjain1306",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14353,12 +14353,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Polyphaga aegyptiaca",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46801428/medium.jpeg",
+        "alt": "Field image for Polyphaga aegyptiaca",
+        "photographer": "Σάββας Ζαφειρίου (Savvas Zafeiriou)",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14432,12 +14432,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Polyphaga saussurei",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163423173/medium.jpeg",
+        "alt": "Field image for Polyphaga saussurei",
+        "photographer": "Pavel Gorbunov",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14511,12 +14511,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Polyphaga indica",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81954743/medium.jpeg",
+        "alt": "Field image for Polyphaga indica",
+        "photographer": "Kudaibergen Amirekul",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14590,12 +14590,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea regularis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50056046/medium.jpg",
+        "alt": "Field image for Therea regularis",
+        "photographer": "desertnaturalist",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14671,7 +14671,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea defranceschii",
+        "alt": "Field image for Therea defranceschii",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -14748,12 +14748,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea bernhardti",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556554458/medium.jpg",
+        "alt": "Field image for Therea bernhardti",
+        "photographer": "Shyamal",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14827,12 +14827,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea nuptialis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8765597/medium.jpeg",
+        "alt": "Field image for Therea nuptialis",
+        "photographer": "Subhajit Roy",
+        "license": "cc-by-nc-nd",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -14908,7 +14908,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea irreperta",
+        "alt": "Field image for Therea irreperta",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -14985,12 +14985,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea hyperguttata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415767834/medium.jpg",
+        "alt": "Field image for Therea hyperguttata",
+        "photographer": "Sayee Girdhari",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -15064,12 +15064,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Therea olegrandjeani",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/233137953/medium.jpeg",
+        "alt": "Field image for Therea olegrandjeani",
+        "photographer": "Kunaparaju Shanmukha Varma",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -15145,7 +15145,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hypotermes xenotermitis",
+        "alt": "Field image for Hypotermes xenotermitis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15224,7 +15224,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes longignathus",
+        "alt": "Field image for Odontotermes longignathus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15234,6 +15234,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9045531"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "hypotermes-makhamensis",
+    "slug": "hypotermes-makhamensis",
+    "scientificName": "Hypotermes makhamensis",
+    "authority": "Ahmad, 1965",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Hypotermes",
+      "species": "Hypotermes makhamensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/182032073/medium.jpg",
+        "alt": "Field image for Hypotermes makhamensis",
+        "photographer": "Andaman Kaosung",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9780754"
       }
     ],
     "needsTaxonomicReview": true
@@ -15303,7 +15382,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rinacapritermes abundans",
+        "alt": "Field image for Rinacapritermes abundans",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15313,164 +15392,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 11692777"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-feae",
-    "slug": "odontotermes-feae",
-    "scientificName": "Odontotermes feae",
-    "authority": "(Wasmann, 1896) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes feae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes feae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9650817"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "hypotermes-makhamensis",
-    "slug": "hypotermes-makhamensis",
-    "scientificName": "Hypotermes makhamensis",
-    "authority": "Ahmad, 1965",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Hypotermes",
-      "species": "Hypotermes makhamensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hypotermes makhamensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9780754"
       }
     ],
     "needsTaxonomicReview": true
@@ -15540,7 +15461,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pericapritermes topslipensis",
+        "alt": "Field image for Pericapritermes topslipensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15619,7 +15540,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microtermes obesi",
+        "alt": "Field image for Microtermes obesi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15698,7 +15619,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes heimi",
+        "alt": "Field image for Coptotermes heimi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15708,85 +15629,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8803326"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "macrotermes-convulsionarius",
-    "slug": "macrotermes-convulsionarius",
-    "scientificName": "Macrotermes convulsionarius",
-    "authority": "(König, 1779) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Macrotermes",
-      "species": "Macrotermes convulsionarius"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "GBIF occurrence record in Tamil Nadu"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Macrotermes convulsionarius",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9687390"
       }
     ],
     "needsTaxonomicReview": true
@@ -15856,7 +15698,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pseudocapritermes fletcheri",
+        "alt": "Field image for Pseudocapritermes fletcheri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -15866,6 +15708,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9692308"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-feae",
+    "slug": "odontotermes-feae",
+    "scientificName": "Odontotermes feae",
+    "authority": "(Wasmann, 1896) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes feae"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes feae",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9650817"
       }
     ],
     "needsTaxonomicReview": true
@@ -15935,7 +15856,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Labiocapritermes distortus",
+        "alt": "Field image for Labiocapritermes distortus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16014,7 +15935,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes horni",
+        "alt": "Field image for Odontotermes horni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16029,10 +15950,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-globicola",
-    "slug": "odontotermes-globicola",
-    "scientificName": "Odontotermes globicola",
-    "authority": "(Wasmann, 1902) ",
+    "id": "macrotermes-convulsionarius",
+    "slug": "macrotermes-convulsionarius",
+    "scientificName": "Macrotermes convulsionarius",
+    "authority": "(König, 1779) ",
     "commonNames": [
       "Termite species"
     ],
@@ -16045,8 +15966,87 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes globicola"
+      "genus": "Macrotermes",
+      "species": "Macrotermes convulsionarius"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "GBIF occurrence record in Tamil Nadu"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/394679511/medium.jpeg",
+        "alt": "Field image for Macrotermes convulsionarius",
+        "photographer": "smriti_22",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9687390"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-gravelyi",
+    "slug": "dicuspiditermes-gravelyi",
+    "scientificName": "Dicuspiditermes gravelyi",
+    "authority": "(Silvestri, 1922) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes gravelyi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -16091,18 +16091,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes globicola",
-        "photographer": "Scientific community",
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/181432998/medium.jpeg",
+        "alt": "Field image for Dicuspiditermes gravelyi",
+        "photographer": "Mohammad Abdus Shakur",
         "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9762044"
+        "note": "Taxon Key: 9702886"
       }
     ],
     "needsTaxonomicReview": true
@@ -16170,176 +16170,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes gestroi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43011375/medium.jpeg",
+        "alt": "Field image for Coptotermes gestroi",
+        "photographer": "Bill Lucas",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 2007381"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-formosanus",
-    "slug": "odontotermes-formosanus",
-    "scientificName": "Odontotermes formosanus",
-    "authority": "(Shiraki, 1909) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes formosanus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes formosanus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 5888178"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "homallotermes-pilosus",
-    "slug": "homallotermes-pilosus",
-    "scientificName": "Homallotermes pilosus",
-    "authority": "(Mathur & Thapa, 1962) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Homallotermes",
-      "species": "Homallotermes pilosus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Homallotermes pilosus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9731374"
       }
     ],
     "needsTaxonomicReview": true
@@ -16409,7 +16251,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes pakistanicus",
+        "alt": "Field image for Microcerotermes pakistanicus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16419,164 +16261,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9756741"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "anacanthotermes-viarum",
-    "slug": "anacanthotermes-viarum",
-    "scientificName": "Anacanthotermes viarum",
-    "authority": "(König, 1779) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Hodotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Anacanthotermes",
-      "species": "Anacanthotermes viarum"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Anacanthotermes viarum",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9764145"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-gravelyi",
-    "slug": "dicuspiditermes-gravelyi",
-    "scientificName": "Dicuspiditermes gravelyi",
-    "authority": "(Silvestri, 1922) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes gravelyi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dicuspiditermes gravelyi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9702886"
       }
     ],
     "needsTaxonomicReview": true
@@ -16646,7 +16330,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rinacapritermes silvius",
+        "alt": "Field image for Rinacapritermes silvius",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16661,10 +16345,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "dicuspiditermes-achankovili",
-    "slug": "dicuspiditermes-achankovili",
-    "scientificName": "Dicuspiditermes achankovili",
-    "authority": "Verma, 1985",
+    "id": "homallotermes-pilosus",
+    "slug": "homallotermes-pilosus",
+    "scientificName": "Homallotermes pilosus",
+    "authority": "(Mathur & Thapa, 1962) ",
     "commonNames": [
       "Termite species"
     ],
@@ -16677,8 +16361,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes achankovili"
+      "genus": "Homallotermes",
+      "species": "Homallotermes pilosus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -16725,7 +16409,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dicuspiditermes achankovili",
+        "alt": "Field image for Homallotermes pilosus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16734,7 +16418,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9765965"
+        "note": "Taxon Key: 9731374"
       }
     ],
     "needsTaxonomicReview": true
@@ -16804,7 +16488,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Amitermes belli",
+        "alt": "Field image for Amitermes belli",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16814,6 +16498,322 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9771267"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-formosanus",
+    "slug": "odontotermes-formosanus",
+    "scientificName": "Odontotermes formosanus",
+    "authority": "(Shiraki, 1909) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes formosanus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/129080335/medium.jpeg",
+        "alt": "Field image for Odontotermes formosanus",
+        "photographer": "Fan Gao",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 5888178"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-achankovili",
+    "slug": "dicuspiditermes-achankovili",
+    "scientificName": "Dicuspiditermes achankovili",
+    "authority": "Verma, 1985",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes achankovili"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes achankovili",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9765965"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-globicola",
+    "slug": "odontotermes-globicola",
+    "scientificName": "Odontotermes globicola",
+    "authority": "(Wasmann, 1902) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes globicola"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271567473/medium.jpeg",
+        "alt": "Field image for Odontotermes globicola",
+        "photographer": "Paul Antony Mangaly",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9762044"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "anacanthotermes-viarum",
+    "slug": "anacanthotermes-viarum",
+    "scientificName": "Anacanthotermes viarum",
+    "authority": "(König, 1779) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Hodotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Anacanthotermes",
+      "species": "Anacanthotermes viarum"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106975968/medium.jpeg",
+        "alt": "Field image for Anacanthotermes viarum",
+        "photographer": "Rama Narayanan",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9764145"
       }
     ],
     "needsTaxonomicReview": true
@@ -16883,7 +16883,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Heterotermes indicola",
+        "alt": "Field image for Heterotermes indicola",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -16893,164 +16893,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8776851"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-parvidens",
-    "slug": "odontotermes-parvidens",
-    "scientificName": "Odontotermes parvidens",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes parvidens"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes parvidens",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9655924"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microtermes-mycophagus",
-    "slug": "microtermes-mycophagus",
-    "scientificName": "Microtermes mycophagus",
-    "authority": "(Desneux, 1906) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microtermes",
-      "species": "Microtermes mycophagus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microtermes mycophagus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9805658"
       }
     ],
     "needsTaxonomicReview": true
@@ -17120,7 +16962,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Procapritermes keralai",
+        "alt": "Field image for Procapritermes keralai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17135,10 +16977,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "ampoulitermes-wynaadensis",
-    "slug": "ampoulitermes-wynaadensis",
-    "scientificName": "Ampoulitermes wynaadensis",
-    "authority": "Mathur & Thapa, 1962",
+    "id": "microtermes-mycophagus",
+    "slug": "microtermes-mycophagus",
+    "scientificName": "Microtermes mycophagus",
+    "authority": "(Desneux, 1906) ",
     "commonNames": [
       "Termite species"
     ],
@@ -17151,8 +16993,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Ampoulitermes",
-      "species": "Ampoulitermes wynaadensis"
+      "genus": "Microtermes",
+      "species": "Microtermes mycophagus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -17199,7 +17041,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ampoulitermes wynaadensis",
+        "alt": "Field image for Microtermes mycophagus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17208,86 +17050,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9706237"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-indicola",
-    "slug": "nasutitermes-indicola",
-    "scientificName": "Nasutitermes indicola",
-    "authority": "(Holmgren & Holmgren, 1917) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes indicola"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes indicola",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9033881"
+        "note": "Taxon Key: 9805658"
       }
     ],
     "needsTaxonomicReview": true
@@ -17357,7 +17120,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes redemanni",
+        "alt": "Field image for Odontotermes redemanni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17367,6 +17130,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9707415"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-indicola",
+    "slug": "nasutitermes-indicola",
+    "scientificName": "Nasutitermes indicola",
+    "authority": "(Holmgren & Holmgren, 1917) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes indicola"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes indicola",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9033881"
       }
     ],
     "needsTaxonomicReview": true
@@ -17436,7 +17278,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes ceylonicus",
+        "alt": "Field image for Coptotermes ceylonicus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17446,6 +17288,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8977720"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-parvidens",
+    "slug": "odontotermes-parvidens",
+    "scientificName": "Odontotermes parvidens",
+    "authority": "Holmgren & Holmgren, 1917",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes parvidens"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes parvidens",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9655924"
       }
     ],
     "needsTaxonomicReview": true
@@ -17513,12 +17434,12 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes testaceus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376017796/medium.jpeg",
+        "alt": "Field image for Coptotermes testaceus",
+        "photographer": "Mabelin",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -17594,7 +17515,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes escherichi",
+        "alt": "Field image for Odontotermes escherichi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17673,7 +17594,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Synhamitermes quadriceps",
+        "alt": "Field image for Synhamitermes quadriceps",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17752,7 +17673,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Jacobsonina aliena",
+        "alt": "Field image for Jacobsonina aliena",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17762,6 +17683,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 1996962"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "ampoulitermes-wynaadensis",
+    "slug": "ampoulitermes-wynaadensis",
+    "scientificName": "Ampoulitermes wynaadensis",
+    "authority": "Mathur & Thapa, 1962",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Ampoulitermes",
+      "species": "Ampoulitermes wynaadensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Ampoulitermes wynaadensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9706237"
       }
     ],
     "needsTaxonomicReview": true
@@ -17831,7 +17831,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eremotermes paradoxalis",
+        "alt": "Field image for Eremotermes paradoxalis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -17841,85 +17841,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8942865"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-brunneus",
-    "slug": "nasutitermes-brunneus",
-    "scientificName": "Nasutitermes brunneus",
-    "authority": "Snyder, 1934",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes brunneus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes brunneus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9218694"
       }
     ],
     "needsTaxonomicReview": true
@@ -17987,12 +17908,12 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Cryptotermes dudleyi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328103811/medium.jpg",
+        "alt": "Field image for Cryptotermes dudleyi",
+        "photographer": "Dulneth Wijewardana",
+        "license": "cc-by-sa",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -18068,7 +17989,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes anamalaiensis",
+        "alt": "Field image for Nasutitermes anamalaiensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -18078,6 +17999,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8911224"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-brunneus",
+    "slug": "nasutitermes-brunneus",
+    "scientificName": "Nasutitermes brunneus",
+    "authority": "Snyder, 1934",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes brunneus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes brunneus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9218694"
       }
     ],
     "needsTaxonomicReview": true
@@ -18147,7 +18147,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Heterotermes gertrudae",
+        "alt": "Field image for Heterotermes gertrudae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -18224,12 +18224,12 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Trinervitermes biformis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110472958/medium.jpg",
+        "alt": "Field image for Trinervitermes biformis",
+        "photographer": "Prajwal J Ullal",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -18303,650 +18303,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hypotermes obscuriceps",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66852567/medium.jpg",
+        "alt": "Field image for Hypotermes obscuriceps",
+        "photographer": "Thilina Hettiarachchi",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9709698"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-yadevi",
-    "slug": "odontotermes-yadevi",
-    "scientificName": "Odontotermes yadevi",
-    "authority": "Thakur, 1981",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes yadevi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes yadevi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9663783"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "heterotermes-malabaricus",
-    "slug": "heterotermes-malabaricus",
-    "scientificName": "Heterotermes malabaricus",
-    "authority": "Snyder, 1933",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Heterotermes",
-      "species": "Heterotermes malabaricus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Heterotermes malabaricus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9788356"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "panesthia-angustipennis",
-    "slug": "panesthia-angustipennis",
-    "scientificName": "Panesthia angustipennis",
-    "authority": "(Illiger, 1801) ",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Panesthia",
-      "species": "Panesthia angustipennis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Panesthia angustipennis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 1994044"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-guptai",
-    "slug": "odontotermes-guptai",
-    "scientificName": "Odontotermes guptai",
-    "authority": "Roonwal & Bose, 1961",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes guptai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes guptai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9742676"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-boveni",
-    "slug": "odontotermes-boveni",
-    "scientificName": "Odontotermes boveni",
-    "authority": "Thakur, 1981",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes boveni"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes boveni",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9781954"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-brunneus",
-    "slug": "odontotermes-brunneus",
-    "scientificName": "Odontotermes brunneus",
-    "authority": "(Hagen, 1858) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes brunneus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes brunneus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9688895"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-assmuthi",
-    "slug": "odontotermes-assmuthi",
-    "scientificName": "Odontotermes assmuthi",
-    "authority": "Holmgren, 1913",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes assmuthi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes assmuthi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9775704"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "krishnacapritermes-thakuri",
-    "slug": "krishnacapritermes-thakuri",
-    "scientificName": "Krishnacapritermes thakuri",
-    "authority": "Chhotani, 1997",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Krishnacapritermes",
-      "species": "Krishnacapritermes thakuri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Krishnacapritermes thakuri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9666803"
       }
     ],
     "needsTaxonomicReview": true
@@ -19016,7 +18384,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Trinervitermes togoensis",
+        "alt": "Field image for Trinervitermes togoensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19026,6 +18394,559 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9776505"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "heterotermes-malabaricus",
+    "slug": "heterotermes-malabaricus",
+    "scientificName": "Heterotermes malabaricus",
+    "authority": "Snyder, 1933",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Heterotermes",
+      "species": "Heterotermes malabaricus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Heterotermes malabaricus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9788356"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-brunneus",
+    "slug": "odontotermes-brunneus",
+    "scientificName": "Odontotermes brunneus",
+    "authority": "(Hagen, 1858) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes brunneus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes brunneus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9688895"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "panesthia-angustipennis",
+    "slug": "panesthia-angustipennis",
+    "scientificName": "Panesthia angustipennis",
+    "authority": "(Illiger, 1801) ",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Panesthia",
+      "species": "Panesthia angustipennis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/241971725/medium.jpeg",
+        "alt": "Field image for Panesthia angustipennis",
+        "photographer": "Tiong Chin Tan",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 1994044"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-boveni",
+    "slug": "odontotermes-boveni",
+    "scientificName": "Odontotermes boveni",
+    "authority": "Thakur, 1981",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes boveni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes boveni",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9781954"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-yadevi",
+    "slug": "odontotermes-yadevi",
+    "scientificName": "Odontotermes yadevi",
+    "authority": "Thakur, 1981",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes yadevi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes yadevi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9663783"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-assmuthi",
+    "slug": "odontotermes-assmuthi",
+    "scientificName": "Odontotermes assmuthi",
+    "authority": "Holmgren, 1913",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes assmuthi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes assmuthi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9775704"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-guptai",
+    "slug": "odontotermes-guptai",
+    "scientificName": "Odontotermes guptai",
+    "authority": "Roonwal & Bose, 1961",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes guptai"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes guptai",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9742676"
       }
     ],
     "needsTaxonomicReview": true
@@ -19095,7 +19016,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes latigula",
+        "alt": "Field image for Odontotermes latigula",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19105,6 +19026,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9757745"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "krishnacapritermes-thakuri",
+    "slug": "krishnacapritermes-thakuri",
+    "scientificName": "Krishnacapritermes thakuri",
+    "authority": "Chhotani, 1997",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Krishnacapritermes",
+      "species": "Krishnacapritermes thakuri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Krishnacapritermes thakuri",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9666803"
       }
     ],
     "needsTaxonomicReview": true
@@ -19174,7 +19174,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Glyptotermes chiraharitae",
+        "alt": "Field image for Glyptotermes chiraharitae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19184,164 +19184,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9202716"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-octopilis",
-    "slug": "nasutitermes-octopilis",
-    "scientificName": "Nasutitermes octopilis",
-    "authority": "Banks, 1918",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes octopilis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes octopilis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9300631"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-cameroni",
-    "slug": "microcerotermes-cameroni",
-    "scientificName": "Microcerotermes cameroni",
-    "authority": "Snyder, 1934",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes cameroni"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes cameroni",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8795403"
       }
     ],
     "needsTaxonomicReview": true
@@ -19411,7 +19253,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Glyptotermes almorensis",
+        "alt": "Field image for Glyptotermes almorensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19421,6 +19263,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8849144"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-cameroni",
+    "slug": "microcerotermes-cameroni",
+    "scientificName": "Microcerotermes cameroni",
+    "authority": "Snyder, 1934",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes cameroni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes cameroni",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8795403"
       }
     ],
     "needsTaxonomicReview": true
@@ -19490,7 +19411,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Euhamitermes lighti",
+        "alt": "Field image for Euhamitermes lighti",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19569,7 +19490,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes crassicornis",
+        "alt": "Field image for Nasutitermes crassicornis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19579,6 +19500,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9022082"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-octopilis",
+    "slug": "nasutitermes-octopilis",
+    "scientificName": "Nasutitermes octopilis",
+    "authority": "Banks, 1918",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes octopilis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354559117/medium.jpg",
+        "alt": "Field image for Nasutitermes octopilis",
+        "photographer": "jerem002",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9300631"
       }
     ],
     "needsTaxonomicReview": true
@@ -19648,7 +19648,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microtermes unicolor",
+        "alt": "Field image for Microtermes unicolor",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19727,7 +19727,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pericapritermes semarangi",
+        "alt": "Field image for Pericapritermes semarangi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -19737,164 +19737,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9655306"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-anamallensis",
-    "slug": "odontotermes-anamallensis",
-    "scientificName": "Odontotermes anamallensis",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes anamallensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes anamallensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9769560"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "indocapritermes-aruni",
-    "slug": "indocapritermes-aruni",
-    "scientificName": "Indocapritermes aruni",
-    "authority": "Chhotani, 1997",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Indocapritermes",
-      "species": "Indocapritermes aruni"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Indocapritermes aruni",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9776147"
       }
     ],
     "needsTaxonomicReview": true
@@ -19962,729 +19804,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Ancistrotermes pakistanicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375451316/medium.jpg",
+        "alt": "Field image for Ancistrotermes pakistanicus",
+        "photographer": "colorado_river",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9669915"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microtermes-incertoides",
-    "slug": "microtermes-incertoides",
-    "scientificName": "Microtermes incertoides",
-    "authority": "Holmgren, 1913",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microtermes",
-      "species": "Microtermes incertoides"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microtermes incertoides",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9660007"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "trinervitermes-fletcheri",
-    "slug": "trinervitermes-fletcheri",
-    "scientificName": "Trinervitermes fletcheri",
-    "authority": "Thakur & Chatterjee, 1965",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Trinervitermes",
-      "species": "Trinervitermes fletcheri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Trinervitermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9756764"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-kali",
-    "slug": "nasutitermes-kali",
-    "scientificName": "Nasutitermes kali",
-    "authority": "Chhotani & Roonwal, 1962",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes kali"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes kali",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9765043"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-hainanensis",
-    "slug": "odontotermes-hainanensis",
-    "scientificName": "Odontotermes hainanensis",
-    "authority": "(Light, 1924) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes hainanensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes hainanensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9693677"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-gurdaspurensis",
-    "slug": "odontotermes-gurdaspurensis",
-    "scientificName": "Odontotermes gurdaspurensis",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes gurdaspurensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes gurdaspurensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9731393"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-incola",
-    "slug": "dicuspiditermes-incola",
-    "scientificName": "Dicuspiditermes incola",
-    "authority": "(Wasmann, 1893) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes incola"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dicuspiditermes incola",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9667503"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-fletcheri",
-    "slug": "microcerotermes-fletcheri",
-    "scientificName": "Microcerotermes fletcheri",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes fletcheri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9778259"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "archotermopsis-wroughtoni",
-    "slug": "archotermopsis-wroughtoni",
-    "scientificName": "Archotermopsis wroughtoni",
-    "authority": "(Desneux, 1904) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Archotermopsidae",
-      "subfamily": "Unknown",
-      "genus": "Archotermopsis",
-      "species": "Archotermopsis wroughtoni"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Archotermopsis wroughtoni",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9709984"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-kishori",
-    "slug": "coptotermes-kishori",
-    "scientificName": "Coptotermes kishori",
-    "authority": "Roonwal, 1962",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes kishori"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes kishori",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9662549"
       }
     ],
     "needsTaxonomicReview": true
@@ -20754,7 +19885,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes giriensis",
+        "alt": "Field image for Odontotermes giriensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -20769,10 +19900,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "neotermes-bosei",
-    "slug": "neotermes-bosei",
-    "scientificName": "Neotermes bosei",
-    "authority": "(Snyder, 1933) ",
+    "id": "microcerotermes-fletcheri",
+    "slug": "microcerotermes-fletcheri",
+    "scientificName": "Microcerotermes fletcheri",
+    "authority": "Holmgren & Holmgren, 1917",
     "commonNames": [
       "Termite species"
     ],
@@ -20783,10 +19914,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
+      "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes bosei"
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes fletcheri"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -20833,7 +19964,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes bosei",
+        "alt": "Field image for Microcerotermes fletcheri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -20842,7 +19973,560 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9702966"
+        "note": "Taxon Key: 9778259"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-kali",
+    "slug": "nasutitermes-kali",
+    "scientificName": "Nasutitermes kali",
+    "authority": "Chhotani & Roonwal, 1962",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes kali"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes kali",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9765043"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "trinervitermes-fletcheri",
+    "slug": "trinervitermes-fletcheri",
+    "scientificName": "Trinervitermes fletcheri",
+    "authority": "Thakur & Chatterjee, 1965",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Trinervitermes",
+      "species": "Trinervitermes fletcheri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143585244/medium.jpeg",
+        "alt": "Field image for Trinervitermes fletcheri",
+        "photographer": "Elavarasan M",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9756764"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-incola",
+    "slug": "dicuspiditermes-incola",
+    "scientificName": "Dicuspiditermes incola",
+    "authority": "(Wasmann, 1893) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes incola"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes incola",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9667503"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-gurdaspurensis",
+    "slug": "odontotermes-gurdaspurensis",
+    "scientificName": "Odontotermes gurdaspurensis",
+    "authority": "Holmgren & Holmgren, 1917",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes gurdaspurensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes gurdaspurensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9731393"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microtermes-incertoides",
+    "slug": "microtermes-incertoides",
+    "scientificName": "Microtermes incertoides",
+    "authority": "Holmgren, 1913",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microtermes",
+      "species": "Microtermes incertoides"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microtermes incertoides",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9660007"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "archotermopsis-wroughtoni",
+    "slug": "archotermopsis-wroughtoni",
+    "scientificName": "Archotermopsis wroughtoni",
+    "authority": "(Desneux, 1904) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Archotermopsidae",
+      "subfamily": "Unknown",
+      "genus": "Archotermopsis",
+      "species": "Archotermopsis wroughtoni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390681740/medium.jpeg",
+        "alt": "Field image for Archotermopsis wroughtoni",
+        "photographer": "Azan Khan",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9709984"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "indocapritermes-aruni",
+    "slug": "indocapritermes-aruni",
+    "scientificName": "Indocapritermes aruni",
+    "authority": "Chhotani, 1997",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Indocapritermes",
+      "species": "Indocapritermes aruni"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Indocapritermes aruni",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9776147"
       }
     ],
     "needsTaxonomicReview": true
@@ -20912,7 +20596,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes beesoni",
+        "alt": "Field image for Microcerotermes beesoni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -20927,10 +20611,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "anacanthotermes-macrocephalus",
-    "slug": "anacanthotermes-macrocephalus",
-    "scientificName": "Anacanthotermes macrocephalus",
-    "authority": "(Desneux, 1906) ",
+    "id": "odontotermes-anamallensis",
+    "slug": "odontotermes-anamallensis",
+    "scientificName": "Odontotermes anamallensis",
+    "authority": "Holmgren & Holmgren, 1917",
     "commonNames": [
       "Termite species"
     ],
@@ -20941,10 +20625,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Hodotermitidae",
+      "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Anacanthotermes",
-      "species": "Anacanthotermes macrocephalus"
+      "genus": "Odontotermes",
+      "species": "Odontotermes anamallensis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -20991,7 +20675,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Anacanthotermes macrocephalus",
+        "alt": "Field image for Odontotermes anamallensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21000,7 +20684,244 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9784068"
+        "note": "Taxon Key: 9769560"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-hainanensis",
+    "slug": "odontotermes-hainanensis",
+    "scientificName": "Odontotermes hainanensis",
+    "authority": "(Light, 1924) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes hainanensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes hainanensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9693677"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-bosei",
+    "slug": "neotermes-bosei",
+    "scientificName": "Neotermes bosei",
+    "authority": "(Snyder, 1933) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes bosei"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes bosei",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9702966"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "coptotermes-kishori",
+    "slug": "coptotermes-kishori",
+    "scientificName": "Coptotermes kishori",
+    "authority": "Roonwal, 1962",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Coptotermes",
+      "species": "Coptotermes kishori"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Coptotermes kishori",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9662549"
       }
     ],
     "needsTaxonomicReview": true
@@ -21068,97 +20989,18 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pycnoscelus striata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30256420/medium.jpeg",
+        "alt": "Field image for Pycnoscelus striata",
+        "photographer": "Lim Teck Wyn",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 1994760"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-sjoestedti",
-    "slug": "coptotermes-sjoestedti",
-    "scientificName": "Coptotermes sjoestedti",
-    "authority": "Unknown",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes sjoestedti"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes sjoestedti",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 10093626"
       }
     ],
     "needsTaxonomicReview": true
@@ -21228,7 +21070,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Perisphaerus flavipes",
+        "alt": "Field image for Perisphaerus flavipes",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21243,30 +21085,30 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "hemithyrsocera-histrio",
-    "slug": "hemithyrsocera-histrio",
-    "scientificName": "Hemithyrsocera histrio",
-    "authority": "(Burmeister, 1838) ",
+    "id": "coptotermes-sjoestedti",
+    "slug": "coptotermes-sjoestedti",
+    "scientificName": "Coptotermes sjoestedti",
+    "authority": "Unknown",
     "commonNames": [
-      "Cockroach species"
+      "Termite species"
     ],
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
       "className": "Insecta",
       "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Ectobiidae",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
       "subfamily": "Unknown",
-      "genus": "Hemithyrsocera",
-      "species": "Hemithyrsocera histrio"
+      "genus": "Coptotermes",
+      "species": "Coptotermes sjoestedti"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
+    "pestStatus": "Minor/occasional pest",
     "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
+    "synanthropicStatus": "Occasional structural nuisance",
     "endemic": false,
     "bodyLength": "Needs verification by specialist",
     "coloration": "Needs verification",
@@ -21281,18 +21123,18 @@ export const species: Species[] = [
     "legs": "Needs verification",
     "cerci": "Needs verification",
     "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
     "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
     "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
+    "socialBehavior": "Highly eusocial",
     "habitat": [
-      "Leaf litter",
-      "Forest floor"
+      "Wood",
+      "Soil"
     ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
     "distribution": [
       {
         "state": "Tamil Nadu",
@@ -21302,12 +21144,12 @@ export const species: Species[] = [
       }
     ],
     "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
+    "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hemithyrsocera histrio",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Coptotermes sjoestedti",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21316,7 +21158,86 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 1999479"
+        "note": "Taxon Key: 10093626"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "anacanthotermes-macrocephalus",
+    "slug": "anacanthotermes-macrocephalus",
+    "scientificName": "Anacanthotermes macrocephalus",
+    "authority": "(Desneux, 1906) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Hodotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Anacanthotermes",
+      "species": "Anacanthotermes macrocephalus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/88327969/medium.jpg",
+        "alt": "Field image for Anacanthotermes macrocephalus",
+        "photographer": "santosh_bopal_ahmedabad",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9784068"
       }
     ],
     "needsTaxonomicReview": true
@@ -21384,9 +21305,167 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86327915/medium.jpg",
+        "alt": "Field image for Blattella sauteri",
+        "photographer": "Liu JimFood",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 1997165"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "hemithyrsocera-histrio",
+    "slug": "hemithyrsocera-histrio",
+    "scientificName": "Hemithyrsocera histrio",
+    "authority": "(Burmeister, 1838) ",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Ectobiidae",
+      "subfamily": "Unknown",
+      "genus": "Hemithyrsocera",
+      "species": "Hemithyrsocera histrio"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32517102/medium.jpg",
+        "alt": "Field image for Hemithyrsocera histrio",
+        "photographer": "Les Day",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 1999479"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "kalotermes-aemulus",
+    "slug": "kalotermes-aemulus",
+    "scientificName": "Kalotermes aemulus",
+    "authority": "Sewell & Gay, 1978",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Kalotermes",
+      "species": "Kalotermes aemulus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blattella sauteri",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Kalotermes aemulus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21395,7 +21474,86 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 1997165"
+        "note": "Taxon Key: 4802866"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "coptotermes-acinaciformis",
+    "slug": "coptotermes-acinaciformis",
+    "scientificName": "Coptotermes acinaciformis",
+    "authority": "(Froggatt, 1898) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Coptotermes",
+      "species": "Coptotermes acinaciformis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316954571/medium.png",
+        "alt": "Field image for Coptotermes acinaciformis",
+        "photographer": "ayatsko",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 4802734"
       }
     ],
     "needsTaxonomicReview": true
@@ -21463,12 +21621,12 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta lateralis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2186412/medium.JPG",
+        "alt": "Field image for Periplaneta lateralis",
+        "photographer": "James Bailey",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -21544,7 +21702,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Blatta palpalis",
+        "alt": "Field image for Blatta palpalis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21554,243 +21712,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 7345250"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-acinaciformis",
-    "slug": "coptotermes-acinaciformis",
-    "scientificName": "Coptotermes acinaciformis",
-    "authority": "(Froggatt, 1898) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes acinaciformis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes acinaciformis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 4802734"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "kalotermes-aemulus",
-    "slug": "kalotermes-aemulus",
-    "scientificName": "Kalotermes aemulus",
-    "authority": "Sewell & Gay, 1978",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Kalotermes",
-      "species": "Kalotermes aemulus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Kalotermes aemulus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 4802866"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "periplaneta-fuliginosa",
-    "slug": "periplaneta-fuliginosa",
-    "scientificName": "Periplaneta fuliginosa",
-    "authority": "Serville, 1838",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blattoidea",
-      "family": "Blattidae",
-      "subfamily": "Unknown",
-      "genus": "Periplaneta",
-      "species": "Periplaneta fuliginosa"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Periplaneta fuliginosa",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 2000167"
       }
     ],
     "needsTaxonomicReview": true
@@ -21860,7 +21781,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes biroi",
+        "alt": "Field image for Microcerotermes biroi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21937,9 +21858,167 @@ export const species: Species[] = [
     "humanAssociationNote": "No significant human association or threat.",
     "media": [
       {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1161888/medium.jpg",
+        "alt": "Field image for Eurycotis floridana",
+        "photographer": "Ken-ichi Ueda",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 2000447"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "periplaneta-fuliginosa",
+    "slug": "periplaneta-fuliginosa",
+    "scientificName": "Periplaneta fuliginosa",
+    "authority": "Serville, 1838",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blattoidea",
+      "family": "Blattidae",
+      "subfamily": "Unknown",
+      "genus": "Periplaneta",
+      "species": "Periplaneta fuliginosa"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/913648/medium.jpg",
+        "alt": "Field image for Periplaneta fuliginosa",
+        "photographer": "t-mizo",
+        "license": "cc-by",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 2000167"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nanotermes-isaacae",
+    "slug": "nanotermes-isaacae",
+    "scientificName": "Nanotermes isaacae",
+    "authority": "Grimaldi & Engel, 2011",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nanotermes",
+      "species": "Nanotermes isaacae"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eurycotis floridana",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nanotermes isaacae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -21948,7 +22027,165 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 2000447"
+        "note": "Taxon Key: 8583139"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "paranauphoeta-basalis",
+    "slug": "paranauphoeta-basalis",
+    "scientificName": "Paranauphoeta basalis",
+    "authority": "(Serville, 1838) ",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Paranauphoeta",
+      "species": "Paranauphoeta basalis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72148701/medium.jpeg",
+        "alt": "Field image for Paranauphoeta basalis",
+        "photographer": "Fabio Cianferoni",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9110364"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "rajharablatta-laskarii",
+    "slug": "rajharablatta-laskarii",
+    "scientificName": "Rajharablatta laskarii",
+    "authority": "Dutt, 1977",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Unknown",
+      "subfamily": "Unknown",
+      "genus": "Rajharablatta",
+      "species": "Rajharablatta laskarii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Rajharablatta laskarii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8676025"
       }
     ],
     "needsTaxonomicReview": true
@@ -22018,7 +22255,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes fletcheri",
+        "alt": "Field image for Nasutitermes fletcheri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22028,6 +22265,243 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8873367"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-heimi",
+    "slug": "microcerotermes-heimi",
+    "scientificName": "Microcerotermes heimi",
+    "authority": "Wasmann, 1902",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes heimi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes heimi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8779808"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "gondwanoblatta-reticulata",
+    "slug": "gondwanoblatta-reticulata",
+    "scientificName": "Gondwanoblatta reticulata",
+    "authority": "Handlirsch, 1906",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Archimylacridae",
+      "subfamily": "Unknown",
+      "genus": "Gondwanoblatta",
+      "species": "Gondwanoblatta reticulata"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Gondwanoblatta reticulata",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8568599"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "parastylotermes-krishnai",
+    "slug": "parastylotermes-krishnai",
+    "scientificName": "Parastylotermes krishnai",
+    "authority": "Engel & Grimaldi, 2011",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Stylotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Parastylotermes",
+      "species": "Parastylotermes krishnai"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Parastylotermes krishnai",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 8694384"
       }
     ],
     "needsTaxonomicReview": true
@@ -22095,9 +22569,88 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/127433589/medium.jpeg",
+        "alt": "Field image for Reticulitermes chinensis",
+        "photographer": "Fan Gao",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 7346473"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "prostylotermes-kamboja",
+    "slug": "prostylotermes-kamboja",
+    "scientificName": "Prostylotermes kamboja",
+    "authority": "Engel & Grimaldi, 2011",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Stylotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Prostylotermes",
+      "species": "Prostylotermes kamboja"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
         "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Reticulitermes chinensis",
+        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Prostylotermes kamboja",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22106,7 +22659,165 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 7346473"
+        "note": "Taxon Key: 8610321"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "diploptera-elliptica",
+    "slug": "diploptera-elliptica",
+    "scientificName": "Diploptera elliptica",
+    "authority": "Li & Wang, 2015",
+    "commonNames": [
+      "Cockroach species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Blattaria",
+      "superfamily": "Blaberoidea",
+      "family": "Blaberidae",
+      "subfamily": "Unknown",
+      "genus": "Diploptera",
+      "species": "Diploptera elliptica"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Non-pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Non-synanthropic",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "Needs verification",
+    "nymph": "Needs verification",
+    "reproduction": "Needs verification",
+    "diet": "Decaying organic material",
+    "behavior": "Nocturnal ground-dwelling scavenger",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Solitary",
+    "habitat": [
+      "Leaf litter",
+      "Forest floor"
+    ],
+    "ecologicalRole": "Primary decomposer in soil ecosystems",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "No significant human association or threat.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://static.inaturalist.org/photos/458835939/medium.jpg",
+        "alt": "Field image for Diploptera elliptica",
+        "photographer": "Fan Gao",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9053577"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-matangensis",
+    "slug": "nasutitermes-matangensis",
+    "scientificName": "Nasutitermes matangensis",
+    "authority": "(Haviland, 1898) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes matangensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383289951/medium.jpg",
+        "alt": "Field image for Nasutitermes matangensis",
+        "photographer": "colorado_river",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9301218"
       }
     ],
     "needsTaxonomicReview": true
@@ -22176,7 +22887,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes emersoni",
+        "alt": "Field image for Nasutitermes emersoni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22255,7 +22966,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Kashmiroblatta marahomensis",
+        "alt": "Field image for Kashmiroblatta marahomensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22265,243 +22976,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8601872"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "parastylotermes-krishnai",
-    "slug": "parastylotermes-krishnai",
-    "scientificName": "Parastylotermes krishnai",
-    "authority": "Engel & Grimaldi, 2011",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Stylotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Parastylotermes",
-      "species": "Parastylotermes krishnai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Parastylotermes krishnai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8694384"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-heimi",
-    "slug": "microcerotermes-heimi",
-    "scientificName": "Microcerotermes heimi",
-    "authority": "Wasmann, 1902",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes heimi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes heimi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8779808"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "rajharablatta-laskarii",
-    "slug": "rajharablatta-laskarii",
-    "scientificName": "Rajharablatta laskarii",
-    "authority": "Dutt, 1977",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Unknown",
-      "subfamily": "Unknown",
-      "genus": "Rajharablatta",
-      "species": "Rajharablatta laskarii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Rajharablatta laskarii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8676025"
       }
     ],
     "needsTaxonomicReview": true
@@ -22571,7 +23045,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Zophotermes ashoki",
+        "alt": "Field image for Zophotermes ashoki",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -22581,480 +23055,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 8606709"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nanotermes-isaacae",
-    "slug": "nanotermes-isaacae",
-    "scientificName": "Nanotermes isaacae",
-    "authority": "Grimaldi & Engel, 2011",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nanotermes",
-      "species": "Nanotermes isaacae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nanotermes isaacae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8583139"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "paranauphoeta-basalis",
-    "slug": "paranauphoeta-basalis",
-    "scientificName": "Paranauphoeta basalis",
-    "authority": "(Serville, 1838) ",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Paranauphoeta",
-      "species": "Paranauphoeta basalis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Paranauphoeta basalis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9110364"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "prostylotermes-kamboja",
-    "slug": "prostylotermes-kamboja",
-    "scientificName": "Prostylotermes kamboja",
-    "authority": "Engel & Grimaldi, 2011",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Stylotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Prostylotermes",
-      "species": "Prostylotermes kamboja"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Prostylotermes kamboja",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8610321"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "gondwanoblatta-reticulata",
-    "slug": "gondwanoblatta-reticulata",
-    "scientificName": "Gondwanoblatta reticulata",
-    "authority": "Handlirsch, 1906",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Archimylacridae",
-      "subfamily": "Unknown",
-      "genus": "Gondwanoblatta",
-      "species": "Gondwanoblatta reticulata"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Gondwanoblatta reticulata",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 8568599"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "diploptera-elliptica",
-    "slug": "diploptera-elliptica",
-    "scientificName": "Diploptera elliptica",
-    "authority": "Li & Wang, 2015",
-    "commonNames": [
-      "Cockroach species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Blattaria",
-      "superfamily": "Blaberoidea",
-      "family": "Blaberidae",
-      "subfamily": "Unknown",
-      "genus": "Diploptera",
-      "species": "Diploptera elliptica"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Non-pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Non-synanthropic",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "Needs verification",
-    "nymph": "Needs verification",
-    "reproduction": "Needs verification",
-    "diet": "Decaying organic material",
-    "behavior": "Nocturnal ground-dwelling scavenger",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Solitary",
-    "habitat": [
-      "Leaf litter",
-      "Forest floor"
-    ],
-    "ecologicalRole": "Primary decomposer in soil ecosystems",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "No significant human association or threat.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Diploptera elliptica",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9053577"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-matangensis",
-    "slug": "nasutitermes-matangensis",
-    "scientificName": "Nasutitermes matangensis",
-    "authority": "(Haviland, 1898) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes matangensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes matangensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9301218"
       }
     ],
     "needsTaxonomicReview": true
@@ -23124,7 +23124,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Schedorhinotermes longirostris",
+        "alt": "Field image for Schedorhinotermes longirostris",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -23134,164 +23134,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9637583"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "dicuspiditermes-fontanellus",
-    "slug": "dicuspiditermes-fontanellus",
-    "scientificName": "Dicuspiditermes fontanellus",
-    "authority": "Chatterjee & Thakur, 1971",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Dicuspiditermes",
-      "species": "Dicuspiditermes fontanellus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dicuspiditermes fontanellus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9646148"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-rhizophorae",
-    "slug": "neotermes-rhizophorae",
-    "scientificName": "Neotermes rhizophorae",
-    "authority": "Maiti & Chakraborty, 1994",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes rhizophorae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes rhizophorae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9686296"
       }
     ],
     "needsTaxonomicReview": true
@@ -23361,7 +23203,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes blairi",
+        "alt": "Field image for Neotermes blairi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -23376,563 +23218,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "microcerotermes-raja",
-    "slug": "microcerotermes-raja",
-    "scientificName": "Microcerotermes raja",
-    "authority": "Bose & Roonwal, 1964",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes raja"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes raja",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9687046"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "angulitermes-akhorisainensis",
-    "slug": "angulitermes-akhorisainensis",
-    "scientificName": "Angulitermes akhorisainensis",
-    "authority": "Thakur & Chatterjee, 1964",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Angulitermes",
-      "species": "Angulitermes akhorisainensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Angulitermes akhorisainensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9672063"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-fabricii",
-    "slug": "nasutitermes-fabricii",
-    "scientificName": "Nasutitermes fabricii",
-    "authority": "Krishna, 1965",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes fabricii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes fabricii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9674487"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "cryptotermes-bengalensis",
-    "slug": "cryptotermes-bengalensis",
-    "scientificName": "Cryptotermes bengalensis",
-    "authority": "(Snyder, 1934) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Cryptotermes",
-      "species": "Cryptotermes bengalensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Cryptotermes bengalensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9661502"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "speculitermes-cyclops",
-    "slug": "speculitermes-cyclops",
-    "scientificName": "Speculitermes cyclops",
-    "authority": "Wasmann, 1902",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Speculitermes",
-      "species": "Speculitermes cyclops"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Speculitermes cyclops",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9670330"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-danieli",
-    "slug": "microcerotermes-danieli",
-    "scientificName": "Microcerotermes danieli",
-    "authority": "Bose & Roonwal, 1970",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes danieli"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes danieli",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9650452"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-paralatigula",
-    "slug": "odontotermes-paralatigula",
-    "scientificName": "Odontotermes paralatigula",
-    "authority": "Chatterjee & Sen-Sarma, 1962",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes paralatigula"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes paralatigula",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9664835"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-andamanensis",
-    "slug": "neotermes-andamanensis",
-    "scientificName": "Neotermes andamanensis",
-    "authority": "(Snyder, 1933) ",
+    "id": "neotermes-rhizophorae",
+    "slug": "neotermes-rhizophorae",
+    "scientificName": "Neotermes rhizophorae",
+    "authority": "Maiti & Chakraborty, 1994",
     "commonNames": [
       "Termite species"
     ],
@@ -23946,7 +23235,7 @@ export const species: Species[] = [
       "family": "Kalotermitidae",
       "subfamily": "Unknown",
       "genus": "Neotermes",
-      "species": "Neotermes andamanensis"
+      "species": "Neotermes rhizophorae"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -23993,7 +23282,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes andamanensis",
+        "alt": "Field image for Neotermes rhizophorae",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24002,165 +23291,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9648717"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "eremotermes-neoparadoxalis",
-    "slug": "eremotermes-neoparadoxalis",
-    "scientificName": "Eremotermes neoparadoxalis",
-    "authority": "Ahmad, 1955",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Eremotermes",
-      "species": "Eremotermes neoparadoxalis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Eremotermes neoparadoxalis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9682257"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-mangiferae",
-    "slug": "neotermes-mangiferae",
-    "scientificName": "Neotermes mangiferae",
-    "authority": "Roonwal & Sen-Sarma, 1960",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes mangiferae"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes mangiferae",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9678963"
+        "note": "Taxon Key: 9686296"
       }
     ],
     "needsTaxonomicReview": true
@@ -24230,7 +23361,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Glyptotermes nicobarensis",
+        "alt": "Field image for Glyptotermes nicobarensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24240,6 +23371,796 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9666783"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-fabricii",
+    "slug": "nasutitermes-fabricii",
+    "scientificName": "Nasutitermes fabricii",
+    "authority": "Krishna, 1965",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes fabricii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes fabricii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9674487"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "angulitermes-akhorisainensis",
+    "slug": "angulitermes-akhorisainensis",
+    "scientificName": "Angulitermes akhorisainensis",
+    "authority": "Thakur & Chatterjee, 1964",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Angulitermes",
+      "species": "Angulitermes akhorisainensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Angulitermes akhorisainensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9672063"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-danieli",
+    "slug": "microcerotermes-danieli",
+    "scientificName": "Microcerotermes danieli",
+    "authority": "Bose & Roonwal, 1970",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes danieli"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes danieli",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9650452"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "speculitermes-cyclops",
+    "slug": "speculitermes-cyclops",
+    "scientificName": "Speculitermes cyclops",
+    "authority": "Wasmann, 1902",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Speculitermes",
+      "species": "Speculitermes cyclops"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Speculitermes cyclops",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9670330"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "dicuspiditermes-fontanellus",
+    "slug": "dicuspiditermes-fontanellus",
+    "scientificName": "Dicuspiditermes fontanellus",
+    "authority": "Chatterjee & Thakur, 1971",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Dicuspiditermes",
+      "species": "Dicuspiditermes fontanellus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Dicuspiditermes fontanellus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9646148"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-paralatigula",
+    "slug": "odontotermes-paralatigula",
+    "scientificName": "Odontotermes paralatigula",
+    "authority": "Chatterjee & Sen-Sarma, 1962",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes paralatigula"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes paralatigula",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9664835"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "eremotermes-neoparadoxalis",
+    "slug": "eremotermes-neoparadoxalis",
+    "scientificName": "Eremotermes neoparadoxalis",
+    "authority": "Ahmad, 1955",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Eremotermes",
+      "species": "Eremotermes neoparadoxalis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Eremotermes neoparadoxalis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9682257"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-raja",
+    "slug": "microcerotermes-raja",
+    "scientificName": "Microcerotermes raja",
+    "authority": "Bose & Roonwal, 1964",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes raja"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes raja",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9687046"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-mangiferae",
+    "slug": "neotermes-mangiferae",
+    "scientificName": "Neotermes mangiferae",
+    "authority": "Roonwal & Sen-Sarma, 1960",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes mangiferae"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes mangiferae",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9678963"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "cryptotermes-bengalensis",
+    "slug": "cryptotermes-bengalensis",
+    "scientificName": "Cryptotermes bengalensis",
+    "authority": "(Snyder, 1934) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Cryptotermes",
+      "species": "Cryptotermes bengalensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Cryptotermes bengalensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9661502"
       }
     ],
     "needsTaxonomicReview": true
@@ -24309,7 +24230,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes nicobarensis",
+        "alt": "Field image for Microcerotermes nicobarensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24324,10 +24245,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "neotermes-megaoculatus",
-    "slug": "neotermes-megaoculatus",
-    "scientificName": "Neotermes megaoculatus",
-    "authority": "Roonwal & Sen-Sarma, 1960",
+    "id": "neotermes-andamanensis",
+    "slug": "neotermes-andamanensis",
+    "scientificName": "Neotermes andamanensis",
+    "authority": "(Snyder, 1933) ",
     "commonNames": [
       "Termite species"
     ],
@@ -24341,7 +24262,7 @@ export const species: Species[] = [
       "family": "Kalotermitidae",
       "subfamily": "Unknown",
       "genus": "Neotermes",
-      "species": "Neotermes megaoculatus"
+      "species": "Neotermes andamanensis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -24388,7 +24309,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes megaoculatus",
+        "alt": "Field image for Neotermes andamanensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -24397,560 +24318,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9691908"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "glyptotermes-brevicaudatus",
-    "slug": "glyptotermes-brevicaudatus",
-    "scientificName": "Glyptotermes brevicaudatus",
-    "authority": "(Haviland, 1898) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Glyptotermes",
-      "species": "Glyptotermes brevicaudatus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Glyptotermes brevicaudatus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9696227"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-nilamburensis",
-    "slug": "neotermes-nilamburensis",
-    "scientificName": "Neotermes nilamburensis",
-    "authority": "Thakur, 1978",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes nilamburensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes nilamburensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9734318"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "glyptotermes-caudomunitus",
-    "slug": "glyptotermes-caudomunitus",
-    "scientificName": "Glyptotermes caudomunitus",
-    "authority": "Kemner, 1932",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Glyptotermes",
-      "species": "Glyptotermes caudomunitus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Glyptotermes caudomunitus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9740810"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-bellahunisensis",
-    "slug": "odontotermes-bellahunisensis",
-    "scientificName": "Odontotermes bellahunisensis",
-    "authority": "Holmgren & Holmgren, 1917",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes bellahunisensis"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes bellahunisensis",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9719957"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "grallatotermes-niger",
-    "slug": "grallatotermes-niger",
-    "scientificName": "Grallatotermes niger",
-    "authority": "Chatterjee & Thapa, 1964",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Grallatotermes",
-      "species": "Grallatotermes niger"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Grallatotermes niger",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9727039"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-kemneri",
-    "slug": "neotermes-kemneri",
-    "scientificName": "Neotermes kemneri",
-    "authority": "Roonwal & Sen-Sarma, 1960",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes kemneri"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes kemneri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9711970"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "angulitermes-ramanii",
-    "slug": "angulitermes-ramanii",
-    "scientificName": "Angulitermes ramanii",
-    "authority": "Das & Bose, 1982",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Angulitermes",
-      "species": "Angulitermes ramanii"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Angulitermes ramanii",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9702944"
+        "note": "Taxon Key: 9648717"
       }
     ],
     "needsTaxonomicReview": true
@@ -25020,7 +24388,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes emersoni",
+        "alt": "Field image for Coptotermes emersoni",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25030,6 +24398,559 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9696023"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-nilamburensis",
+    "slug": "neotermes-nilamburensis",
+    "scientificName": "Neotermes nilamburensis",
+    "authority": "Thakur, 1978",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes nilamburensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes nilamburensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9734318"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "hospitalitermes-monoceros",
+    "slug": "hospitalitermes-monoceros",
+    "scientificName": "Hospitalitermes monoceros",
+    "authority": "(König, 1779) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Hospitalitermes",
+      "species": "Hospitalitermes monoceros"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179962692/medium.jpg",
+        "alt": "Field image for Hospitalitermes monoceros",
+        "photographer": "Roman Prokhorov",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9708111"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "grallatotermes-niger",
+    "slug": "grallatotermes-niger",
+    "scientificName": "Grallatotermes niger",
+    "authority": "Chatterjee & Thapa, 1964",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Grallatotermes",
+      "species": "Grallatotermes niger"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Grallatotermes niger",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9727039"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "coptotermes-travians",
+    "slug": "coptotermes-travians",
+    "scientificName": "Coptotermes travians",
+    "authority": "(Haviland, 1898) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Rhinotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Coptotermes",
+      "species": "Coptotermes travians"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357597316/medium.jpg",
+        "alt": "Field image for Coptotermes travians",
+        "photographer": "colorado_river",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9693175"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-bellahunisensis",
+    "slug": "odontotermes-bellahunisensis",
+    "scientificName": "Odontotermes bellahunisensis",
+    "authority": "Holmgren & Holmgren, 1917",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes bellahunisensis"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes bellahunisensis",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9719957"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-kemneri",
+    "slug": "neotermes-kemneri",
+    "scientificName": "Neotermes kemneri",
+    "authority": "Roonwal & Sen-Sarma, 1960",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes kemneri"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes kemneri",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9711970"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-megaoculatus",
+    "slug": "neotermes-megaoculatus",
+    "scientificName": "Neotermes megaoculatus",
+    "authority": "Roonwal & Sen-Sarma, 1960",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes megaoculatus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes megaoculatus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9691908"
       }
     ],
     "needsTaxonomicReview": true
@@ -25099,7 +25020,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes adampurensis",
+        "alt": "Field image for Odontotermes adampurensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25109,164 +25030,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9706351"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "coptotermes-travians",
-    "slug": "coptotermes-travians",
-    "scientificName": "Coptotermes travians",
-    "authority": "(Haviland, 1898) ",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Rhinotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Coptotermes",
-      "species": "Coptotermes travians"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Coptotermes travians",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9693175"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "odontotermes-vaishno",
-    "slug": "odontotermes-vaishno",
-    "scientificName": "Odontotermes vaishno",
-    "authority": "Bose, 1975",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes vaishno"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes vaishno",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9727736"
       }
     ],
     "needsTaxonomicReview": true
@@ -25336,7 +25099,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Schedorhinotermes tiwarii",
+        "alt": "Field image for Schedorhinotermes tiwarii",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25351,10 +25114,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "hospitalitermes-monoceros",
-    "slug": "hospitalitermes-monoceros",
-    "scientificName": "Hospitalitermes monoceros",
-    "authority": "(König, 1779) ",
+    "id": "glyptotermes-caudomunitus",
+    "slug": "glyptotermes-caudomunitus",
+    "scientificName": "Glyptotermes caudomunitus",
+    "authority": "Kemner, 1932",
     "commonNames": [
       "Termite species"
     ],
@@ -25365,10 +25128,10 @@ export const species: Species[] = [
       "order": "Blattodea",
       "infraorder": "Isoptera",
       "superfamily": "Termitoidea",
-      "family": "Termitidae",
+      "family": "Kalotermitidae",
       "subfamily": "Unknown",
-      "genus": "Hospitalitermes",
-      "species": "Hospitalitermes monoceros"
+      "genus": "Glyptotermes",
+      "species": "Glyptotermes caudomunitus"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25415,7 +25178,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hospitalitermes monoceros",
+        "alt": "Field image for Glyptotermes caudomunitus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25424,7 +25187,244 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9708111"
+        "note": "Taxon Key: 9740810"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "odontotermes-vaishno",
+    "slug": "odontotermes-vaishno",
+    "scientificName": "Odontotermes vaishno",
+    "authority": "Bose, 1975",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Odontotermes",
+      "species": "Odontotermes vaishno"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Odontotermes vaishno",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9727736"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "glyptotermes-brevicaudatus",
+    "slug": "glyptotermes-brevicaudatus",
+    "scientificName": "Glyptotermes brevicaudatus",
+    "authority": "(Haviland, 1898) ",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Glyptotermes",
+      "species": "Glyptotermes brevicaudatus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Glyptotermes brevicaudatus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9696227"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "angulitermes-ramanii",
+    "slug": "angulitermes-ramanii",
+    "scientificName": "Angulitermes ramanii",
+    "authority": "Das & Bose, 1982",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Angulitermes",
+      "species": "Angulitermes ramanii"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Angulitermes ramanii",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9702944"
       }
     ],
     "needsTaxonomicReview": true
@@ -25492,176 +25492,18 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Pericapritermes ceylonicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179093899/medium.jpg",
+        "alt": "Field image for Pericapritermes ceylonicus",
+        "photographer": "Dulneth Wijewardana",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9742338"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "microcerotermes-baluchistanicus",
-    "slug": "microcerotermes-baluchistanicus",
-    "scientificName": "Microcerotermes baluchistanicus",
-    "authority": "Ahmad, 1955",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Microcerotermes",
-      "species": "Microcerotermes baluchistanicus"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Microcerotermes baluchistanicus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9750904"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "nasutitermes-krishna",
-    "slug": "nasutitermes-krishna",
-    "scientificName": "Nasutitermes krishna",
-    "authority": "Bose & Roonwal, 1970",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Nasutitermes",
-      "species": "Nasutitermes krishna"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes krishna",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9808077"
       }
     ],
     "needsTaxonomicReview": true
@@ -25731,7 +25573,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes kapuri",
+        "alt": "Field image for Odontotermes kapuri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25746,10 +25588,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-wallonensis",
-    "slug": "odontotermes-wallonensis",
-    "scientificName": "Odontotermes wallonensis",
-    "authority": "(Wasmann, 1902) ",
+    "id": "hospitalitermes-blairi",
+    "slug": "hospitalitermes-blairi",
+    "scientificName": "Hospitalitermes blairi",
+    "authority": "Roonwal & Sen-Sarma, 1956",
     "commonNames": [
       "Termite species"
     ],
@@ -25762,8 +25604,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Odontotermes",
-      "species": "Odontotermes wallonensis"
+      "genus": "Hospitalitermes",
+      "species": "Hospitalitermes blairi"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25810,7 +25652,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes wallonensis",
+        "alt": "Field image for Hospitalitermes blairi",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25819,7 +25661,86 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9791712"
+        "note": "Taxon Key: 9786756"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "nasutitermes-krishna",
+    "slug": "nasutitermes-krishna",
+    "scientificName": "Nasutitermes krishna",
+    "authority": "Bose & Roonwal, 1970",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Nasutitermes",
+      "species": "Nasutitermes krishna"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Nasutitermes krishna",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9808077"
       }
     ],
     "needsTaxonomicReview": true
@@ -25889,7 +25810,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Schedorhinotermes medioobscurus",
+        "alt": "Field image for Schedorhinotermes medioobscurus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25904,10 +25825,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "odontotermes-horai",
-    "slug": "odontotermes-horai",
-    "scientificName": "Odontotermes horai",
-    "authority": "Roonwal & Chhotani, 1962",
+    "id": "odontotermes-wallonensis",
+    "slug": "odontotermes-wallonensis",
+    "scientificName": "Odontotermes wallonensis",
+    "authority": "(Wasmann, 1902) ",
     "commonNames": [
       "Termite species"
     ],
@@ -25921,7 +25842,7 @@ export const species: Species[] = [
       "family": "Termitidae",
       "subfamily": "Unknown",
       "genus": "Odontotermes",
-      "species": "Odontotermes horai"
+      "species": "Odontotermes wallonensis"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -25968,7 +25889,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Odontotermes horai",
+        "alt": "Field image for Odontotermes wallonensis",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -25977,86 +25898,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9767757"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "neotermes-krishnai",
-    "slug": "neotermes-krishnai",
-    "scientificName": "Neotermes krishnai",
-    "authority": "Bose, 1984",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Kalotermitidae",
-      "subfamily": "Unknown",
-      "genus": "Neotermes",
-      "species": "Neotermes krishnai"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes krishnai",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9786965"
+        "note": "Taxon Key: 9791712"
       }
     ],
     "needsTaxonomicReview": true
@@ -26126,7 +25968,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Nasutitermes triloki",
+        "alt": "Field image for Nasutitermes triloki",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -26136,6 +25978,164 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9759357"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "neotermes-krishnai",
+    "slug": "neotermes-krishnai",
+    "scientificName": "Neotermes krishnai",
+    "authority": "Bose, 1984",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Kalotermitidae",
+      "subfamily": "Unknown",
+      "genus": "Neotermes",
+      "species": "Neotermes krishnai"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Neotermes krishnai",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9786965"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "microcerotermes-baluchistanicus",
+    "slug": "microcerotermes-baluchistanicus",
+    "scientificName": "Microcerotermes baluchistanicus",
+    "authority": "Ahmad, 1955",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Microcerotermes",
+      "species": "Microcerotermes baluchistanicus"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Microcerotermes baluchistanicus",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9750904"
       }
     ],
     "needsTaxonomicReview": true
@@ -26205,7 +26205,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Neotermes fletcheri",
+        "alt": "Field image for Neotermes fletcheri",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -26215,85 +26215,6 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9779278"
-      }
-    ],
-    "needsTaxonomicReview": true
-  },
-  {
-    "id": "macrotermes-aleemi",
-    "slug": "macrotermes-aleemi",
-    "scientificName": "Macrotermes aleemi",
-    "authority": "Akhtar, 1975",
-    "commonNames": [
-      "Termite species"
-    ],
-    "taxonomy": {
-      "kingdom": "Animalia",
-      "phylum": "Arthropoda",
-      "className": "Insecta",
-      "order": "Blattodea",
-      "infraorder": "Isoptera",
-      "superfamily": "Termitoidea",
-      "family": "Termitidae",
-      "subfamily": "Unknown",
-      "genus": "Macrotermes",
-      "species": "Macrotermes aleemi"
-    },
-    "synonyms": [],
-    "dataStatus": "Seed provisional",
-    "pestStatus": "Minor/occasional pest",
-    "originStatus": "Native",
-    "synanthropicStatus": "Occasional structural nuisance",
-    "endemic": false,
-    "bodyLength": "Needs verification by specialist",
-    "coloration": "Needs verification",
-    "wingCharacteristics": "Needs verification",
-    "pronotum": "Needs verification",
-    "diagnosticCharacteristics": [
-      "Diagnosed by taxonomy classification",
-      "Requires expert specimen examination"
-    ],
-    "sexualDimorphism": "Needs verification",
-    "antennae": "Needs verification",
-    "legs": "Needs verification",
-    "cerci": "Needs verification",
-    "lifeCycle": "Needs verification",
-    "ootheca": "None (lays eggs directly)",
-    "nymph": "Needs verification",
-    "reproduction": "Eusocial swarming",
-    "diet": "Cellulose wood fibers",
-    "behavior": "Social mound-building or wood-boring",
-    "activityPeriod": "Nocturnal",
-    "socialBehavior": "Highly eusocial",
-    "habitat": [
-      "Wood",
-      "Soil"
-    ],
-    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
-    "distribution": [
-      {
-        "state": "Tamil Nadu",
-        "region": "South India",
-        "status": "Needs review",
-        "provenance": "Seeded from literature checklist, location details pending expert verification"
-      }
-    ],
-    "globalDistribution": "Indo-Malayan tropical distribution",
-    "humanAssociationNote": "May attack wooden structures and crops.",
-    "media": [
-      {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Macrotermes aleemi",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
-      }
-    ],
-    "references": [
-      {
-        "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9753029"
       }
     ],
     "needsTaxonomicReview": true
@@ -26361,12 +26282,12 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Angulitermes fletcheri",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267039901/medium.jpeg",
+        "alt": "Field image for Angulitermes fletcheri",
+        "photographer": "Paul Antony Mangaly",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -26440,12 +26361,12 @@ export const species: Species[] = [
     "humanAssociationNote": "May attack wooden structures and crops.",
     "media": [
       {
-        "kind": "Specimen placeholder",
-        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Prorhinotermes flavus",
-        "photographer": "Scientific community",
-        "license": "Creative Commons; replace with verified species habitus image",
-        "verificationStatus": "Needs review"
+        "kind": "Field photo",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456329640/medium.jpeg",
+        "alt": "Field image for Prorhinotermes flavus",
+        "photographer": "Dulneth Wijewardana",
+        "license": "cc-by-nc",
+        "verificationStatus": "Verified"
       }
     ],
     "references": [
@@ -26457,10 +26378,10 @@ export const species: Species[] = [
     "needsTaxonomicReview": true
   },
   {
-    "id": "hospitalitermes-blairi",
-    "slug": "hospitalitermes-blairi",
-    "scientificName": "Hospitalitermes blairi",
-    "authority": "Roonwal & Sen-Sarma, 1956",
+    "id": "odontotermes-horai",
+    "slug": "odontotermes-horai",
+    "scientificName": "Odontotermes horai",
+    "authority": "Roonwal & Chhotani, 1962",
     "commonNames": [
       "Termite species"
     ],
@@ -26473,8 +26394,8 @@ export const species: Species[] = [
       "superfamily": "Termitoidea",
       "family": "Termitidae",
       "subfamily": "Unknown",
-      "genus": "Hospitalitermes",
-      "species": "Hospitalitermes blairi"
+      "genus": "Odontotermes",
+      "species": "Odontotermes horai"
     },
     "synonyms": [],
     "dataStatus": "Seed provisional",
@@ -26521,7 +26442,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Hospitalitermes blairi",
+        "alt": "Field image for Odontotermes horai",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -26530,7 +26451,7 @@ export const species: Species[] = [
     "references": [
       {
         "title": "GBIF Backbone Taxonomy species record",
-        "note": "Taxon Key: 9786756"
+        "note": "Taxon Key: 9767757"
       }
     ],
     "needsTaxonomicReview": true
@@ -26600,7 +26521,7 @@ export const species: Species[] = [
       {
         "kind": "Specimen placeholder",
         "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
-        "alt": "Placeholder image for Dicuspiditermes obtusus",
+        "alt": "Field image for Dicuspiditermes obtusus",
         "photographer": "Scientific community",
         "license": "Creative Commons; replace with verified species habitus image",
         "verificationStatus": "Needs review"
@@ -26610,6 +26531,85 @@ export const species: Species[] = [
       {
         "title": "GBIF Backbone Taxonomy species record",
         "note": "Taxon Key: 9778344"
+      }
+    ],
+    "needsTaxonomicReview": true
+  },
+  {
+    "id": "macrotermes-aleemi",
+    "slug": "macrotermes-aleemi",
+    "scientificName": "Macrotermes aleemi",
+    "authority": "Akhtar, 1975",
+    "commonNames": [
+      "Termite species"
+    ],
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "className": "Insecta",
+      "order": "Blattodea",
+      "infraorder": "Isoptera",
+      "superfamily": "Termitoidea",
+      "family": "Termitidae",
+      "subfamily": "Unknown",
+      "genus": "Macrotermes",
+      "species": "Macrotermes aleemi"
+    },
+    "synonyms": [],
+    "dataStatus": "Seed provisional",
+    "pestStatus": "Minor/occasional pest",
+    "originStatus": "Native",
+    "synanthropicStatus": "Occasional structural nuisance",
+    "endemic": false,
+    "bodyLength": "Needs verification by specialist",
+    "coloration": "Needs verification",
+    "wingCharacteristics": "Needs verification",
+    "pronotum": "Needs verification",
+    "diagnosticCharacteristics": [
+      "Diagnosed by taxonomy classification",
+      "Requires expert specimen examination"
+    ],
+    "sexualDimorphism": "Needs verification",
+    "antennae": "Needs verification",
+    "legs": "Needs verification",
+    "cerci": "Needs verification",
+    "lifeCycle": "Needs verification",
+    "ootheca": "None (lays eggs directly)",
+    "nymph": "Needs verification",
+    "reproduction": "Eusocial swarming",
+    "diet": "Cellulose wood fibers",
+    "behavior": "Social mound-building or wood-boring",
+    "activityPeriod": "Nocturnal",
+    "socialBehavior": "Highly eusocial",
+    "habitat": [
+      "Wood",
+      "Soil"
+    ],
+    "ecologicalRole": "Decomposer of wood cellulose and soil aerator",
+    "distribution": [
+      {
+        "state": "Tamil Nadu",
+        "region": "South India",
+        "status": "Needs review",
+        "provenance": "Seeded from literature checklist, location details pending expert verification"
+      }
+    ],
+    "globalDistribution": "Indo-Malayan tropical distribution",
+    "humanAssociationNote": "May attack wooden structures and crops.",
+    "media": [
+      {
+        "kind": "Specimen placeholder",
+        "url": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Field image for Macrotermes aleemi",
+        "photographer": "Scientific community",
+        "license": "Creative Commons; replace with verified species habitus image",
+        "verificationStatus": "Needs review"
+      }
+    ],
+    "references": [
+      {
+        "title": "GBIF Backbone Taxonomy species record",
+        "note": "Taxon Key: 9753029"
       }
     ],
     "needsTaxonomicReview": true

@@ -212,6 +212,52 @@ async function main() {
       synonyms.push(...sp.synonyms);
     }
 
+    // Harvester from iNaturalist
+    let imageUrl = isTermite 
+      ? "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80"
+      : "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80";
+    let photographer = "Scientific community";
+    let license = "Creative Commons; replace with verified species habitus image";
+    let verificationStatus = "Needs review";
+    let mediaKind = "Specimen placeholder";
+
+    let inatSuccess = false;
+    let retries = 3;
+    while (!inatSuccess && retries > 0) {
+      try {
+        // 1000ms throttle to prevent iNaturalist rate limits (60 req/min)
+        await new Promise(resolve => setTimeout(resolve, 1000));
+        const inatUrl = `https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(scientificName)}`;
+        
+        const res = await fetch(inatUrl);
+        if (res.status === 429) {
+          console.log(`Rate limited on iNaturalist for ${scientificName}. Retrying in 4 seconds...`);
+          await new Promise(resolve => setTimeout(resolve, 4000));
+          retries--;
+          continue;
+        }
+        
+        if (!res.ok) {
+          throw new Error(`Failed to fetch: ${res.statusText}`);
+        }
+        
+        const inatData = await res.json();
+        if (inatData.results && inatData.results[0] && inatData.results[0].default_photo) {
+          const photo = inatData.results[0].default_photo;
+          imageUrl = photo.medium_url || photo.url || imageUrl;
+          photographer = photo.attribution_name || photo.attribution || photographer;
+          license = photo.license_code || license;
+          verificationStatus = "Verified";
+          mediaKind = "Field photo";
+        }
+        inatSuccess = true;
+      } catch (err: any) {
+        console.log(`Error fetching iNaturalist photo for ${scientificName} (Retries left: ${retries - 1}):`, err.message);
+        await new Promise(resolve => setTimeout(resolve, 2000));
+        retries--;
+      }
+    }
+
     finalSpeciesList.push({
       id: slug,
       slug: slug,
@@ -260,14 +306,12 @@ async function main() {
       humanAssociationNote: isTermite ? "May attack wooden structures and crops." : "No significant human association or threat.",
       media: [
         {
-          kind: "Specimen placeholder",
-          url: isTermite 
-            ? "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80"
-            : "https://images.unsplash.com/photo-1565860768575-9365088c0a2c?auto=format&fit=crop&w=1200&q=80",
-          alt: `Placeholder image for ${scientificName}`,
-          photographer: "Scientific community",
-          license: "Creative Commons; replace with verified species habitus image",
-          verificationStatus: "Needs review"
+          kind: mediaKind,
+          url: imageUrl,
+          alt: `Field image for ${scientificName}`,
+          photographer: photographer,
+          license: license,
+          verificationStatus: verificationStatus
         }
       ],
       references: [

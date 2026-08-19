@@ -115,6 +115,7 @@ model State {
   name        String   @unique
   region      String
   records     DistributionRecord[]
+  localities   Locality[]
   observations Observation[]
 }
 
